@@ -4,18 +4,21 @@ A one-page app that follows the SF Giants, Golden State Warriors, San Jose Shark
 Every time it is opened (or brought back to the foreground after 2+ minutes) it pulls fresh data
 straight from ESPN's public feeds in your browser. There is no server, no API key and no build step.
 
-**Home** shows one scorebug per team: the last result (with "New result" if it finished in the last
-3 days and you haven't opened it yet), the wire-recap headline, a live score if a game is on, and the
-next game with TV. Below that are top headlines from MLB, NBA, NHL and NFL.
+The app has six tabs:
 
-**Each team page** has:
-- a final scoreboard with the line score (R/H/E for baseball)
-- chips for the last 8 results (tap one to load that game) and the next 3 games
-- the official wire recap (usually AP) with a link to ESPN
-- the scoring summary (NFL, NHL, MLB), top performers and team stats
-- the full box score for both teams (your team open, the opponent collapsed)
-- a league desk: today's scoreboard (this week's for NFL), division and conference standings with
-  your team highlighted and the playoff line marked, team news and league headlines
+**My teams** has one scorebug per team: the last result (with "New result" if it finished in the last
+3 days and you haven't opened it yet), the wire-recap headline, a live score if a game is on, and the
+next game with TV, plus each team's latest news. Tap a team for its page:
+- a final scoreboard with the line score, and chips for the last 8 results and next 3 games
+- the official wire recap (usually AP), scoring summary, top performers and team stats
+- the full box score for both teams, plus division standings and team news
+
+**NFL, MLB, NBA, NHL** each have the full scoreboard (today's, or this week's for the NFL),
+division and conference standings with the playoff line marked, and 10 top headlines.
+Tap any game for its box score and recap.
+
+**College** (men's) switches between football and basketball: the featured top-25 scoreboard,
+rankings (College Football Playoff committee, AP and Coaches polls) and headlines. Games are tappable here too.
 
 In the offseason it falls back to last season's final results and standings.
 
