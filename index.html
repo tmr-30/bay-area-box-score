@@ -488,11 +488,13 @@ function cleanStory(html){const doc=new DOMParser().parseFromString(`<body>${htm
     if(tag==='TD'||tag==='TH'){const cs=+c.getAttribute('colspan');if(cs>1&&cs<20)el.colSpan=cs}
     el.appendChild(walk(c));out.appendChild(el)}return out};
   const frag=walk(doc.body);[...frag.querySelectorAll('p')].forEach(p=>{if(!p.textContent.trim())p.remove()});return frag;}
+/* ESPN's CDN sometimes caches a copy without the CORS header; a unique query string always reaches a fresh copy that has it. */
+async function getArticle(id){let last;for(let i=0;i<2;i++){try{const r=await fetch(`https://content.core.api.espn.com/v1/sports/news/${id}?_=${Date.now()}${i}`);if(!r.ok)throw new Error(r.status);return await r.json()}catch(e){last=e}}throw last;}
 function openReader(id,href,title){rdFrom=document.activeElement;const seq=++rdSeq;
   rdo.href=href&&href!=='#'?href:'https://www.espn.com/';rdc.replaceChildren();
   const h=document.createElement('h2');h.id='rd-h';h.textContent=title||'Loading…';const l=document.createElement('p');l.className='sk';l.textContent='Loading article…';rdc.append(h,l);
   rd.hidden=false;document.body.style.overflow='hidden';rd.querySelector('.rd-p').scrollTop=0;rd.querySelector('.rd-x').focus();
-  fetch(`https://content.core.api.espn.com/v1/sports/news/${id}`).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{if(seq!==rdSeq)return;
+  getArticle(id).then(d=>{if(seq!==rdSeq)return;
     const a=d.headlines?.[0];if(!a)throw new Error('empty');rdc.replaceChildren();
     const H=document.createElement('h2');H.id='rd-h';H.textContent=a.headline||title||'';rdc.append(H);
     const meta=document.createElement('p');meta.className='mute small';meta.style.fontFamily='Barlow,sans-serif';
