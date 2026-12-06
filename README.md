@@ -39,3 +39,12 @@ In the offseason it falls back to last season's final results and standings.
 - Wire recaps usually post within an hour of the final. Until then the page says so and shows the box score.
 - To change teams, edit the `TEAMS` list near the top of the script in `index.html` (ESPN team id,
   league, and colours).
+
+## News from other outlets
+Team news blends ESPN with stories from many other outlets found through Google News
+(NFL.com, NHL.com, MLB.com, Sports Illustrated, Yahoo Sports, Niners Nation, San Jose Hockey Now and more),
+newest first, each labelled with its outlet. ESPN stories open inside the app; other outlets'
+stories (marked ↗) open on their own site.
+
+These come from `data/news.json`, built by `scripts/fetch_news.py`. It stores only headline,
+outlet, link and time, never article text. Searches per team and muted outlets are at the top of the script.

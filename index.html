@@ -73,6 +73,7 @@ h3{font-size:20px;margin:22px 0 8px}
 .news a{text-decoration:none;font-weight:600;font-size:16px;line-height:1.3}
 .news a:hover{text-decoration:underline}
 .news p{margin:4px 0 0;font-size:14px;color:var(--mute)}
+.src{font-weight:600}
 .lgh{display:flex;align-items:center;gap:8px;font:700 20px "Barlow Condensed",sans-serif;margin-bottom:4px}
 .dot{width:10px;height:10px;border-radius:2px;background:var(--c)}
 /* team page */
@@ -221,7 +222,7 @@ const fTime=iso=>D(iso).toLocaleTimeString(undefined,{hour:'numeric',minute:'2-d
 const sameDay=(a,b)=>a.toDateString()===b.toDateString();
 function fWhen(iso){const d=D(iso),n=new Date(),tm=new Date(n);tm.setDate(n.getDate()+1);
   if(sameDay(d,n))return 'Today '+fTime(iso);if(sameDay(d,tm))return 'Tomorrow '+fTime(iso);return fDate(iso)+', '+fTime(iso);}
-function ago(ts){const m=Math.round((Date.now()-ts)/60000);return m<1?'just now':m<60?m+' min ago':Math.round(m/60)+' hr ago';}
+function ago(ts){const m=Math.round((Date.now()-ts)/60000);return m<1?'just now':m<60?m+' min ago':m<2880?Math.round(m/60)+' hr ago':Math.round(m/1440)+' days ago';}
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 
 let cache={},S={},loadedAt=0,viewSel={},standView={};
@@ -286,13 +287,23 @@ function tileHTML(t){const s=S[t.key];const st=`--c1:${t.c1};--c2:${t.c2};--fg:$
 async function renderHome(){
   app.innerHTML=`<section class="band"><div class="wrap"><h1 class="pg">My teams</h1><div class="tiles" id="tiles">${TEAMS.map(tileHTML).join('')}</div></div></section>
   <section class="band desk"><div class="wrap"><h2>Team news</h2><div class="cols" id="hn">${TEAMS.map(t=>`<div><div class="lgh" style="--c:${t.c1}"><span class="dot"></span>${t.name}</div><p class="sk small">Loading…</p></div>`).join('')}</div></div></section>`;
-  const hn=await Promise.all(TEAMS.map(t=>get(`site/v2/sports/${t.sport}/${t.lg}/news?team=${t.id}&limit=4`).catch(()=>null)));
+  const hn=await Promise.all(TEAMS.map(t=>teamNews(t,5)));
   const el=document.getElementById('hn');if(!el)return;
-  el.innerHTML=TEAMS.map((t,i)=>`<div><div class="lgh" style="--c:${t.c1}"><span class="dot"></span>${t.name}</div>${newsList(hn[i]?.articles,4)}</div>`).join('');}
+  el.innerHTML=TEAMS.map((t,i)=>`<div><div class="lgh" style="--c:${t.c1}"><span class="dot"></span>${t.name}</div>${newsList(hn[i],5)}</div>`).join('');}
+/* Other outlets: data/news.json, refreshed every ~20 min by .github/workflows/news.yml */
+let extraNews=null;
+function getExtra(){if(!extraNews){const raw='https://raw.githubusercontent.com/tmr-30/bay-area-box-score/main/data/news.json?_='+Date.now();
+  extraNews=fetch(raw).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>fetch('data/news.json?_='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()})).catch(()=>null)}return extraNews;}
+const normT=h=>String(h||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().slice(0,60);
+async function teamNews(t,n){const [es,ex]=await Promise.all([get(`site/v2/sports/${t.sport}/${t.lg}/news?team=${t.id}&limit=${n}`).catch(()=>null),getExtra()]);
+  const out=[],seen=new Set();const add=x=>{const k=normT(x.headline);if(!k||seen.has(k))return;seen.add(k);out.push(x)};
+  (es?.articles||[]).forEach(x=>add({...x,source:'ESPN'}));
+  (ex?.teams?.[t.key]||[]).forEach(x=>add({headline:x.headline,source:x.source,published:x.published,links:{web:{href:x.url}}}));
+  return out.sort((a,b)=>(D(b.published)||0)-(D(a.published)||0)).slice(0,n);}
 function newsList(a,n){a=(a||[]).filter(x=>x.headline).slice(0,n);if(!a.length)return '<p class="mute small">No headlines right now.</p>';
   return `<ul class="news">${a.map(x=>{const u=safeUrl(x.links?.web?.href);const h=esc(x.headline);
     const id=/^\d+$/.test(String(x.id??''))?x.id:'';
-    return `<li>${u||id?`<a href="${esc(u||'#')}" ${id?`data-art="${id}"`:'target="_blank" rel="noopener"'}>${h}</a>`:`<strong>${h}</strong>`}${x.description?`<p>${esc(x.description)}</p>`:''}${x.published?`<p>${esc(ago(D(x.published)))}</p>`:''}</li>`}).join('')}</ul>`;}
+    return `<li>${u||id?`<a href="${esc(u||'#')}" ${id?`data-art="${id}"`:'target="_blank" rel="noopener"'}>${h}</a>`:`<strong>${h}</strong>`}${x.description?`<p>${esc(x.description)}</p>`:''}${x.source||x.published?`<p>${[x.source&&`<span class="src">${esc(x.source)}${id?'':' ↗'}</span>`,x.published&&esc(ago(D(x.published)))].filter(Boolean).join(' · ')}</p>`:''}</li>`}).join('')}</ul>`;}
 
 /* ---------- Team page ---------- */
 function periodLabel(lg,i){const r=REG[lg];if(lg==='mlb'||i<r)return String(i+1);if(lg==='nhl')return i===3?'OT':'SO';const k=i-r+1;return k>1?'OT'+k:'OT';}
@@ -389,10 +400,10 @@ function fillGame(t,e,sm){
 
 async function renderTeamExtras(t){
   const p=`site/v2/sports/${t.sport}/${t.lg}/`;
-  const [div,tn]=await Promise.all([standings(t,'?level=3'),get(p+`news?team=${t.id}&limit=6`)].map(x=>x.catch(()=>null)));
+  const [div,tn]=await Promise.all([standings(t,'?level=3').catch(()=>null),teamNews(t,8)]);
   const el=document.getElementById('desk');if(!el||location.hash.slice(1)!==t.key)return;
   el.innerHTML=`<div class="cols"><div><h3>Division standings${div?.label?` <span class="mute small">${esc(div.label)}</span>`:''}</h3>${standHTML(t,div,'div',true)}
-    <p><a class="more" href="#${t.lg}">Full ${t.L} scoreboard, standings and headlines →</a></p></div><div><h3>${esc(t.name)} news</h3>${newsList(tn?.articles,6)}</div></div>`;}
+    <p><a class="more" href="#${t.lg}">Full ${t.L} scoreboard, standings and headlines →</a></p></div><div><h3>${esc(t.name)} news</h3>${newsList(tn,8)}</div></div>`;}
 
 const rankOf=x=>{const r=x?.curatedRank?.current;return r&&r<=25?r:''};
 function gameCards(lk,events,myId){return (events||[]).map(e=>{const{away,home}=sides(e);const st=stOf(e);const me=myId&&!!(comp(e).competitors||[]).find(x=>String(x.team?.id)===myId);
@@ -470,7 +481,7 @@ function render(){document.getElementById('tabs').innerHTML=tabsHTML();const h=l
   if(t)renderTeam(t);else if(g)renderGame(g[1],g[2]);else if(h==='college')renderCollege();else if(LGOBJ(h)&&!COLLEGE[h])renderLeague(LGOBJ(h));
   else{document.documentElement.style.setProperty('--tc','#121315');renderHome();}}
 let busy=false;
-async function refresh(){if(busy)return;busy=true;rf.setAttribute('aria-busy','true');rf.textContent='Updating…';cache={};S={};render();
+async function refresh(){if(busy)return;busy=true;rf.setAttribute('aria-busy','true');rf.textContent='Updating…';cache={};S={};extraNews=null;render();
   await Promise.all(TEAMS.map(t=>loadTeam(t).catch(()=>{S[t.key]={err:true}}).then(()=>{const h=location.hash.slice(1);
     if(h===t.key)renderTeam(t);else{const el=document.getElementById('tiles');if(el)el.innerHTML=TEAMS.map(tileHTML).join('')}})));
   loadedAt=Date.now();busy=false;rf.removeAttribute('aria-busy');rf.textContent='Refresh';tick();}
