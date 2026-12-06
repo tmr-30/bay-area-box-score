@@ -155,6 +155,23 @@ a.gm:hover{border-color:var(--mute)}a.gm:focus-visible,.more:focus-visible{outli
 .bx tr.cut td{border-bottom:2px dashed var(--mute)}
 .bx td.sd{color:var(--mute);width:2em}
 .err{color:#c4291f}
+.rd{position:fixed;inset:0;z-index:50;display:flex;justify-content:center}
+.rd[hidden]{display:none}
+.rd-bg{position:absolute;inset:0;background:rgb(0 0 0/.55)}
+.rd-p{position:relative;width:min(780px,100%);height:100%;overflow-y:auto;overscroll-behavior:contain;background:var(--bg);box-shadow:0 0 40px rgb(0 0 0/.35)}
+.rd-bar{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(10px + env(safe-area-inset-top)) 18px 10px;background:#111214;color:#fff}
+.rd-o{color:#fff;font-weight:600;font-size:14px;min-height:40px;display:inline-flex;align-items:center}
+.rd-c{padding:22px clamp(18px,4vw,40px) calc(40px + env(safe-area-inset-bottom));max-width:none}
+.rd-c h2{font-size:clamp(28px,4vw,40px);margin-bottom:10px}
+.rd-c figure{margin:0 0 18px}.rd-c figure img,.rd-c video{width:100%;height:auto;border-radius:4px;display:block;background:var(--panel)}
+.rd-c figcaption{font:13px/1.4 Barlow,sans-serif;color:var(--mute);margin-top:6px}
+.rd-c h3,.rd-c h4{font-family:"Barlow Condensed",sans-serif;font-size:22px;margin:24px 0 8px}
+.rd-c ul,.rd-c ol{padding-left:1.3em}.rd-c li{margin-bottom:6px}
+.rd-c blockquote{margin:0 0 14px;padding-left:14px;border-left:3px solid var(--line);color:var(--mute)}
+.rd-c table{border-collapse:collapse;font:14px Barlow,sans-serif;margin-bottom:16px;display:block;overflow-x:auto}
+.rd-c td,.rd-c th{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.rd-c a{color:inherit;text-decoration-color:var(--mute)}
+.rd-x:focus-visible,.rd-o:focus-visible{outline:3px solid #ffc72c;outline-offset:2px}
 .sk{color:var(--mute);padding:20px 0}
 footer{padding:24px max(4vw,16px) calc(24px + env(safe-area-inset-bottom));font-size:13px;color:var(--mute)}
 pre,.scroll{overflow-x:auto}
@@ -169,6 +186,9 @@ pre,.scroll{overflow-x:auto}
   <nav class="tabs" id="tabs" aria-label="Teams"></nav>
 </header>
 <main id="app"><div class="band"><div class="wrap sk">Fetching the latest from ESPN…</div></div></main>
+<div class="rd" id="rd" hidden><div class="rd-bg" data-close></div><article class="rd-p" role="dialog" aria-modal="true" aria-labelledby="rd-h">
+  <div class="rd-bar"><button class="rf rd-x" type="button" data-close>Close</button><a class="rd-o" id="rd-o" target="_blank" rel="noopener">Open on ESPN</a></div>
+  <div class="rd-c story" id="rd-c"></div></article></div>
 <footer>Scores, box scores, standings, headlines and wire recaps from ESPN's public feeds, fetched fresh each time you open the page. Times shown in your local time zone.</footer>
 <script>
 {
@@ -271,7 +291,8 @@ async function renderHome(){
   el.innerHTML=TEAMS.map((t,i)=>`<div><div class="lgh" style="--c:${t.c1}"><span class="dot"></span>${t.name}</div>${newsList(hn[i]?.articles,4)}</div>`).join('');}
 function newsList(a,n){a=(a||[]).filter(x=>x.headline).slice(0,n);if(!a.length)return '<p class="mute small">No headlines right now.</p>';
   return `<ul class="news">${a.map(x=>{const u=safeUrl(x.links?.web?.href);const h=esc(x.headline);
-    return `<li>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${h}</a>`:`<strong>${h}</strong>`}${x.description?`<p>${esc(x.description)}</p>`:''}${x.published?`<p>${esc(ago(D(x.published)))}</p>`:''}</li>`}).join('')}</ul>`;}
+    const id=/^\d+$/.test(String(x.id??''))?x.id:'';
+    return `<li>${u||id?`<a href="${esc(u||'#')}" ${id?`data-art="${id}"`:'target="_blank" rel="noopener"'}>${h}</a>`:`<strong>${h}</strong>`}${x.description?`<p>${esc(x.description)}</p>`:''}${x.published?`<p>${esc(ago(D(x.published)))}</p>`:''}</li>`}).join('')}</ul>`;}
 
 /* ---------- Team page ---------- */
 function periodLabel(lg,i){const r=REG[lg];if(lg==='mlb'||i<r)return String(i+1);if(lg==='nhl')return i===3?'OT':'SO';const k=i-r+1;return k>1?'OT'+k:'OT';}
@@ -454,7 +475,42 @@ async function refresh(){if(busy)return;busy=true;rf.setAttribute('aria-busy','t
     if(h===t.key)renderTeam(t);else{const el=document.getElementById('tiles');if(el)el.innerHTML=TEAMS.map(tileHTML).join('')}})));
   loadedAt=Date.now();busy=false;rf.removeAttribute('aria-busy');rf.textContent='Refresh';tick();}
 function tick(){upd.textContent=loadedAt?'Updated '+ago(loadedAt):'Loading…'}
-window.addEventListener('hashchange',()=>{render();scrollTo(0,0)});
+/* ---------- in-page article reader ---------- */
+const rd=document.getElementById('rd'),rdc=document.getElementById('rd-c'),rdo=document.getElementById('rd-o');let rdFrom=null,rdSeq=0;
+const OK_TAGS=new Set(['P','H2','H3','H4','UL','OL','LI','STRONG','B','EM','I','BLOCKQUOTE','A','BR','TABLE','THEAD','TBODY','TR','TD','TH']);
+function cleanStory(html){const doc=new DOMParser().parseFromString(`<body>${html}</body>`,'text/html');
+  const walk=n=>{const out=document.createDocumentFragment();for(const c of [...n.childNodes]){
+    if(c.nodeType===3){out.appendChild(document.createTextNode(c.textContent));continue}
+    if(c.nodeType!==1)continue;const tag=c.tagName;
+    if(!OK_TAGS.has(tag)){out.appendChild(walk(c));continue}
+    const el=document.createElement(tag==='B'?'STRONG':tag==='I'?'EM':tag);
+    if(tag==='A'){const u=safeUrl(c.getAttribute('href'));if(u){el.href=u;el.target='_blank';el.rel='noopener'}}
+    if(tag==='TD'||tag==='TH'){const cs=+c.getAttribute('colspan');if(cs>1&&cs<20)el.colSpan=cs}
+    el.appendChild(walk(c));out.appendChild(el)}return out};
+  const frag=walk(doc.body);[...frag.querySelectorAll('p')].forEach(p=>{if(!p.textContent.trim())p.remove()});return frag;}
+function openReader(id,href,title){rdFrom=document.activeElement;const seq=++rdSeq;
+  rdo.href=href&&href!=='#'?href:'https://www.espn.com/';rdc.replaceChildren();
+  const h=document.createElement('h2');h.id='rd-h';h.textContent=title||'Loading…';const l=document.createElement('p');l.className='sk';l.textContent='Loading article…';rdc.append(h,l);
+  rd.hidden=false;document.body.style.overflow='hidden';rd.querySelector('.rd-p').scrollTop=0;rd.querySelector('.rd-x').focus();
+  fetch(`https://content.core.api.espn.com/v1/sports/news/${id}`).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{if(seq!==rdSeq)return;
+    const a=d.headlines?.[0];if(!a)throw new Error('empty');rdc.replaceChildren();
+    const H=document.createElement('h2');H.id='rd-h';H.textContent=a.headline||title||'';rdc.append(H);
+    const meta=document.createElement('p');meta.className='mute small';meta.style.fontFamily='Barlow,sans-serif';
+    meta.textContent=[a.byline,a.published&&fWhen(a.published)].filter(Boolean).join(' · ');rdc.append(meta);
+    const v=(a.video||[])[0];const vsrc=safeUrl(v?.links?.source?.HD?.href||v?.links?.source?.mezzanine?.href||v?.links?.source?.href);
+    if(!a.story&&vsrc){const vid=document.createElement('video');vid.controls=true;vid.playsInline=true;vid.preload='metadata';vid.src=vsrc;const po=safeUrl(v.thumbnail||v.posterImages?.default?.href);if(po)vid.poster=po;rdc.append(vid)}
+    else{const im=(a.images||[]).find(i=>safeUrl(i.url));if(im){const f=document.createElement('figure');const i=document.createElement('img');i.src=safeUrl(im.url);i.alt=im.alt||'';i.loading='lazy';i.onerror=()=>f.remove();f.append(i);
+      if(im.caption||im.credit){const c=document.createElement('figcaption');c.textContent=[im.caption,im.credit].filter(Boolean).join(' · ');f.append(c)}rdc.append(f)}}
+    if(a.story)rdc.append(cleanStory(a.story));
+    else{const p=document.createElement('p');p.textContent=a.description||v?.description||'';rdc.append(p)}
+    if(a.premium){const p=document.createElement('p');p.className='note';p.textContent='This is an ESPN+ story, so ESPN may only share part of it here. Use "Open on ESPN" for the full piece.';rdc.append(p)}
+    if(!rdo.href||rdo.href==='https://www.espn.com/'){const u=safeUrl(a.links?.web?.href);if(u)rdo.href=u}
+  }).catch(()=>{if(seq!==rdSeq)return;l.textContent="Couldn't load this article here. Use \"Open on ESPN\" above to read it.";l.className='err'});}
+function closeReader(){if(rd.hidden)return;rd.hidden=true;rdSeq++;document.body.style.overflow='';rd.querySelectorAll('video').forEach(v=>v.pause());if(rdFrom&&rdFrom.focus)rdFrom.focus();}
+document.addEventListener('click',ev=>{if(ev.target.closest('[data-close]')){closeReader();return}
+  const a=ev.target.closest('a[data-art]');if(!a||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.button)return;ev.preventDefault();openReader(a.dataset.art,a.getAttribute('href'),a.textContent);});
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape')closeReader()});
+window.addEventListener('hashchange',()=>{closeReader();render();scrollTo(0,0)});
 rf.addEventListener('click',refresh);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-loadedAt>120000)refresh()});
 window.addEventListener('pageshow',ev=>{if(ev.persisted)refresh()});

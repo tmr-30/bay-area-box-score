@@ -13,6 +13,8 @@ next game with TV, plus each team's latest news. Tap a team for its page:
 - the official wire recap (usually AP), scoring summary, top performers and team stats
 - the full box score for both teams, plus division standings and team news
 
+Tapping any headline opens the full story (or highlight video) inside the app; "Open on ESPN" is there if you want the original page.
+
 **NFL, MLB, NBA, NHL** each have the full scoreboard (today's, or this week's for the NFL),
 division and conference standings with the playoff line marked, and 10 top headlines.
 Tap any game for its box score and recap.
