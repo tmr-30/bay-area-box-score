@@ -40,11 +40,15 @@ In the offseason it falls back to last season's final results and standings.
 - To change teams, edit the `TEAMS` list near the top of the script in `index.html` (ESPN team id,
   league, and colours).
 
-## News from other outlets
-Team news blends ESPN with stories from many other outlets found through Google News
-(NFL.com, NHL.com, MLB.com, Sports Illustrated, Yahoo Sports, Niners Nation, San Jose Hockey Now and more),
-newest first, each labelled with its outlet. ESPN stories open inside the app; other outlets'
-stories (marked ↗) open on their own site.
+## News from Bay Area outlets
+Team news blends ESPN with Bay Area publications only: the San Francisco Chronicle, SFGATE,
+the Mercury News, East Bay Times, NBC Sports Bay Area, NBC Bay Area, KNBR, 95.7 The Game, KTVU, KRON4,
+ABC7 News, KQED, the SF Examiner, the SF Standard and a few others. Stories are listed newest first,
+each labelled with its outlet. ESPN stories open inside the app; Bay Area outlets' stories (marked ↗)
+open on their own site.
 
-These come from `data/news.json`, built by `scripts/fetch_news.py`. It stores only headline,
-outlet, link and time, never article text. Searches per team and muted outlets are at the top of the script.
+These come from `data/news.json`, which the **Refresh team news** GitHub Action
+(`.github/workflows/news.yml`, running `scripts/fetch_news.py`) rebuilds about every 20 minutes
+from Google News, keeping only stories from the outlets listed in `BAY_AREA` at the top of the script.
+It stores only headline, outlet, link and time, never article text. To run it right away, open the
+repository's **Actions** tab, pick **Refresh team news** and click **Run workflow**.
