@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:41:25Z",
+ "updated": "2026-12-08T06:41:38Z",
  "teams": {
   "niners": [
    {
@@ -51,12 +51,6 @@
     "published": "2026-12-07T19:00:23Z"
    },
    {
-    "headline": "Nick Bosa passed 49ers legend on franchise's all-time sack list in Week 13 win",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaWx2RUxZUFl4NWFxalVHTUdUVkJ6X25aNUstbzMzRVpXQXVuWWxPNHJLNDFmeldaM1AtQXE0MVZLVlQtWDdrOTljRmZDcllyVE1aVjdOa3FCNjBOek02cnpHY1h5Mm0yaFVxblF0S0NmNkZTZTg0b0RWTkt0aGxSRmcwNk04N0xUZDJIaHJIcUZTZ9IBmgFBVV95cUxQYUY3OGFSdTZwR3B4TG5vdTY3dWtqY0FJWk5KVWVza0RydW5NLV94dWswRVZuRjRCOHBjTXpRb0hNeGRvdXp2d2FRb1NFMHRrSXN1M2JKaW53eDkxR0pFV0t6a0NzQm9lOEhQSUV3RmFUb3czcVBzcUxqbmU0Y0JqY0Vod1JZemtsSEpyRWpWTlZlOHl5LV92UERn?oc=5",
-    "published": "2026-12-07T18:30:27Z"
-   },
-   {
     "headline": "Inman: 10 things that caught my eye in 49ers\u2019 Purdy-powered win over Giants",
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42TGlNVFNpeUJtZmVYa0VfdXFPbFRGeExEeDVlUkFwbmRXNlVqMXNqMTVIeDkyVkpMTWoxa1ZzYWVNSVZkYkxzYmJGQUQtUHRMN2U2MXZaZUdjcTByVVBwajg0SGRST0R2anZ5N2JpWDBKalZZRUdXMk1scUhlak0?oc=5",
@@ -67,6 +61,12 @@
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeEdCNUZQSG5raWtzX3lnRVZXMEJBTEZIU29XVmV1aTRJT3Y3M2hNU3IwVGJfd2tuYU9veFlfa0xYWk1NUWY1TEFYTWZESlBvZTA2QVVia1MxZV9nZlRZMmFNLVVCa21acVdsNk9mSGhRUWlKS0V0eGNTOVRfdC1ZYnUwQmJVQ0NoZUNYdEtwaHo2aDdoUTI4?oc=5",
     "published": "2026-12-07T12:01:54Z"
+   },
+   {
+    "headline": "Nick Bosa passed 49ers legend on franchise's all-time sack list in Week 13 win",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaWx2RUxZUFl4NWFxalVHTUdUVkJ6X25aNUstbzMzRVpXQXVuWWxPNHJLNDFmeldaM1AtQXE0MVZLVlQtWDdrOTljRmZDcllyVE1aVjdOa3FCNjBOek02cnpHY1h5Mm0yaFVxblF0S0NmNkZTZTg0b0RWTkt0aGxSRmcwNk04N0xUZDJIaHJIcUZTZ9IBmgFBVV95cUxQYUY3OGFSdTZwR3B4TG5vdTY3dWtqY0FJWk5KVWVza0RydW5NLV94dWswRVZuRjRCOHBjTXpRb0hNeGRvdXp2d2FRb1NFMHRrSXN1M2JKaW53eDkxR0pFV0t6a0NzQm9lOEhQSUV3RmFUb3czcVBzcUxqbmU0Y0JqY0Vod1JZemtsSEpyRWpWTlZlOHl5LV92UERn?oc=5",
+    "published": "2026-12-07T10:14:42Z"
    },
    {
     "headline": "Brock Purdy\u2019s latest Disney-worthy chapter: Baby No. 2, then 4 TDs in 49ers win",
@@ -95,10 +95,16 @@
   ],
   "warriors": [
    {
-    "headline": "Stephen Curry scores 47 in his return from injury and the Warriors hold off the Pelicans 120-119",
-    "source": "SFGATE",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWZocnU0b0EwQXNMUjJLUVB2QlhhTGhEWHZaQ1dvS2dQdnlodDQzRnNMTVZfRl9OUzdoaDAzdG5PZ1ZwNE5mQUVtQmpZVlVLWmhrV3M1X1BnSTRUNE8yUHBHVXN4Wkl3SEdEd2t6REpPbUl2OUNlUWRDY3RjM1lmWlJjOFVXelJSOGd5M3gwOENzb3NKZFZVRnhjdm51a3Z3dXc?oc=5",
-    "published": "2026-12-08T04:30:46Z"
+    "headline": "Steph Curry returns with 47 points as Warriors edge Pelicans",
+    "source": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ2RlNG9paVhBMktjUGFlLUwzbXJsbTNpd1hLU2hhazRSMmV2UmdsZVdhQXhuRlc0LXBrRVFQRVc4ODF6MHBaYi1sNko2d2N5alJTanJkNWRndU5SSWRPMUgySnpNSDl0dWZTYWtDc0Y3S0JhUjR5aTdUclRLUVNOcDFVSTl0dkwzeWE2aXZ6NndORDU4ZjU4VktOdFotcktRS2FVX1dvYlZ3SzQ?oc=5",
+    "published": "2026-12-08T05:57:35Z"
+   },
+   {
+    "headline": "Warriors instant analysis: Steph Curry detonates in injury return as Golden State sneaks past Pelicans",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVnJMeXBMWXp1X1Btalk5Mm56QVFLRDFhZWV2cWUwYXpadHA3NnRYRkR4OTUxMUZNbjZZalQzb1pZV2YzSXVDRno1TXVCOVJ6aXFmVDY4Um92WXJuZnBsRlVQRDVZRExGOFA4VHJOWlQ0VlV3akZMOTc3UkVRNXFHM0Y4VDlFRnJIVExJ?oc=5",
+    "published": "2026-12-08T03:50:34Z"
    },
    {
     "headline": "Finding Dele: Inside Warriors center Charles Bassey\u2019s quest to reunite with Nigerian coach who found him",
@@ -159,12 +165,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUTZ0OVhhNFJKN2VkRmt0QmpNYlNrcnVWX0JoUGNXMmpUa3dWRVYyTTFTbkt2NzFSUnpxSkdVbEpXWXVITGh6blpxTktiNEF2ZDM5Mm8xRG9XNEFsVHNjUXBsMlVPR3lweTZlSTF6ejBRTlJGUm1HOGpJVjAzYXBYejBENWk4NXY4aFVTMUV3eHg1TWdEMWNkZ0tLZklaNmwxREJyQm5ja3htd9IBsgFBVV95cUxPYmh3eU9nTmdzczh5ZnlHVy1VUXJ1eE1FMHNwWXB4RHEyRjdPQzZwNzdVVUM0TW9jTFhzRTU2Y1NxczczdFAtMUtRM1BRSnZCcVhDRUF5eDkyZFAtSzd4YzRBQlJuN2YtSVVmWDk0akJmazd5VTNqekRYWVh1c1BDM1B6S0c3VmVNSWxkbGx4ckRsZFNxRGlWcGxFSmZHQWp2R043Ny1nVVFnOXBhVnJQTkNn?oc=5",
     "published": "2026-12-03T10:26:53Z"
-   },
-   {
-    "headline": "Why Warriors are biggest winners by not advancing to NBA Cup knockout rounds",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRUZ6MURpME5xd1VDeGlyZ1p1dl9FTHRTZy1xRGprZTVkV0ZvdVJGSXpNV3dYbFplX1J2MmVlbjFoRUIwT2xLS2pCSkhkbnMyYk9qWVh0SnpxWXBxV3JlOTY1eUJ5a3RsazhpMTViREtFUFRUZVp5M0lJODVFbEpjX3dIREVEUk9RbjBPSXRyX2Q1U0ljMEpESl9sVHk5MlV1ODBZZnhB0gGuAUFVX3lxTE1vZUdoa3pwSzczMC1PaXppZDJLY0ZLOTBxdXc0Tm1TYWo1QXhUUmlidlBGRWlGT3Z5cnRKY0lDcnZGZ09YNjd4OUpPcHlJYlEtWE5tZlNhV3p0SWNpVDJmazg3NE1Jd3BkZVVTX2VMQnVWUEtRNFdtR2lRc2NVVXZTMGFZbmFtQ3UtTGJCcnlZa18xYlJQWkpqd1BGZlZvNDM2MzlvR2liSmgtNUlqZw?oc=5",
-    "published": "2026-12-02T16:40:08Z"
    },
    {
     "headline": "What we learned as Warriors blow 21-point lead, home streak ends in loss to Jazz",
@@ -261,6 +261,18 @@
     "published": "2026-12-07T20:38:41Z"
    },
    {
+    "headline": "Paint Cooperstown orange and black, Giants managers Bruce Bochy and Dusty Baker belonged all along",
+    "source": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZkVOZ1NxSHI5VG5vWG9vRnAzTG1LclBkbVNtcjg2OVJNMS1rcmRGdUYwRi1rSUxHM1BQbG15dDNpbHZjVzJHVndpNnVEQTVRMzlhRlViSmhWelByY3o4UzRRd1JRcU1PcnZFcG0yRUVzVF9EcV9GTXlLbmwweTRSS21GRUpUUnpNM1g2bTFMSXlnZXhxWjJONGlIZkc4enh5RzRlYW05ekRhYjN1aUlIeC04YnBLZw?oc=5",
+    "published": "2026-12-07T04:30:23Z"
+   },
+   {
+    "headline": "SF Giants legends Bruce Bochy, Dusty Baker elected to Baseball Hall of Fame",
+    "source": "SFGATE",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMklOOGxrUGlVT0JLTDZ6MkVLMC03c0o2aDlQWjdVUGVkNFpXYm0zZmVyWnlMa1Y4UXJxSDFwWGJuUTRUb3h3Z0g0OURQYU1EYmowbWl2STAzek94MHZhWTFfSWJqM1R5MEN2T0Y3MVh1VTRHM0NFZnNITGwwMGdEbHBWU2JZZVZ2TGpSYQ?oc=5",
+    "published": "2026-12-07T03:11:41Z"
+   },
+   {
     "headline": "Former San Francisco Giants managers Bruce Bochy and Dusty Baker elected to baseball's Hall of Fame",
     "source": "ABC7 News",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1JJY0RNM2QwVmFRLXdLZkJOZld6T25kQ3hoOWltVVd3TWZBQVM2NjdkNWp0SHJ6Nm02bWhsQkphODMxOGNiVnNGQng5RndsWkRSTXM5dktnc29zVnRnbFN3WlFQeENIaEFBRXFtUTJMQzl0cFN3SXoxbUZCQUY3VWtmZVZMR0h6aEZFTlo5VjNNM3VUNVIwYy1vRDgxczZPWUprZUpYbEZRcllYLXQtV2FwT0h3aDFzRmc4eWVuWnNmV3VLVy1v0gHHAUFVX3lxTE9TUkljRE0zZDBWYVEtd0tmQk5mV3pPbmRDeGg5aW1VV3dNZkFBUzY2N2Q1anRIcno2bTZtaGxCSmE4MzE4Y2JWc0ZCeDlGd2xaRFJNczl2S2dzb3NWdGdsU3daUVB4Q0hoQUFFcW1RMkxDOXRwU3dJejFtRkJBRjdVa2ZlVkxHSHpoRkVOWjlWM00zdVQ1UjBjLW9EODFzNk9ZSmtlSlhsRlFyWVgtdC1XYXBPSHdoMXNGZzh5ZW5ac2ZXdUtXLW8?oc=5",
@@ -325,18 +337,6 @@
     "source": "SFGATE",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0hta0liUnJGWkUyYk5JTUNnY2Z4Rl9Ta1lsYllvLXRqRm1qYkIwUWRnQk9FOEZGd2FTN0k0aDhxMTBDdzR5em84THdwcnpQSXhvUHBHeGxaQk9qTndTM0k2Yl9GWUZPLUdob1kwbmlsU2lWNjUzQzRUSGlwdkRVcDlBTQ?oc=5",
     "published": "2026-12-01T23:15:32Z"
-   },
-   {
-    "headline": "Why new SF Giants closer Kenley Jansen is excited to be on other side of rivalry",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUk13azFZNS1KVVhNM05RQW5EZlFrS2Y1Q3R2cDFOSE5wenFwZ2dTV3QwX0xlS3NWMlZDZ28td1gxb2M0UllLakgxLU04Z2JVM0pnbjM3N19Tb28xSS1iVkF5QTlfYjR4RXJ1VGJSNDZqLVNnRy11aXRFWWhDVVI0dDd1MDVhQWU0Sm5yWVlGSkR1d2V1WGladnh6OENoX2RuYnRWMnBUVWI3S0NNSXlGUGxR?oc=5",
-    "published": "2026-12-01T23:01:49Z"
-   },
-   {
-    "headline": "Giants reportedly will keep Rafael Devers after brief trade speculation",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDMxblU2eWVFVFd0NkJqejZtN0RoOWJPSTBlaGQxYlpnem15bHk0cmt6TXRjRGptM3l5NGZYUUdNZnhTakFORDZVblZpYTFGQnk5T2lnRVJhWTRKbTl0SWgtUVRSc0o2LUtxODA4a3YwZ2ZEVTFJRElPTks1RHRlT0d6ekQ4bmU3cHhTNjZ2RjdQNVBIbGFCLVdfZmQ4ZjFPRXczbkhR0gGuAUFVX3lxTE5Ba0N6aE0xWldUQlcwa2dLSklHZXprTV84UjZHbUl0c2N2cEV3Sy13R2hzeVhDaXk3dmdQcVNCQ0JsREk1ZXBVbHhqQzlKNXJaRS1aOFUwQW5CSXNBZndIcUprbGM5ay1YczRvTDNPalhZWG5Fc0J5cUdNRUtJZ0w3MEtidGFYWld3cU5QZzYxbkZoS1RfM3YzVUk4b2lfTGx1SDBGQnE0SFJzSU91QQ?oc=5",
-    "published": "2026-12-01T15:45:34Z"
    }
   ]
  }
