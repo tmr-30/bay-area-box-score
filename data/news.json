@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:36:54Z",
+ "updated": "2026-12-09T14:32:35Z",
  "teams": {
   "niners": [
    {
@@ -7,6 +7,12 @@
     "source": "SFGATE",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb1NjV0daNWlRZGFZd050Mi1OM2RGdEFWTGhxV0VhNnRleWtEa3lwZWFMSUVJM2k3N2loSENrbUg0WGJSeFZ1WjF5NU0wUlBPMmV4VU54X1lpd2lOa0w2YU82Z1FJM1phY1RweUFSTEJhckNtV2YwOFVOU0VYdmlKYmhVMA?oc=5",
     "published": "2026-12-09T00:19:18Z"
+   },
+   {
+    "headline": "49ers game review: Inside the technique, talent that makes Trent Williams an elite tackle at 38",
+    "source": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1dlWDRSMUNPWDlkSk96MF80ZlpOb3F4bmF4OUZENlE3ald5aHVXNWkzZmZZOXNadXZnR215Mm5qVU50TG1Uemd2VmNwQ0VVRXY4Vm5uZUZNTVFwMm9fejNFM002a1BBV18ySGNQNWpPeXZUQ0xpTjJTVWtkeTB2dXBNWTJ1djJsSERMb1g4VlZZMmFWNGtZV1lteHZIVjF6cDhkMGx3T1FVQVQ1?oc=5",
+    "published": "2026-12-08T22:16:04Z"
    },
    {
     "headline": "Kurtenbach: Buckner, Allen making the 49ers\u2019 trade deadline business look brilliant",
@@ -37,12 +43,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeE5kaE56dkhUck41a1pKc216S0puOUJBT1d6LXN5Q1paejczN25aNUQ1Tkxzb29ZOTFYS3NPajJaYjhHTmJIcWhaUHVMOW85RmxOWDdhUFBIc2lJSUZxaFg5b3NDWm1RSkQydkR3X0FkVERYdjFtSXdBZEF0WXh0aDJKNkRPUDVHOVFXWnNJVEhWZUZCQzEzcFFodHM3WDBkeW9V0gGrAUFVX3lxTE42ZlhQVzJDRm00NGgtNWsyeWE2Q1ZlenpwOWI0SHdRVmZvUGltakttR25UTUxyMUVnVVRTcEN1VlhBOHp5di1LUmlSZEV5LVlmaVdmcWJxUzhfTG9zX2MxQm90dTFtcW5CTFJnbTJySHVJZm9BeEJRMDF5ZmVGWkJseWxjbHZ0aTJ0Rk13NndPN05Md1k4ckJvcTl6eTlZaW5DUThiN0JOVmhFZw?oc=5",
     "published": "2026-12-08T00:07:32Z"
-   },
-   {
-    "headline": "49ers give positive update on two injured defensive starters",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc0ZfNkJxT1BWMXJqMHZYODJlSzhRME91cHRzeVg1Qm0tR0NGaEpGREFRM0NvQXNJQ1dHNE1jbktIbklPTi1qWmFvMnNtb0JvNWt6ZGdOaWFLODNld3Q0ZzJRRjZIYXNsVWowbzgyVDJZbWVnemNjbnNVS1V6Vk9RVDdRWQ?oc=5",
-    "published": "2026-12-07T23:32:25Z"
    },
    {
     "headline": "49ers' George Kittle had jokes about Brock Purdy taking a private jet to NY",
@@ -180,9 +180,9 @@
    },
    {
     "headline": "Stephen Curry returns to practice with Warriors and goes through scrimmage to test torn abdominal",
-    "source": "San Francisco Chronicle",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM2N4bnZwVkxUN1RzbDYxeVZpc1hBYzZiRVZRdk5ZbTlROUNjWlJXZFFOZXN2b2ZoS0lwSDExSmhDU0JyRGFHSUs1R1JvTzZaS3JmZnFyc3BPZ05qcGk5b2hHYUlPZEFhRDRublJGUjFONko1VUhlMVNTVU9Yd2ctZWRfcWlLMFVCV2xmMHQ0NFY0cmJqclNaRHlEdU10TGVwemx0ak5B?oc=5",
-    "published": "2026-12-04T22:42:57Z"
+    "source": "SFGATE",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWENNRlZOVjNqNXMwMXZtU3EybVVIQzRSWXRGVVNmRWh6aGFSeG5UWUYxa08xaWpsNUdMSFY1RjJoNjc4Q0hFSmYyUE02NWllSGtVNmQtbk1KZjRuVndfcHB0RFhLU2trY18xNjlkbU5oZUM2aTBGcUU4Y2N6TEoxTUpBUXItVHg1SURGMkhoVDVGVGVnNWNuNm84cXZockE?oc=5",
+    "published": "2026-12-04T22:14:46Z"
    }
   ],
   "sharks": [
@@ -199,10 +199,16 @@
     "published": "2026-12-07T01:15:11Z"
    },
    {
-    "headline": "Sharks get hard-hitting forward back after blowout loss to New York Rangers",
+    "headline": "Sharks give up third period lead, allow overtime goal in loss to Penguins",
     "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQi11MTdHRng3TjFORk5UYUhGVndVdXlwMjRlV0R6a2c5WF9oUFRSdVZWdm5QNnlnTzdYOE0zRFc5dDdCaXEwa0ZQRnNaTXdfUlg1bENzeHZaU3RSVXNJTDNHM2JJcG9MWExRYVhDbFVJTDJzdXdmREtMQlk1MkNiZTFEUFYwcHM5NWt6UEliejRzT0NC?oc=5",
-    "published": "2026-12-04T19:43:27Z"
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNREx6cVd0S1BUTmpldXhqdXgtdThVOWxPQXpXb1lYbEIxSDRRb1hkSHVvMi05MlF0UFhrNkNEdFhkbGhkd0ExWjdxNDRLa2dmYXJ5cTZ0V25WZDhBUFN4ZGU2dnl6Y1Y5M1VkMElzUHoydDFHd09xV1RVZVJrdklUU055ZUt3ajBERi1SeVlXN3FiVE8tRlYwYndB?oc=5",
+    "published": "2026-12-06T22:41:50Z"
+   },
+   {
+    "headline": "Mason Marchment leads needed response as Sharks beat Islanders to end skid",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVXdES3RTdTMyOHA0OEdRRGw5WXVwSl9RR0pmeU4wQkg1RmE2RENPSTlObUdZbldySm5lbHJXX1FrWFFyQkh3OV9IbjF3TklxdVhxbEhfOXl5Sy14SHZnRU9wWGJ0MUE4NFlSNDA2Vk1yMHJQY0NyaUNnNE9VNkRTVXFLbmk2VWFXTzN6Y1A1dEVEVWF5?oc=5",
+    "published": "2026-12-05T02:42:44Z"
    },
    {
     "headline": "Sharks\u2019 season hits rock-bottom in blowout loss to New York Rangers",
@@ -225,22 +231,16 @@
   ],
   "giants": [
    {
-    "headline": "Giants greats Bruce Bochy, Dusty Baker prepare for life as Hall of Famers",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaFZDVVNlUlJKTGoxWFRBMjJISkRKSnBIT3dUbFczaThJSlN4WEpRZWJUSWM0WS1CLVV0R0xiR2dSWlIza2FRaG1EOVFFMTNNOS1nUmNocWlmWW5lVlFmMUdkdlQ5YlZEVXBZbElmUjdXdWlfQWtOZ3E3clhCd3R2VndYbFdwLXowY3hicVh4QmstalVDOEM3eU9KampaMmN4elJmYVFxeWZFeHh3bzVYUHB3SDFUbkNLc1JR0gHDAUFVX3lxTE90b2dIdUNQNVUtWHpqQWl1TGNhNE93bTd4aEZNVUNtY3FweVR6NWFkQ1RCNkQzVlRxaWM0NU5CUkx4dGtEOVJvbkZyUGQ4akk4akJJR3VWSmxyVTEzajRBOThfbHE3QnR2TS1xVjZwdzNLWE45emlQaXVMQXlXUlMzeUZPRC0wcWk2LXlmVlA5MWpUUHBxR3lfdDhMTWtjdUw5cjFERmV6cmwtdWpMbUd0OHZvdXpGZF91VHdKQXVuak5mbw?oc=5",
-    "published": "2026-12-08T01:54:22Z"
+    "headline": "SF Giants managers Dusty Baker, Bruce Bochy light up room at Hall of Fame press conference",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOHNwdFVING5VcG9KUE5SNWVpbUZuWmFfVkVkdlRoanhyUTJkY2RJREdDZWtORlA0T1YydFg5dm05Q1JsS09rVzJvTmlSUzZiOHVEd2R2T0JLLUlKMGNmRHFsMzVPN3FqMkxlZGR5cEs4NUZ6ZjZNcDVlMHVHaVVrYk1TSlJveUxPS3NCdzc4Vm5rVjZyT0Q1b1l0SmZSa2NiMFNrOHdJSVByXzhaS2hlNUwtZzB0S1dxYVRYWUl2ZHpoVUJkSXUtOA?oc=5",
+    "published": "2026-12-08T02:17:50Z"
    },
    {
     "headline": "Kurtenbach: An awesome Cooperstown celebration for Bochy, Baker (and Posey?) is the closing chapter SF Giants need",
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUXVaNzVNVFUxSkZiUmowYVZGSERuZVg5WXFkSlZpNjIwcTJvd2VtNzFIV3QzLXRjSVBIRUx5dUQyV0hYOWhNaTFlMEU0NWx3cXgwY0JOakpsZjdsOVpsOEljYW5qdXdJc3RkNG0wLXZvYXY2RWUyc2J2Si10UXR4OHIwREVfV0ozNzNrYktJZWoybnJxZmRrOEpheVZrTk0wT2VWQWFMV3l3aHoteHZoanJzNDgxVEk3MmJ5ejQzM05WdVNQZkE?oc=5",
     "published": "2026-12-07T20:38:41Z"
-   },
-   {
-    "headline": "SF Giants legends Bruce Bochy, Dusty Baker elected to Baseball Hall of Fame",
-    "source": "SFGATE",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMklOOGxrUGlVT0JLTDZ6MkVLMC03c0o2aDlQWjdVUGVkNFpXYm0zZmVyWnlMa1Y4UXJxSDFwWGJuUTRUb3h3Z0g0OURQYU1EYmowbWl2STAzek94MHZhWTFfSWJqM1R5MEN2T0Y3MVh1VTRHM0NFZnNITGwwMGdEbHBWU2JZZVZ2TGpSYQ?oc=5",
-    "published": "2026-12-07T03:11:41Z"
    },
    {
     "headline": "Former San Francisco Giants managers Bruce Bochy and Dusty Baker elected to baseball's Hall of Fame",
