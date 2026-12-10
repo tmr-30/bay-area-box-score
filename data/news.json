@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-10T12:57:44Z",
+ "updated": "2026-12-10T14:56:52Z",
  "teams": {
   "niners": [
-   {
-    "headline": "Nick Bosa identifies \u2018one of a kind' 49ers teammate who amazes him the most",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX0l3VlZKTVJ6SmpWNDRrMFZKbU9jZ01ETjJCMGpBWnZySHVqZGtzeFg5ckQySVBJNl95WG1RNVVwdk9xYzEyRTBzc2xwQXpFT1N1bGtHTnBLbVduYU1LVmgzLS0tWHBFdVdXN3E4cm9USENKVmJ5U2dxVFI3REs1QVZTUXJsMEoxc3NBaE9CREFKWEY4RkotakxvUlYzQdIBpgFBVV95cUxPMkc0c0QzbDNHS0tqSHUwU0REbnpjQzR1TEVEc1pfSE9mSUluR3ZoazUybnJZUjMxd0MtQVJGbWpFV2N1bldHeUFqU25DMkZZU0M0Szl4WHE5YTUxakxNXy1tUDZwNlpjM3dBOExtaWVCZXd5N01mM1V5akhWQ1JRMWl4THF3WHBBb3ZlWXB0b0xhNEhhdGZza3lyYkVDdUkySl9lWnBB?oc=5",
-    "published": "2026-12-10T04:34:58Z"
-   },
    {
     "headline": "49ers\u2019 Brock Purdy mastered the art of blind throws. It\u2019s made him an MVP favorite",
     "source": "San Francisco Chronicle",
@@ -15,16 +9,22 @@
     "published": "2026-12-10T01:02:53Z"
    },
    {
-    "headline": "Kyle Shanahan recalls feeling \u2018really dumb' after Week 1 meeting with Mike Evans",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWFJRG56THZhNTRhUWJMMDVNci0zbDU5WjdnN09oWjd5aDY3MmxCZ2tsMXc4TGZZQ2JBaDJKMGlDT3B3UHJ5UjVBT29uVUNKS2pOVzFLdFF3VUFpaDBuX2N2bkQtb3hFb05pNFlFX3JHMU43VEhMOEFKWUtod0VybmJMRExfajctWUxUQUFHMUFVM3lXYTRxNXlwTVMzalBTRlgyMm52dlDSAbABQVVfeXFMUEh6c1ZjMTZRUHRrck00ZVdRWjhGLU42aXBYYnFfRVVWa3VodHNTQTJmUVRnenNrbENDdWQ0QmdlOHptRDRmVXZ0NFBmYS1XR2FRSTdUR3NwVzhwUzRJTjZtNURLWTd2ai1maWRSUG84ZHhSU2YzWFdMZFgwR3BwSHFmVFJuNzVPbXlDaWlGeXNYSXRIbnhJYmJseEdCamstbGNmRFhIUFFrbGpReExRVV8?oc=5",
-    "published": "2026-12-10T00:28:22Z"
-   },
-   {
     "headline": "Kyle Shanahan jokes he feels \u2018irritated' Christian McCaffrey energy over touches",
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdjNNZDgxcEdJTEdJczFfcGVkbHJ0WExzOU0wZ3JQNTBXU2htV1k1MkQ5WjJEbWsyVDVTRXhmOGJUbUVrZzczMS13Snl6ZG1Yd3lOczA4ekxpdDlaMW9KdlRvMzVwLTlkeGZSZGxkOXB3SXF5dG9DQkNVX2luWnRhbHdGNHFVZ3JUVDJWcDN5ZmhNRzRQSEJrY1FWVmxlRGpL0gGoAUFVX3lxTE9VQk43dGxqLWhfeGlkSnV1NFNfRmsyVzJGZDQ4ZFBuNkpsRTJQdThzcHFSQ1pXMHdfSWc2amNKbFdSTmlhb1g1R0k0QTZRZlNoVDItVkZ0RnJ5Nm1KMGgzX1d6UmdWOW9LbFVIYWJnY2d3NU5EaEJBWW5PVDNVbFYxWTFDQV9DcUFNczQwcXRmZktNWTJwd3JSekFBZVotT1h1X04wcU1mdQ?oc=5",
     "published": "2026-12-09T23:21:50Z"
+   },
+   {
+    "headline": "Kyle Shanahan recalls feeling \u2018really dumb' after Week 1 meeting with Mike Evans",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWFJRG56THZhNTRhUWJMMDVNci0zbDU5WjdnN09oWjd5aDY3MmxCZ2tsMXc4TGZZQ2JBaDJKMGlDT3B3UHJ5UjVBT29uVUNKS2pOVzFLdFF3VUFpaDBuX2N2bkQtb3hFb05pNFlFX3JHMU43VEhMOEFKWUtod0VybmJMRExfajctWUxUQUFHMUFVM3lXYTRxNXlwTVMzalBTRlgyMm52dlDSAbABQVVfeXFMUEh6c1ZjMTZRUHRrck00ZVdRWjhGLU42aXBYYnFfRVVWa3VodHNTQTJmUVRnenNrbENDdWQ0QmdlOHptRDRmVXZ0NFBmYS1XR2FRSTdUR3NwVzhwUzRJTjZtNURLWTd2ai1maWRSUG84ZHhSU2YzWFdMZFgwR3BwSHFmVFJuNzVPbXlDaWlGeXNYSXRIbnhJYmJseEdCamstbGNmRFhIUFFrbGpReExRVV8?oc=5",
+    "published": "2026-12-09T21:18:05Z"
+   },
+   {
+    "headline": "Nick Bosa identifies \u2018one of a kind' 49ers teammate who amazes him the most",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX0l3VlZKTVJ6SmpWNDRrMFZKbU9jZ01ETjJCMGpBWnZySHVqZGtzeFg5ckQySVBJNl95WG1RNVVwdk9xYzEyRTBzc2xwQXpFT1N1bGtHTnBLbVduYU1LVmgzLS0tWHBFdVdXN3E4cm9USENKVmJ5U2dxVFI3REs1QVZTUXJsMEoxc3NBaE9CREFKWEY4RkotakxvUlYzQdIBpgFBVV95cUxPMkc0c0QzbDNHS0tqSHUwU0REbnpjQzR1TEVEc1pfSE9mSUluR3ZoazUybnJZUjMxd0MtQVJGbWpFV2N1bldHeUFqU25DMkZZU0M0Szl4WHE5YTUxakxNXy1tUDZwNlpjM3dBOExtaWVCZXd5N01mM1V5akhWQ1JRMWl4THF3WHBBb3ZlWXB0b0xhNEhhdGZza3lyYkVDdUkySl9lWnBB?oc=5",
+    "published": "2026-12-09T20:40:02Z"
    },
    {
     "headline": "Inside 49ers WR Brandin Cooks\u2019 passion for flying his jet: \u2018It\u2019s like you\u2019re levitating\u2019",
@@ -236,6 +236,12 @@
    }
   ],
   "giants": [
+   {
+    "headline": "SF Giants managers Dusty Baker, Bruce Bochy light up room at Hall of Fame press conference",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOHNwdFVING5VcG9KUE5SNWVpbUZuWmFfVkVkdlRoanhyUTJkY2RJREdDZWtORlA0T1YydFg5dm05Q1JsS09rVzJvTmlSUzZiOHVEd2R2T0JLLUlKMGNmRHFsMzVPN3FqMkxlZGR5cEs4NUZ6ZjZNcDVlMHVHaVVrYk1TSlJveUxPS3NCdzc4Vm5rVjZyT0Q1b1l0SmZSa2NiMFNrOHdJSVByXzhaS2hlNUwtZzB0S1dxYVRYWUl2ZHpoVUJkSXUtOA?oc=5",
+    "published": "2026-12-08T02:17:50Z"
+   },
    {
     "headline": "Giants greats Bruce Bochy, Dusty Baker prepare for life as Hall of Famers",
     "source": "NBC Sports Bay Area",
