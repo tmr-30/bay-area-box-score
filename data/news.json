@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-11T13:34:29Z",
+ "updated": "2026-12-11T15:16:12Z",
  "teams": {
   "niners": [
-   {
-    "headline": "Why can\u2019t the 49ers get off the field on third down? \u2018We\u2019ve screwed them up\u2019",
-    "source": "San Francisco Chronicle",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPREQ0c1pJUTRRZTRFYkFwZW8xR0pGQkE2a3lzNEluRXc1bGVkUjlSb2EzdTh3NnVaRU1LeHJ0eDFIRGlCVV9rbEJFdW1kV1FnQlJ3cGVBMTBFTE1ZTF9hYnE5SWNIR1hmSEN2TEdQVXBOdi1PRm1iQ0cwNkpkcndhQ3Rnd19sdlF2Y0ZBSWpuakg5VlNYOXdOeDM2T3lQbHRxZUE?oc=5",
-    "published": "2026-12-11T02:17:00Z"
-   },
    {
     "headline": "Deebo Samuel returns to 49ers practice in non-contact jersey; Dominick Puni sits",
     "source": "NBC Sports Bay Area",
@@ -91,14 +85,20 @@
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbnZlWnVpTUNRSXphSTE0OFpNTDhFaTZVUUhnZVdjOFRBTjFMczFzV3pvYVRYMTBZUmd3ZTVGNmo5emdGUWJQX0ZiRGtFdEtIZVpzRmxyRmpRN2pjTjQyT3YtMjh6SW8zdENMblp4NTV4a2prdGFWTnNkdGtQQ2RTU2lRV3NKcUhGRHF5bkhJbXlQX29KSHJWMDA3MG91d3dtMEpfVmItd2lEZldsVXlCb25ZRFQwenc?oc=5",
     "published": "2026-12-08T13:45:31Z"
+   },
+   {
+    "headline": "Unlikely 49ers star leads all NFL players in early Pro Bowl fan voting",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYVd6LThJNzZXekNGb1FmeHdKdTJQZDBUZi1VOGE1V1p4SDE2UzdfSWxlSjZERDE2Um1HTnFybGcxbVNlRmZIQ0VDSkNLNThoWW5teWhfQ3Bzd0pVZkV3RlJkMkFXd1VudmdBOUYyNVdiVUNQdEtjaGZWd3M1cTEwNGxScDJLY1Q4WS1MUWtvOHNaMnd4bkg2X0JJa9IBowFBVV95cUxNN0U1bGlQNTBObVRhVUtnZ2FJbFVSTWozYzF6ZE0xZDNGVHZONVlZLUpJeloxbGZGbjZFTDNzeXR0bkZLTjEtWENXdjg2di1vR3JFU042eVNrUGNoNUJvQk5ubTJVU2l5V1doR3NLUHZLcHFaTHZiZDVtVlZrVmVaemFoOHJiNzB1el83TUcwUmowbjRFQ3RGMEVITFhpeXdhbjRv?oc=5",
+    "published": "2026-12-08T10:33:39Z"
    }
   ],
   "warriors": [
    {
-    "headline": "Suggestion from Warriors staffer has young 'cornerstones' Brandin Podziemski, Yaxel Lendeborg building chemistry",
-    "source": "San Francisco Chronicle",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb0x5X1c5ejJtX2hpalNySFdsRHlubzh5cHBhNlVUUl9mM1hKRTMyWkJTdzNGX2lCZlhCUWFUNDRYLU9BdlpjRkNqbzgtVE5peWt2dTdaOXZFaG1RVkNEZ1A5QWdKSzNkMVVXbklEMnZodlpQNHRQaFdSWGFVbzhobjZwZS1VQkx6OHBPN3BsY1lxaXozcWtIekliUUJzQUpjdE00c0p3Yy1uNE1ZbF9wNg?oc=5",
-    "published": "2026-12-11T09:09:19Z"
+    "headline": "What we learned as Steph Curry, Yaxel Lendeborg power impressive win vs. Nuggets",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSlVRVUp0eVhJd3BiLS1GaEI1Qm80MTd4MXRjRlN2czNzVnhzS1RPV1ZrVWN3WmU1R2NHUFoxYnAtam5XbS1naUtpYzRqVEdqcUNsMUl0TFBHUDdGa0ZBM1l1UHFjS2wxb0tMRVRqOGRWVFZHUEVJczJ2dF9wV2V6Vjk3dWdmUExGNms3d0hMOC1XSHpVVDJORnVBTlpwc0xkdkU0ejBYOTU4WkdaOWhnMmRHMEpKNk3SAb8BQVVfeXFMUDczS3FXRHc0RnhzVloyNTViNjFzZDdhdHJNVDRYWjdINjF5Z0tmdFBrMDFmWWVxU0haXzNJMHVUdmhjTnlJSjNqalNzVjZORWtHaDY3Y2RtbG5LRm5mZ05sYlg5ZGhzZ0Y5SXhlLUF0cHNjLVBjNUgyeTVUbmFNWS1RZkZpYXRSeFdNNEFuM2VSc3ZlZWFIdnVtNW94RnJ3TTRVdWI0VFg0OUtJb1RXWGxhdk5JWU9PYkNCLVl3SzA?oc=5",
+    "published": "2026-12-11T05:45:39Z"
    },
    {
     "headline": "Curry flurry punctuates Warriors victory over Nuggets",
@@ -209,6 +209,12 @@
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNREx6cVd0S1BUTmpldXhqdXgtdThVOWxPQXpXb1lYbEIxSDRRb1hkSHVvMi05MlF0UFhrNkNEdFhkbGhkd0ExWjdxNDRLa2dmYXJ5cTZ0V25WZDhBUFN4ZGU2dnl6Y1Y5M1VkMElzUHoydDFHd09xV1RVZVJrdklUU055ZUt3ajBERi1SeVlXN3FiVE8tRlYwYndB?oc=5",
     "published": "2026-12-06T22:41:50Z"
+   },
+   {
+    "headline": "Mason Marchment credits \u2018buy-in' for Sharks' bounce-back win after blowout loss",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX2t5MnZTOGlBczdwR3JSWlNILTBPZ29SbzhhNXZ0NVFMTjZNa2VvbXhiMzRxMDgzTjJ0WENTQUF4QlpPYk11ZERQY0V5RjNpTi1ERnlSdTNUU3I2bXh6aEJvakdHQ1YwZjhPdU11azJIdHdyNUNMVElpdGVMVXlzZExVVzk0OVVGTjRTbWZRLWtHUlNSMzc0TDFPZlpaVkFKMkHSAaoBQVVfeXFMUDluQmEyQTBrVHpTbTZBZzBJcURfd2FoOVRqSTBkOG5BQ3BqWXhLVE5nYjRWVWtiQ2dVSk1hWXQwal96YVNic18yVmxqTWFtQ24tMWE3UEJfbmZSaWNRUkJWSkd3Mi1hVnlTYTk3THVHV3hEb1FMdUZRNElKMkJpS1dQMXRwaDUwR2E3RWR2YWtnU1lzSi1NSkN5R0lsdnZUYVhDUlJkRlBFT2c?oc=5",
+    "published": "2026-12-05T03:37:44Z"
    },
    {
     "headline": "Mason Marchment leads needed response as Sharks beat Islanders to end skid",
