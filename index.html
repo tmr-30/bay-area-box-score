@@ -295,12 +295,13 @@ let extraNews=null;
 function getExtra(){if(!extraNews){const raw='https://raw.githubusercontent.com/tmr-30/bay-area-box-score/main/data/news.json?_='+Date.now();
   extraNews=fetch(raw).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>fetch('data/news.json?_='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()})).catch(()=>null)}return extraNews;}
 const normT=h=>String(h||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().slice(0,60);
-async function teamNews(t,n){const [es,ex]=await Promise.all([get(`site/v2/sports/${t.sport}/${t.lg}/news?team=${t.id}&limit=${n}`).catch(()=>null),getExtra()]);
+async function teamNews(t,n){const [es,ex]=await Promise.all([get(`site/v2/sports/${t.sport}/${t.lg}/news?team=${t.id}&limit=${n*3}`).catch(()=>null),getExtra()]);
   const out=[],seen=new Set();const add=x=>{const k=normT(x.headline);if(!k||seen.has(k))return;seen.add(k);out.push(x)};
-  (es?.articles||[]).forEach(x=>add({...x,source:'ESPN'}));
+  (es?.articles||[]).filter(x=>!isFantasy(x)).forEach(x=>add({...x,source:'ESPN'}));
   (ex?.teams?.[t.key]||[]).forEach(x=>add({headline:x.headline,source:x.source,published:x.published,links:{web:{href:x.url}}}));
   return out.sort((a,b)=>(D(b.published)||0)-(D(a.published)||0)).slice(0,n);}
-function newsList(a,n){a=(a||[]).filter(x=>x.headline).slice(0,n);if(!a.length)return '<p class="mute small">No headlines right now.</p>';
+const isFantasy=x=>/fantasy|\bdfs\b|draftkings|fanduel/i.test(`${x.headline} ${x.description||''}`)||(x.categories||[]).some(c=>/^news\s*[-–]\s*fantasy/i.test(c.description||''));
+function newsList(a,n){a=(a||[]).filter(x=>x.headline&&!isFantasy(x)).slice(0,n);if(!a.length)return '<p class="mute small">No headlines right now.</p>';
   return `<ul class="news">${a.map(x=>{const u=safeUrl(x.links?.web?.href);const h=esc(x.headline);
     const id=/^\d+$/.test(String(x.id??''))?x.id:'';
     return `<li>${u||id?`<a href="${esc(u||'#')}" ${id?`data-art="${id}"`:'target="_blank" rel="noopener"'}>${h}</a>`:`<strong>${h}</strong>`}${x.description?`<p>${esc(x.description)}</p>`:''}${x.source||x.published?`<p>${[x.source&&`<span class="src">${esc(x.source)}${id?'':' ↗'}</span>`,x.published&&esc(ago(D(x.published)))].filter(Boolean).join(' · ')}</p>`:''}</li>`}).join('')}</ul>`;}
@@ -416,7 +417,7 @@ async function renderLeague(t){
   document.documentElement.style.setProperty('--tc',t.tc);document.documentElement.style.setProperty('--tc2',t.tc2);
   app.innerHTML=`<section class="band"><div class="wrap" id="lg"><h1 class="pg">${t.L}</h1><p class="sk">Loading ${t.L} scoreboard, standings and headlines…</p></div></section>`;
   const p=`site/v2/sports/${t.sport}/${t.lg}/`;
-  const [sb,div,conf,ln]=await Promise.all([get(p+'scoreboard'),standings(t,'?level=3'),standings(t,''),get(p+'news?limit=10')].map(x=>x.catch(()=>null)));
+  const [sb,div,conf,ln]=await Promise.all([get(p+'scoreboard'),standings(t,'?level=3'),standings(t,''),get(p+'news?limit=40')].map(x=>x.catch(()=>null)));
   const el=document.getElementById('lg');if(!el||location.hash.slice(1)!==t.lg)return;
   const games=gameCards(t.lg,sb?.events,t.id);const sv=standView[t.lg]||'div';
   el.innerHTML=`<h1 class="pg">${t.L}</h1><h3>${esc(sbLabelOf(t.lg,sb))} <span class="mute small">Tap a game for its box score and recap</span></h3>${games?`<div class="games">${games}</div>`:`<p class="mute">No ${t.L} games scheduled.</p>`}
@@ -433,7 +434,7 @@ async function renderCollege(){
   app.innerHTML=`<section class="band"><div class="wrap"><div class="dhd"><h1 class="pg">Men's college</h1><div class="tgs" id="csub">${subs}</div></div><div id="lg"><p class="sk">Loading ${sub.L}…</p></div></div></section>`;
   document.getElementById('csub').addEventListener('click',ev=>{const b=ev.target.closest('.tg');if(!b)return;store.set('bab-college',b.dataset.c);renderCollege();});
   const p=`site/v2/sports/${sub.sport}/${sub.path}/`;
-  const [sb,rk,ln]=await Promise.all([get(p+'scoreboard'),get(p+'rankings'),get(p+'news?limit=10')].map(x=>x.catch(()=>null)));
+  const [sb,rk,ln]=await Promise.all([get(p+'scoreboard'),get(p+'rankings'),get(p+'news?limit=40')].map(x=>x.catch(()=>null)));
   const el=document.getElementById('lg');if(!el||location.hash.slice(1)!=='college'||store.get('bab-college','cfb')!==sub.lg)return;
   const polls=rk?.rankings||[];let pi=0;
   const pollTable=()=>{const r=polls[pi];if(!r)return '<p class="mute">Rankings unavailable right now.</p>';const pts=r.ranks?.some(x=>+x.points>0);
@@ -469,7 +470,7 @@ function standHTML(t,d,sv,only){if(!d?.groups?.length)return '<p class="mute">St
   let g=[...d.groups].sort((a,b)=>(b.entries.some(e=>e.team?.id===t.id))-(a.entries.some(e=>e.team?.id===t.id)));
   if(only)g=g.filter(gr=>gr.entries.some(e=>e.team?.id===t.id)).slice(0,1);
   return g.map(gr=>{let en=gr.entries;const seedOf=e=>+((e.stats||[]).find(s=>s.name==='playoffSeed')?.value||99);
-    if(sv==='conf')en=[...en].sort((a,b)=>seedOf(a)-seedOf(b));const cut=sv==='conf'?CUT[t.lg]:[];
+    en=[...en].sort((a,b)=>seedOf(a)-seedOf(b));const cut=sv==='conf'?CUT[t.lg]:[];
     return `<div><div class="grp">${esc(gr.name)}</div><div class="scroll"><table class="bx"><thead><tr>${sv==='conf'?'<th></th>':''}<th class="pl">Team</th>${cols.map(c=>`<th>${c[0]}</th>`).join('')}</tr></thead><tbody>${en.map((e,i)=>
       `<tr class="${e.team?.id===t.id?'me':''}${cut.includes(i+1)?' cut':''}">${sv==='conf'?`<td class="sd">${i+1}</td>`:''}<td class="pl">${esc(e.team?.shortDisplayName||e.team?.displayName)}</td>${cols.map(c=>`<td>${esc(val(e,c[1]))}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`}).join('')+
     (sv==='conf'?`<p class="mute small">Dashed line marks the playoff cut${t.lg==='nba'?' and the play-in cut':''}${t.lg==='nhl'?' (top three in each division plus two wild cards)':''}.</p>`:'');}
