@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:45:23Z",
+ "updated": "2026-12-14T22:57:05Z",
  "teams": {
   "niners": [
    {
@@ -221,14 +221,27 @@
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUVOdWZjeXhwRUdndURRVHR3aG5Ha18wSFFWb3VWQ0pNV0UtWTB3MTRTMGFzd3JDTmNFMUZtcl9EVXdMaWQ0SW56SVdjYnppOWExYzNEbEZjTERsLUM4Z0VDU1FFN2lTZVNwWTFvMmxhOHhGNnRWMWJDeExGT29GR1ZSYktDUmdER2RrM1l0amw4X0NraDF5UFJZaFo2Q3JaRTAxRFlmLWFBU0p4RHZV?oc=5",
     "published": "2026-12-09T12:52:01Z"
-   },
-   {
-    "headline": "How certain Sharks youngsters can help the team establish more consistency",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOTlQcHdGTGpkVWZSSXBFNGhqU3UwYkYtV0oxckdLT0NSSDZCOFNDbk9Pd2d6SnlURnoyMGFxV0V5eFhJdlVmVzdWOFNUMEJrbHRaUjRkRU0tdU9kbXJKTlI4bkx1QWN0bENzcjlHbEsyeV9HQXJOTWdhZnpDM2E3bVBhNjJmbVVnVXkzazlFWE1EbnJzSDNIQlVzZ19BeGlUTDIyV9IBrAFBVV95cUxPQ2k0UGM0ZDhhMjFZaHlGRkVIT25sUHFXR0cxb3BuVmg0MVNNYnFsQ1drNXBMQlc1SzhuUk5fSDRMRVQtaERmTk03Y05mRzJjN2tSUlhGLVMxVFpmVkZ2VHJWRl9VdjFjQlVralhDRTRoNUVSdzc1U1l0ckZPOVlOSW5yczdJVGRRdG5oUXBHYTl3M3hzSlZsRWFSQ0lGdDREVDFvclJiVl9rZFE4?oc=5",
-    "published": "2026-12-07T19:40:56Z"
    }
   ],
-  "giants": []
+  "giants": [
+   {
+    "headline": "Giants trade two minor league players to Yankees for international bonus money",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSW9xazJHODBXeDJZZGdHSWxjbV9SUG5tN2ZRWkN3S0ZrYndEdkdKZ2xfYWRfczNvT3RrWElUV0d1TWJkYndvQ2RFMHdLRFQ2SkVrZWl1MGNIZV9Yc0wxb09LekVMYW1KVjJTSk9ZMm9wVkZETnhiTTFYcTNBSS03YU9FVUtjUG8zZG4xNElHV2tlR0VWbWo0YTN2QnZ0dmY5YUh0bNIBrAFBVV95cUxQNm1lb1UyYkNaeG4tN3FxQnh5VlFkTF9OVS1XaG85QzYwZ3Z4aTk3QW5rV1pJTTBRUWlEZnpUTGQ4VkZSWHJKUWhVV1ZZdzJTY2pvT0NIMV9CR1hRbkZ2S0xNZG1ZbGcxRGFVRjd5NHozSm5Lc2RHRE5icFlCZ1RUYUVtTVBsaW9aVFM1ck1MbnByUkZfWWFBa0Y1OHdZa3hveTM0UHNPa3lZMGE1?oc=5",
+    "published": "2026-12-14T18:48:26Z"
+   },
+   {
+    "headline": "USPS honoring Willie Mays at Oracle Park with commemorative stamp, special ceremony on January 23",
+    "source": "ABC7 News",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDByS0VUUmhDRjhjY1FWNUhLU003ODlTdkVPTkJpNFFTVzhmQVRJQlRxMDhPM3lkVGZ0VmgzQkVFU0ZrMDQ4eEV4VDNFTHhEalVjclBhNTB4T3NEb3c0ZEpxNHhLTjRrRllpdFl4aTlvQndoYVlBdEVpMDFHaHhqRWZmLVJTUThlekVCUTlSYWZJcHpCYXdIckJadE81UlJYTDE5d3BhUk9VbWlDQlZKSi1MLTRTYmtIbmZTaXdB0gHDAUFVX3lxTE9oa2R4TnJUeUtWUnZTWFVlQm5nd0tRNnA1TXdlY1lRbURGTTlvbm1lMkZveXlJUjJaSHY4UFdjM3EzVjVFanI5SUdaRGFPQnpqVEY0RDYzV3ZWLWRRdXhFU1VybVozU0ZjcXhmZkhzbV9SZjhHYW1EN2ZfNlQ0V3o1MFo2ZXpMYWE4cHF5TmJ3NnNyQXRSTzZyeVVVaXF3ejVRVTJXbEJKVGcwZzR5S0V0WS1MTWRvVnRjdjlXdmVjNThTUQ?oc=5",
+    "published": "2026-12-11T23:44:04Z"
+   },
+   {
+    "headline": "Giants greats Bruce Bochy, Dusty Baker prepare for life as Hall of Famers",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbTFPQ2I3QnJIUW9qblMzTEMxSndIdG93SUxaeEppWFJMUFVZX0R0Z0pnT29JbUFtc3VxUnhXRDdNTEI5RXJlY1dPSHJhZ0RrTjBseFZ6eXZwX0EzeW0wU1h2emI5aWhiOXNtUWJpX1kzQlBHZUtCZnFqR0szZTZOSmI4MjV0dE8wX2RxeXZzSVdsNFlvNUctN3lMempQMDBRdmtDMnFmUUPSAbABQVVfeXFMUFZQSFdaa1BYVkE1cEowRWJCTnpJT3RWY2Q0eFdQUEZYMW9TTTFPNjZsXzFCRTBzYU5hNFJUcjJZN0twZUZSMFNZaEFMYkFWd1pNTmx0ZnJtSGEzc2xYZDVqbHNKYi1xVjM0eXFndWhiNEIxcUpEcl91QmhyNDNHanRvcUxoN0pnTFRGSWxieUVsaUMtQTlTRnNJRmVGWHJ2RUVuSGlNeWxFeFdieUdnNWU?oc=5",
+    "published": "2026-12-08T01:54:22Z"
+   }
+  ]
  }
 }
