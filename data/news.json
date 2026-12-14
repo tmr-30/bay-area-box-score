@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-14T17:55:26Z",
+ "updated": "2026-12-14T19:26:52Z",
  "teams": {
   "niners": [
    {
-    "headline": "A rule-breaking 49ers teammate led Garrison Hearst into an unexpected NFL job",
+    "headline": "Inman: 10 things to catch my eye in 49ers' NFC West clincher vs. Rams",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1BDU1h3R0hMLXhFMkZKZ1BtcDIwRVcweUV5MDZRS1lDdXNyU044WDdMOUFweHRFQzJmVnhMS2ZUYVNaQlVnSVZ5MGRSVXh0MXZyaG5sczBNYmRuNnNMYkZINUxxNVN6Zm1SWTl2SklKcjNOeUd3bWRJVi0wNjdRUGg4TXRHTmNvby03cFZKZWRpcy05ZkoxdXhpeHF4TjQ?oc=5",
+    "published": "2026-12-14T15:00:24Z"
+   },
+   {
+    "headline": "The ex-49ers star who now polices undershirts for a living",
     "source": "SFGATE",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMktIdTF6UGJ2WlcyZ3JTbDZWUUtaUUdvaDJHUEgxUFpSV2VPcm9mQTBLZkxfR1hvN0Y3dzNFLVpycWE2ZDNhSXdpUTZDNUVJbENYYzVrbzhPV0N2T3FlRGV0ZHlWSDBYWW1rOFcxbUwwX0J4SzBtZG5qUjZIbzFDaw?oc=5",
     "published": "2026-12-14T12:13:48Z"
@@ -25,12 +31,6 @@
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcC1vWHE0b0tDcXZGWm1nRi1EUXFaMWIyZ19pRTAyQ2lDM2c2Y2lsZ3pKUEtqbmpYeGpMLW5GNXZIMFpVRFg2UDA3Si1jdVJQTVY0U3pKTEtEU0ktX0NiYWp6eVZNVFFiXzR2UzQ5dmR0eVNDaDhEN3pUbkZOTzFTTTdYQTMzWEswT1ZPZnpZaGZFc1FOYUxkbEtGSU1EQWQ4NkRfNnBMQjBBZw?oc=5",
     "published": "2026-12-14T03:16:08Z"
-   },
-   {
-    "headline": "49ers fear cornerback Deommodore Lenoir suffered MCL injury against Rams",
-    "source": "San Francisco Chronicle",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTDFWc2t3WDlWaklEb2FuQ2RVemVENVdFMENaMHU3RWhsQnVOMmlnbXZlV0FENHpiT1NxQ29TMWNBX2l3djV0QWU4STVfNUxXZjNPcXdLOWpFdG9naWhXekROaXlEUG85cy1JcURDc2ZOaW5GNWZzdUFOZklhZEdIYmIwYkZIVjBzVFlFUWVnYzk4dFFTa21USi1qWDdUY0t0cWh5ajVadTZZN0h3MVE?oc=5",
-    "published": "2026-12-14T02:44:33Z"
    },
    {
     "headline": "49ers' Nick Bosa said he spat in referee\u2019s face 'on accident' after penalty",
@@ -174,12 +174,18 @@
    },
    {
     "headline": "Stephen Curry returns to practice with Warriors and goes through scrimmage to test torn abdominal",
-    "source": "San Francisco Chronicle",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM2N4bnZwVkxUN1RzbDYxeVZpc1hBYzZiRVZRdk5ZbTlROUNjWlJXZFFOZXN2b2ZoS0lwSDExSmhDU0JyRGFHSUs1R1JvTzZaS3JmZnFyc3BPZ05qcGk5b2hHYUlPZEFhRDRublJGUjFONko1VUhlMVNTVU9Yd2ctZWRfcWlLMFVCV2xmMHQ0NFY0cmJqclNaRHlEdU10TGVwemx0ak5B?oc=5",
-    "published": "2026-12-04T22:42:57Z"
+    "source": "SFGATE",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWENNRlZOVjNqNXMwMXZtU3EybVVIQzRSWXRGVVNmRWh6aGFSeG5UWUYxa08xaWpsNUdMSFY1RjJoNjc4Q0hFSmYyUE02NWllSGtVNmQtbk1KZjRuVndfcHB0RFhLU2trY18xNjlkbU5oZUM2aTBGcUU4Y2N6TEoxTUpBUXItVHg1SURGMkhoVDVGVGVnNWNuNm84cXZockE?oc=5",
+    "published": "2026-12-04T08:00:00Z"
    }
   ],
   "sharks": [
+   {
+    "headline": "Where Sharks have improved statistically since holding players-only meeting",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORi00RmEtalFlSkVqX3hwM3B0UlBTSFg5QzdwWHhXQU1KTThPNUVqSTZvcDFER3laOG5wQm5ONEU5ZXJEYm5qcnBfUGx5NFJhYi1pMjRLMXJ5SG54UmxraVVrVFJHNDRPa3p2M090X3c3bXhnRFY5SG5icThUc0NXMlBrNjlEVTRIRlY1cnVBWW45UzVMa0I0TXNQSFA2VEE4bE1LemJwWDR2ZERr0gG0AUFVX3lxTFBnNEVoeE1UVVdhSDhhZ2dyWm5JbkpBY1BxdGZ6VGVlUUl3dXpiZzhKLTZTR0FHLTVpMTZIRDQtZ3lrdXNndVRXbk8tMVVuTkpneHRPU3B5XzdQUjV6MXZycFBOZ3dpVG5mOFJCTk8tX2gtcVpJU2Jzc1Nrd1VvblBYaHIzcUV6YXpOeTNGYUloVFN6bnR6ZDk5b3RpRjZwTDc4MFVNbTFpR1ZNc1FEZTliQmw5Mw?oc=5",
+    "published": "2026-12-12T17:58:28Z"
+   },
    {
     "headline": "Sharks\u2019 Macklin Celebrini is showing why he should be a Hart Trophy finalist",
     "source": "The Mercury News",
@@ -199,6 +205,12 @@
     "published": "2026-12-11T21:42:34Z"
    },
    {
+    "headline": "From Jr. Sharks to PWHL: Sea Lions\u2019 Bryant reflects on return to NorCal",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWWZENDc4c1FRYjZWX1AtYmtmRV91RVlpbTl6MzJ6TWJSOXo1YmZTaHQxZXlVVTlVUVUyVENndHBqWFVjQkdiYndCTXM5N0FiN3dqSU50NEp6MDFMb3doT3Myb2F1dmRmMDB4OFNkbC1GLU1HcGNXQ3g0Qk1xb2F6WU5zbTU?oc=5",
+    "published": "2026-12-09T13:15:38Z"
+   },
+   {
     "headline": "What the Sharks are saying about Will Smith: \u2018You can see he\u2019s feeling it\u2019",
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUVOdWZjeXhwRUdndURRVHR3aG5Ha18wSFFWb3VWQ0pNV0UtWTB3MTRTMGFzd3JDTmNFMUZtcl9EVXdMaWQ0SW56SVdjYnppOWExYzNEbEZjTERsLUM4Z0VDU1FFN2lTZVNwWTFvMmxhOHhGNnRWMWJDeExGT29GR1ZSYktDUmdER2RrM1l0amw4X0NraDF5UFJZaFo2Q3JaRTAxRFlmLWFBU0p4RHZV?oc=5",
@@ -212,6 +224,12 @@
    }
   ],
   "giants": [
+   {
+    "headline": "Giants trade two minor league players to Yankees for international bonus money",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWTFBQnA3X1pRNFEwSk9Gb211OENEMzlHc3ZRVHN4aWZzS2tFbG1ReDdCbUFsLWNpSDRZUWU3WmlSOHBXMk5sVHNJMjhUQk1NeUJtaFlpYjczRWpiTlJpLVd6bEt6bkl2c3h4OFlVOTBpM1h1RFgxeGRtdFVRWEI5WU9zSWpHMkM5aFZwVi11SFhnaXRGMF85b3RSSWVOTllsR1lUUXhDOHJjY2xDeTBTWmlNT2F5VlXSAb8BQVVfeXFMTVFiR05Ob0tTcEdPRkxLNFJBdUtzQzNJR0taeUxfNk5KSmxiSThZWXc4S0c3YjZWdC14dnh6QWdBaWxjaFJlQThKc2lpeG5vUHlfUjNOeld3b1UtRzdPS2RNRFhFTUJXT3RQV0wxeUYzaDJ4UFctRjdFelFQSUgzb3h6WUdGcDNoSHNJTjJSSm16NjB5dGR0aW1YM254Z2FWMFhWRE5zcjE2RnZnRUZNQXJGMzVwMUZuLWRoZXFxWkE?oc=5",
+    "published": "2026-12-14T18:48:26Z"
+   },
    {
     "headline": "USPS honoring Willie Mays at Oracle Park with commemorative stamp, special ceremony on January 23",
     "source": "ABC7 News",
