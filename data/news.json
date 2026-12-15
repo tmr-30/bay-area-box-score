@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-14T22:57:05Z",
+ "updated": "2026-12-15T00:09:57Z",
  "teams": {
   "niners": [
+   {
+    "headline": "George Kittle sparks speculation about 49ers playing in Munich next season",
+    "source": "SFGATE",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORnBCcHFlME1NN09Ic2h0VmNPTjRQdEhlTk1kYlRBX0h0bmFxNVF0TG9SaEMydkdXTjYzNGxnLTNNbGxLWkpFLXpzOTh2Y0R3MllyWW5Ma0RuZHhWb19FRGFPbDA1YkhUblVrOGJ1TVNiZ2xnODZBaHF2T05UdXY0YUVR?oc=5",
+    "published": "2026-12-14T21:11:14Z"
+   },
    {
     "headline": "Inman: 10 things to catch my eye in 49ers' NFC West clincher vs. Rams",
     "source": "The Mercury News",
@@ -48,12 +54,6 @@
     "headline": "Kyle Shanahan shuts down \u2018stupid' debate around 49ers QB Brock Purdy's talent",
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMk5xS1BPaE4tUTNSRnF3ZXdYVjBwSnhhN0gzNHlKbGk3S3QzU05wOWphLTAySFVnU1p6N2Q1Y2lXUm4wUVNaR1loLXVxRHVRS0lpRnpMTlRfVFlxOC1FLWZWZzJMSUkzUEhJOHNodlBkaUFnTG1MMDdqeldBR2x4Y1k5Zm04ZThrUXFtZWxoQ195WXc2cWI1dUgwYU9QTzjSAacBQVVfeXFMTVBZUGRWdWJLeWxlazhOTE12R0pZTV90Sm9jVW5vOTIzNXhlenVyX1JId284dGpYeGpkVjFOQTR6d2NneThPdXhSRkdHRGcwc3BGMm1aZnpPSXZuXzltSEZ4LW1qWU5Zell0dlZzbWZmaWExTVllNktmdTBBajlNNS1zcW5jLXR4a2VrSjFUNGNqZDFTck5XTkpVdmdMZVlucFlQZER5VHM?oc=5",
-    "published": "2026-12-14T01:17:37Z"
-   },
-   {
-    "headline": "Niners\u2019 nuggets: Which officiating call had Rams coach McVay furious in 49ers\u2019 clinching win",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdWE2U0lTTGhJZ1FYWXVGeVFxcG11dU1Zem1nOThKcFhuVjJBZVVaeGQtM1hzYld1UWpoY01lcGJGODZla1pJZmxpQU1GZ2ROdnkxekM0LVFfanJieGJ2UGE0Q0tobXpRTU5YeXlqNjNETkE3MENzemNPUnBIVllpbXRjd3ZkdWItWm1KT2pOeDRFdE5fYjJYRERxWkMtLVE5RXc?oc=5",
     "published": "2026-12-14T01:17:37Z"
    },
    {
@@ -225,10 +225,22 @@
   ],
   "giants": [
    {
+    "headline": "Giants Talk: New HOF'ers Bruce Bochy, Dusty Baker share San Francisco memories",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONGFBNURlb3d3dElPbEdiNk9Pck5vTmM0ZTc3MDlETDhHSENqTGVnUEF0OVB4LTVObUVBemZhRkpXYk1nYmJOaWg1Z0xXVG4xNFJqRXRLUjU5UHE3RWZMZFNRY2ZkQTVoY3l2Q2N3cm94R3hiT1RMTFB0OFlwb1BlOWFDMVZfTkI4NVNmVjVxWDVUNkh4ejZxZG9BSzd5QjBNT3diWjduTHVZdXJZV05LM0RTRm02MXVXY2fSAcIBQVVfeXFMTkVSaEl4Znk3UUlPWTJSTWpwWHlrVnljQUthZjl2eVVHd2d6TllYR0E1VjhrT2ZKbG8tSGxibm0tNk5HR2hpSGNyWFRCQ1FTMThjeGI0alVsUlBVM0hkQlVXT3VzX3dTVTd3clQ4WW9BWDROWmRISXhnRmtjVWFsYXAxNjdyUVFubXAzT1Eza3ZlcUJFRHZJNWlQZFloQ21MWHlqQjQ0ZExETDR5U3lzT1FFSnRLR2pabXNjb0dUdkVtSFE?oc=5",
+    "published": "2026-12-14T19:15:54Z"
+   },
+   {
     "headline": "Giants trade two minor league players to Yankees for international bonus money",
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSW9xazJHODBXeDJZZGdHSWxjbV9SUG5tN2ZRWkN3S0ZrYndEdkdKZ2xfYWRfczNvT3RrWElUV0d1TWJkYndvQ2RFMHdLRFQ2SkVrZWl1MGNIZV9Yc0wxb09LekVMYW1KVjJTSk9ZMm9wVkZETnhiTTFYcTNBSS03YU9FVUtjUG8zZG4xNElHV2tlR0VWbWo0YTN2QnZ0dmY5YUh0bNIBrAFBVV95cUxQNm1lb1UyYkNaeG4tN3FxQnh5VlFkTF9OVS1XaG85QzYwZ3Z4aTk3QW5rV1pJTTBRUWlEZnpUTGQ4VkZSWHJKUWhVV1ZZdzJTY2pvT0NIMV9CR1hRbkZ2S0xNZG1ZbGcxRGFVRjd5NHozSm5Lc2RHRE5icFlCZ1RUYUVtTVBsaW9aVFM1ck1MbnByUkZfWWFBa0Y1OHdZa3hveTM0UHNPa3lZMGE1?oc=5",
     "published": "2026-12-14T18:48:26Z"
+   },
+   {
+    "headline": "Bruce Bochy grateful for dynastic success with Giants, Hall of Fame nod",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVUtDZkQtbDlReWlQZnZtR1hNZXl3R0o0YUxKc3hKX3NLU2RzM3lfclY5a0tlTzdieEZZZkF6VXdTVjIxWXhnd3ZpWlJhNkZnOTV0NzYyY1pTM3dzZ3FOMll4TWR6MWtyQ0duaXd5SGZmTW5yTUN2ZlJzN3dRazhKSnV1VUNXS0poVzk0Y3hpSVJGbnhQZFRURHZ0YmxnaUhXcEkxONIBrAFBVV95cUxOQlhGUUstNUJBOTRBZ0lEcVBMdWRmRnVmS3NYcl91S0dEYTZkVlZnTFV2dld1ZmhYVENvMEdaTTk4U29TeWNwYV93dTFjSXcwSEl5dVFZUnlBdmo2bVhHMFNnbEZEVGVzTDFyWE52Nmc2RGFNVWxFcURRUThId1RhUS1aU3ByZ3hudWYtaU1aWDBwSmVWUUJKdE1VOERNV0d3S244OFhjZUJQRk05?oc=5",
+    "published": "2026-12-14T18:24:11Z"
    },
    {
     "headline": "USPS honoring Willie Mays at Oracle Park with commemorative stamp, special ceremony on January 23",
