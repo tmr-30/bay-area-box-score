@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:24:52Z",
+ "updated": "2026-12-16T16:03:12Z",
  "teams": {
   "niners": [
    {
@@ -229,6 +229,13 @@
     "published": "2026-12-11T23:09:25Z"
    }
   ],
-  "giants": []
+  "giants": [
+   {
+    "headline": "No baseball in 2027? 12 ways a canceled season would reshape the Giants",
+    "source": "The San Francisco Standard",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd21sVS1qbTBXLWRJUWtfa0gtbUt4Z3lOSzVyd0xhN09GYmNfT05tQ3p5bW9UZVNGSl8xdUtRaVNNUExiQ3RiVjVZTlJ1OFNxNi1Hb29iR1BzOWM0YmhVekc1ZVQwdHMydzBnNGJmQUNia0N5MEZHaDBOZ0ZnQ3I0bEVtVQ?oc=5",
+    "published": "2026-12-15T14:00:00Z"
+   }
+  ]
  }
 }
