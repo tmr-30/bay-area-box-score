@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-17T19:55:17Z",
+ "updated": "2026-12-17T20:38:14Z",
  "teams": {
   "niners": [
+   {
+    "headline": "49ers QB Brock Purdy on a possible tattoo if San Francisco wins a Super Bowl",
+    "source": "SFGATE",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTm9BVTBhelZEaGNZLTJJTnpaU2pDN3ZjNzZua21zVF9keS0xLWgwSG1Qb2RUTU5fMkxTMnlmR1hDZGJrU1NDQkVJU1oycVpzbkF0am91dzVNM2wxWGxFaXNJNmI3ZU1TMXR5X3QzMm84Nzl3STRFYmE0c295bnZKMHRWVHE2QQ?oc=5",
+    "published": "2026-12-17T18:56:29Z"
+   },
    {
     "headline": "49ers-Chargers: How to watch Thursday Night Football",
     "source": "The Mercury News",
@@ -85,12 +91,6 @@
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa2hxSnk4cGxza0NqNE1OTHRGQzVMbzBva1hSZTdsSlo5cXlrZkFvR2tQcDBGcnZfOEp0MHBmVG41RHRtYXFCNjVtLW1ubUdnWFBmejBQWU9uWDZISnJDNkJHYk94VGNUWi1IQ0JlcGVxTkVjZEJ4TTZScGdrLWxJaWhPaW9DcFdBZVE0U1J6bDgyVFE1bVhRTml6VHh5azhpRG9vTnJYNVM?oc=5",
     "published": "2026-12-16T00:57:15Z"
-   },
-   {
-    "headline": "49ers\u2019 Nick Bosa: \u2018Not like I can chill out now\u2019 as sackaroonies arrive",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS1Y5ZzlOZmx6RVF3eW53anpMUFJEM0xGOHhvVkc1YmRBVDdGd0g2X2xXU0Z4Y1F4ejdmVExBNzFVbjBjaFAzS0lSMndoYWhhMVF6UjJ4d0lHU1puUllZeVNORlNRWm5QdE9LdjZqQV9nMkhVU1hrUlZ6Z2pYWDVaNXROeWFOXzJlRE5ELTYyOXlLdDJmeUUxa1U0UVRYNVBJVXZKTDFId0pMUmM?oc=5",
-    "published": "2026-12-16T00:01:28Z"
    }
   ],
   "warriors": [
@@ -137,12 +137,6 @@
     "published": "2026-12-16T20:48:29Z"
    },
    {
-    "headline": "Why Warriors' Jimmy Butler is confident in his undisclosed target return date",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRE1MVFBXZ0F2WGltc25lM2x6QV8xUDIyeWx3SVc1WVJwSjZQbE4yZjhZd2l1TnBtaFJmTzNwZFROdGlkQnltOXMtd2NrTHZnZUJPbVJOaXJaVEpGMjlEMm1NYkVKbkk0TDZiRVdwNmZveE11NnQ2Y1pNU0dKUVk0QS1wdWRtMDVUanFyUEVtR0xfNWJRb3RxMkVHQ3hmR2hSTUhFbHhqaljSAbABQVVfeXFMUHJmRDBHWVYtTVpnWmotSkhOOV9tRUtiWkNoMHRfWkFnNFhaMmwxYTI4WW5FQzdHeUxOWlhuTG90MFEzekVTbVRmZ1JaN1MzN2NkOG1Jd01jdDIwM3k2MkhqSjhGUXVZbUpsZTBveUpTTzlVZV9TSDNRVkJzeWVsUTFEakdWRlFSeDR0MWZCWGZoMDFmcElrbVRlb0VzaDZfRVBuRGJqZmFaZV91b3pjSi0?oc=5",
-    "published": "2026-12-16T13:37:04Z"
-   },
-   {
     "headline": "The Warriors are on the clock to maximize a Kristaps Porzingis trade",
     "source": "SFGATE",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamRwNFp2MXNmaDdxMUZYNzRuWEFNZEw0RTNwODRDN1dxY1VCNEVUaEZHTUl4aEw5NVdYcDdrS1lxcXVLSEtsR1lzOFB4cXpPWUszbWY5R2lLSElqczR0dVk2cWZwZXNtTlR5SnpLelRVTUw1NjhUUnMzMkVucUI3cXc4dzdCZTM4OWc?oc=5",
@@ -183,6 +177,12 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSXR3WkpFaXloTkhzcmhEdkVnTk9OamlMVzl2ZjluRVcxa3c3Sks3RldaNkxNUDdvRktVSHczSml4TTdYcXBzV19DS0ZvXzNVbjdSQUhQYl8wTXEtTEJ4UXQyZkMtYm1qM0dPVlJoSy1vbmpudXpvcmp5U2xDc3N3MWZBSC1HejRKT0ZlWXo5UkxCUzhMRTkwRTJsVDVkc09NYmUzT0EwRXN6eEw5LU530gG3AUFVX3lxTFByb2pwcXcyRDA4YnFZRndmZHQtbGNmWnY4cU9SdHdNV2h5NHMwQmotUlBPUHRpLUtjbmlLVkpNSzVSZThfc29tUFRfSHNsQVpfOFQ1emhtTWFISGNUMHRUcnphc1h4SkN3VmVUMHBUMGdMdzE0Tm9ldGk2V0dob2hBc2JJSllPcWlQZ19PLTU1TnJKSlQyR2hGOTJNTlZnRDZHVDJGV19KZVRRaXFCNUdvZUZINVlSZw?oc=5",
     "published": "2026-12-14T22:46:57Z"
+   },
+   {
+    "headline": "Steph Curry became the 3-point king five years ago. Will anyone ever dethrone him?",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQXgyTnVYVWlyS0h3TW8tMGNILXViMFpLdWxPRWtNb3dQV2ZKMmpsN19MZmQ1VmFBNmhLb0hUMl9XRXdOcVdOd05Fc24weUlqUEYza2pvUU53Yzc3Y205SHp4UzBIdjhiVVEtWXpBei1TLV9pcE1zTjVfeTAtZktISlRtaUdvbVRFbng0QkwyQ0RKT09naUVOcG80N3NNWlZSRVE?oc=5",
+    "published": "2026-12-14T15:05:17Z"
    }
   ],
   "sharks": [
