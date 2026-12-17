@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:52:06Z",
+ "updated": "2026-12-17T02:45:30Z",
  "teams": {
   "niners": [
    {
@@ -13,6 +13,12 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSFVjbkpFUG95U0h5a29hODA3aVMyWDBoOXVhQ2lOUTlQQl9ySUlYdW52NkZ1cjJLZ3JGSTl1NDkwalVBY2hrd0MzWHVibFcxX01mNUtHV1ZjMEVDX3E4RERJQlEyTU5HRUp6VHVLNTJSclVtdGUtd1I1UTZUdV9oS0g0OVV3MDNySTFiemh6RzF0bTI1aTcwTHJnb9IBowFBVV95cUxQNnNHX2xOazRTaHJQX2d3aEV5clhuMHBCaEFpTkF3NmRuY1pCSTVUX0tReEo0ek04OGtBMVJkUVlaRkhscnJFb2E1ZnJIaDdLSS1pZXRVYUpMTEphajZQMWsycFVUSUt1bXJMTmZNV3lOOTlqV1Q1d0VUeTk1TGRGMFY0NXZnUzhfc0hYODdMYnoxbm5ua2dCM1R5YjZmcjBteTFZ?oc=5",
     "published": "2026-12-16T20:50:14Z"
+   },
+   {
+    "headline": "How 49ers, Chargers took divergent paths since August practice",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYlk1cV9JNktidXlKTWJRelFsalgtU0pxd2pLVlFuY2NzSHdXVHZjNl8zLUdfU0p0bmtObFBib1RPazVwSF9Fc3B1U0lTYzBjbWhYRUhKUlVfYU15QlduNTh6VnJrSmVUZ1ZoUDFLRDhraVBoSHUyUlpYM0M5VENyYzBrX1JOMmRDZ25wMHJtN3ZLUQ?oc=5",
+    "published": "2026-12-16T20:17:50Z"
    },
    {
     "headline": "Kicker Eddy Pi\u00f1eiro won\u2019t discuss his uneven season. Will 49ers risk a change?",
@@ -85,12 +91,6 @@
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFhOM2R6cndwQlNiUnFiSjk1WWRJMFhMMlFoZ2QyekMtYjlqTzRnbjBoSWdNWHR5SDlYV2c4VHAwTGJmRWZuMDdDZVU5Z2JPTndTcDEyZmZmN29YTmJKd216Q3JXLXBoZVB3M05aVm9fbldCbksycUFZZWNXNFZseUJQR2lvNkdVcHowd3A4SF93Z01sR1B1RXU5NVRkLUJC?oc=5",
     "published": "2026-12-14T12:30:17Z"
-   },
-   {
-    "headline": "The ex-49ers star who now polices undershirts for a living",
-    "source": "SFGATE",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMktIdTF6UGJ2WlcyZ3JTbDZWUUtaUUdvaDJHUEgxUFpSV2VPcm9mQTBLZkxfR1hvN0Y3dzNFLVpycWE2ZDNhSXdpUTZDNUVJbENYYzVrbzhPV0N2T3FlRGV0ZHlWSDBYWW1rOFcxbUwwX0J4SzBtZG5qUjZIbzFDaw?oc=5",
-    "published": "2026-12-14T12:12:13Z"
    }
   ],
   "warriors": [
@@ -187,6 +187,12 @@
   ],
   "sharks": [
    {
+    "headline": "Sharks rookie winger grateful for NHL experience, however long it lasts",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNWJYdWh6VDdrb195ZUdyckU5Slg2UERxRVpaY2I2TVFYcFVERTBRNmg0eGV3YXpPSDhfeWV6eUV5dnd1LVgzclVjTkxuRGFfUE5iR0Y0VE9yZ3A4Z2JGNjUtT2lYTlVOamZZWDk2U2pyRlBJR2Y0TlowMzk5Y25JWmNPbHgtS2pFc3RwenNB?oc=5",
+    "published": "2026-12-16T20:54:46Z"
+   },
+   {
     "headline": "Sharks winger \u2018flying\u2019 in first practice with team in nearly two months",
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNkJLX3lNekRKN3NGejJFT3FzUzV0cFZWU1dTY3M0VUhxWUJtZl9kWWNfelN5UEZTVEo0VjhlYk1SazdjM1JPTEYtMk93TkN2d1NmZXNMVS1EZGI2aWpxVkt6ZkdXdFo4VmRZY1VhQ3NvWUJkQVdhZWM1X2otLUpRaGNzTnhraFY0ZHB2cGQ0eTd2VWI4Wkww?oc=5",
@@ -197,12 +203,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNnFsUER2N3YzRktwWUhIVVdhMElSNVpCdTRWdi05UFR1dGk3aS10Ynl4MlczdE1kRTlpbVRGUDBHbjNqaG5oUjRrRzUzdDZyUm1BNVBWdzhreU1nZW5FaGF2RGt0UTFqRlpfOXh2X0NBc2F5djBPR3c0dFZDb09oQXZLdkNWdlFfT3FDcWJVZjdjd1BnemZPbFRBV2hsckhfa1pGcWJHeWNBeHk40gG0AUFVX3lxTE1Xamp0YWRUVjFVOEt2T0N2NzYtR0dUSVBld1dTTF9VODY2dnZUQnBZVS13bW5aM2dGaFpibldHbmwwampLLUdsdjgySGFxb1pfSnZMVGswY1NPNW9NcVhiRWdnTUJ2a0oxUk1pcVVSYklmZGxGc24xUjhtWUl3a0F2ZHU2MGJIUGZMMDVaWEFJa2V2am5xRzByeXVuU016NWdQeEZEeW5RV0ZyME13UlNNOGpaRg?oc=5",
     "published": "2026-12-15T05:57:01Z"
-   },
-   {
-    "headline": "Sharks\u2019 Celebrini, Stenberg join elite company in win over Vancouver Canucks",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaEtsLTlvUWFGNjlaYjZmYWNSRi1RYWVWdUZTaFIyTWdpb2VCRlNXcFRiOExIaDAzMndsQlpIRHo2Smx5dGJvTExjcGE0MXd0b0tYRWI0VlJ0cDI4WXNnUVljYXpZczhQSTlCM3pzOGF3NmtKSkZ6RGJDVHVrMDNLWW1XQ2RLWjBESEc3Q1gtZldfQWJhYnJxWC1tYkJxakpJQ2RMT0tyYnk?oc=5",
-    "published": "2026-12-15T05:43:05Z"
    },
    {
     "headline": "Sharks\u2019 Igor Chernyshov could return soon, setting up interesting decisions",
@@ -233,12 +233,6 @@
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZjlvY28wZkI5WUMyVWtaS05UajMzUTh2S0o1ZG0xMnd5MlZQTU9oM1Nhc1YwNktpREE5Qy1Rb0o2TEtSZWRVbnlYbVd2TFN3ZVNZXzd5eHdQTGctTUVfWUxLZ2M0MDd1WFdSekFES3RBbXRnbXhsTjdMRUNFSmVabHhqZXJrN2Q3NzBHX3JSUXUtLWdCTEtZc0J0bndES3F0Q0E?oc=5",
     "published": "2026-12-11T23:09:25Z"
-   },
-   {
-    "headline": "Sharks\u2019 Kiefer Sherwood clears up why he didn\u2019t fight Kings defenseman",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNERVT3g5WGJyZ2cwUXZLYk5kX1d3UVlOb3BEcGRCS2F3TGRPTmJ2RWlGV3ozdmFKdzhTSFprdk1NLS10akNROGFaZzJab05UTjB4ZHJwMkozLW1IMUxOLVlTa0FDNUR1S0M2cUhVd3B6bDNaeHVUYXJXbjRrdUJSNFhBbjBVYmpSaVVQSGVIcU1TT3RNdGlXUzlSQlE?oc=5",
-    "published": "2026-12-11T21:42:34Z"
    },
    {
     "headline": "Sharks\u2019 season hits rock-bottom in blowout loss to New York Rangers",
