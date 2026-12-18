@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:11:52Z",
+ "updated": "2026-12-18T23:51:19Z",
  "teams": {
   "niners": [
    {
@@ -247,6 +247,13 @@
     "published": "2026-12-12T13:19:46Z"
    }
   ],
-  "giants": []
+  "giants": [
+   {
+    "headline": "SF Giants, Dodgers no longer allowed to modify jerseys for Pride Night",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnVRdDRFWUZmbUVDNEpfQVhwM1g5OU04SEs0RnNGdWM4OExPby1qN1JXUFM1RmJJSjRnUVF0NnY1WXcwazdYVHZ2bmRjZkY0R3pXRmE0VngzZGd2RnEyUVYzeWpFVVpIbmM4bmFTbjAwOHpvTk1JYjA0bUJyMEozTXVwcm1EeFY4YXpvTnV2TDhzQnJCaHRqOER5VWVLWHJIaGFhRW03dkpVd1lzcEE?oc=5",
+    "published": "2026-12-18T23:20:04Z"
+   }
+  ]
  }
 }
