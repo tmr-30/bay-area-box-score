@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:20:09Z",
+ "updated": "2026-12-19T19:51:28Z",
  "teams": {
   "niners": [
    {
@@ -25,6 +25,12 @@
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeEo1Sm9QZm4ta0wzNGNqWWlkcnZ1NEFYYzNxdG93Qmlka0tHUDYycVY0LXBobzR5QUkxT2QxWmtPem1BTTJLeVFvSUM1cnhVX05aNEZrcS1xbWt0d2UzTEpSR3FnWHRwcEViaENFcldYd211WW5HaWtkOWF4Nm9jOW9abDFhU2RNZU9vWjdzekYxV3NJYXI1bGk2dllxS0c2?oc=5",
     "published": "2026-12-18T20:26:58Z"
+   },
+   {
+    "headline": "49ers have a new fan in Justin Bieber, thanks to a former Chronicle \u2018Athlete of the Week\u2019",
+    "source": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeTYtaktmTHlVOGpsclNBS3hxR2paaFp3UjZOdkVEUGZyMGo1ZGFuSUtFS3NjU2gzNmt3Z1QxYlJqb1Fmb25JcXNnVWRtb3pvMWpxckRFbmRaMmlnTXNsdmZ5a2w0YklqM0laWTU2eGdINkE1MUlqeGVnWlplZWluUUl0UmtDbGRfdEI5MFF0bW8?oc=5",
+    "published": "2026-12-18T18:43:23Z"
    },
    {
     "headline": "Kyle Shanahan opens door to 49ers kicker change amid Eddy Pi\u00f1eiro struggles",
@@ -85,12 +91,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV01yRDNxMXNUa1NENmdrcFA4djJMZUViMF9uR3R4VHQ4X1dWVWhaclkxZ2NMaHRyZUY3Z1I2R1l3azEwNjI4bGpKbWZZRnBGMTRrSGtFOF9NM2lQRDAzSTFYSjloTjJDQ0I2R3dUclI3WV83aEdxUS1WdXpUa0FiQmx0YXBqRXA2bjFvN0stNEdSckxIWnZncTRQeC1pZWhwNi1vaEs1SC16d2QwX0NFctIBuAFBVV95cUxQdFhnb1htZzJGVWdDYldpTlFxV2haNGtlUF9nN2hHaFRiUDE3S3ZJVkZsbUNiWlJ0LU05UUlHQ01ZRkhLOFRGR3RUOWlsU1VYa1Q0SmVITEszY0ZUVm1QeHZVZm1vWEZjOVAzcWhuNDhISkpwWFJFa05XbXM4YlR2Mk5DdnFteGxtb3VuSUZma3B2WUNtaWR2WkJQUlQxRk1jMk92ZlEyNEVYUHI3eUFyYkRmUlExNmln?oc=5",
     "published": "2026-12-18T04:29:39Z"
-   },
-   {
-    "headline": "49ers WR Mike Evans limps to locker room with new Achilles injury",
-    "source": "SFGATE",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzUyYURiZlR4NmV4Zmt3TkhoRW12SDBSWmpaOTlxRFBMSENBYXBOUklOX1lsVmYxa0NHRmtLZGQ0bzYyM2hKaWtwWGJEODJZMU1wdTYyTGpfSURkUk42SnA2YTRMc29XeGw5S25HRDNvLXdHZGhmeTlJTE9sNmZJVw?oc=5",
-    "published": "2026-12-18T04:09:25Z"
    }
   ],
   "warriors": [
@@ -253,6 +253,12 @@
     "source": "SFGATE",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTnVuMVBKSG42UWxLVnp4OEkxNU5SaHRpT0NsQThMSUZ5Y2JEYnZ5QjAtTXZhWXNOamp5cER3X3NPbHRMbHZ3RkdLSG1ZQjFhelpIeElzWjJPN0J4NEs2QUw4X0lLNHNIOXlpUWdTbVd0bzdRRWh6NDItaVItendpUGVjTjZtTVl1?oc=5",
     "published": "2026-12-19T00:59:12Z"
+   },
+   {
+    "headline": "Giants issue statement as MLB bans Pride Night hats after \u2018needless' controversy",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFlidUg2aUlJaEdoQ3luanRqQjF6NTN5OGpyZV9LX0YzSDNVR3JvWDc3enlSa1RyTTBTWXFySERiWmtnYjFka2xOczVDbkowNktLQ2Exd3FVWUFrV0JORXFtNDZGRnRuaENXUFVNREdRV3RYVHkzYXZicDZTSVhpdkdyNHY5RWphclV2eXBxaUFfT3Q4ZHJ5NVRR0gGiAUFVX3lxTE55U3czamJfMjdLb05BVTdtZ0kyQkVOWGxHNU1Vc2FQY3RHUFRDX1NFNHBBTzVjVnk1M1B1UDVsMXczbW5ILVZHUVlmdmxRMTRObmZLRGxaSTdncFUzWldCaDlESXBVWnhNd1hjX2dtdExJQm9DQlROUVlHWHVBalJ5MzRJTDl0UnRsbWwzZ01paHlndUotYjM0d18zZFBJSnNLQQ?oc=5",
+    "published": "2026-12-14T18:48:26Z"
    }
   ]
  }
