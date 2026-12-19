@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-19T21:10:15Z",
+ "updated": "2026-12-19T21:52:08Z",
  "teams": {
   "niners": [
+   {
+    "headline": "49ers game review: How Brock Purdy has found a sweet spot thanks to violent thoughts",
+    "source": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFZoaFNXd2Rhdzl4cFdGSm03eldBSExVOGdISlpLYlZwbzZTeWlPQnhUU19Rdld4Tlk0UTVjajNPenZpOWpwM01CdVlRMUZNalNtLXVoTE1yRDdvNWdXNTZ6S2lQS25vUV9HTnRFZm1TTFk2UmItaWUtbDhfcjFpYU9VY1EwN3RZVnIwX1Z2Y1Z3QWhJRTMzMXFlOU56bTJtdUEtSlZhanQwVG5kbUE?oc=5",
+    "published": "2026-12-19T03:25:20Z"
+   },
    {
     "headline": "49ers' PFF grades highlight tale of two halves from Week 15 win vs. Chargers",
     "source": "NBC Sports Bay Area",
@@ -85,12 +91,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQkF4ckxkbVhlUjg0aWhKUEZlLUxzUHBhYjJTYjRleVdVQVpCTmhnNUFoNTBXZUZMbzk0NjlXWnMzTjNoOG01R01jYlFzb3VkZEk1ODJKLTRPZlIwWmZhTFdseS1iYWl5azB2dV9DZWtuRXFlZlN6Z0VzaDI3QkVYellRV2pvS0Q5UkhsRkJBdGQ5Wlo3b1VVY0g0OU5RWTE2NUhkUXh30gGuAUFVX3lxTE4teWNSQ1hCSGZoTlJTTUZjcnhnWlBqeXlzdFdBMUEycS1WU0loLXo5S2hVRFczY2VFR1c3UlRNSjVWQy1GZm1uZElVbFJnMXRGVHZYOUtPS0s2ZGdNa0QxV2NjSzBlZHkzVm1pNTduZmRrQzlwdC1Lcm15WS00Z0RiTTZIOEtoZEQtaGF3clhTcEhFVmhKLWJtODl5OHFhVmtESnBfcHFDWGh0WkdCQQ?oc=5",
     "published": "2026-12-18T05:27:21Z"
-   },
-   {
-    "headline": "Winners, losers as 49ers top Chargers 31-21 on Thursday Night Football",
-    "source": "NBC Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORk9IYkMxZlpHUnNQa0ZkTFFzVV90MDJEWVd2cXdMei1ad05FeHNsc09oaEFlZHQxdXZ4SlplUDMzYnhtczZfZnlwS1N2Y3VKLXQ1aTM3cnJ4VEVSM29uLWJ1S0RvUGlPcTNHSDZkTFU5SW5SdjNCTWNuUzI0Y2l5cng0NklraW9zNFRLdmlTUdIBlwFBVV95cUxOWkxqT1FNU3c1WGNLRjI5MW1Pb2dIZDM1ZXBkd1ZteHBqc2VWNDZRdE9kU3pteXZnek5JdE1vanh1bzc0dk8zaTNpRTVLZkYzYVRiMFpYUXl1V2hRZkY2dzhhRUtvVG9rNDNEX25EZUt5NHFObUd1U0lkZUx0Zl8xZXlFaDFPU2VtbEJMN0V5TEtGcVB5UmFj?oc=5",
-    "published": "2026-12-18T04:38:34Z"
    }
   ],
   "warriors": [
@@ -253,6 +253,12 @@
     "source": "SFGATE",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTnVuMVBKSG42UWxLVnp4OEkxNU5SaHRpT0NsQThMSUZ5Y2JEYnZ5QjAtTXZhWXNOamp5cER3X3NPbHRMbHZ3RkdLSG1ZQjFhelpIeElzWjJPN0J4NEs2QUw4X0lLNHNIOXlpUWdTbVd0bzdRRWh6NDItaVItendpUGVjTjZtTVl1?oc=5",
     "published": "2026-12-19T00:59:12Z"
+   },
+   {
+    "headline": "Giants issue statement as MLB bans Pride Night hats after \u2018needless' controversy",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFlidUg2aUlJaEdoQ3luanRqQjF6NTN5OGpyZV9LX0YzSDNVR3JvWDc3enlSa1RyTTBTWXFySERiWmtnYjFka2xOczVDbkowNktLQ2Exd3FVWUFrV0JORXFtNDZGRnRuaENXUFVNREdRV3RYVHkzYXZicDZTSVhpdkdyNHY5RWphclV2eXBxaUFfT3Q4ZHJ5NVRR0gGiAUFVX3lxTE55U3czamJfMjdLb05BVTdtZ0kyQkVOWGxHNU1Vc2FQY3RHUFRDX1NFNHBBTzVjVnk1M1B1UDVsMXczbW5ILVZHUVlmdmxRMTRObmZLRGxaSTdncFUzWldCaDlESXBVWnhNd1hjX2dtdExJQm9DQlROUVlHWHVBalJ5MzRJTDl0UnRsbWwzZ01paHlndUotYjM0d18zZFBJSnNLQQ?oc=5",
+    "published": "2026-12-14T18:48:26Z"
    }
   ]
  }
