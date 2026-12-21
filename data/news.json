@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-21T20:19:29Z",
+ "updated": "2026-12-21T21:39:43Z",
  "teams": {
   "niners": [
+   {
+    "headline": "Inside the 49ers\u2019 \u2018Bad Hands Club,\u2019 where busted fingers are a badge of honor",
+    "source": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYXpjc3dzZWJpcU1vYVMzVTBrOTFhSU9xb25Qa2tXdTdqdEZiUV8xYnp0OFhMVWpIWENZQy1RMHhNRGxyRkctekZkMFFlaGlBeE9Mcm01TV8tUVFYNDd5eEhLRm1iN25oblZFbER5Rm5iaGhWRG9TVE1CdGZqdjlrV3pJS01lWDdkZF9FcXdCc0JnT0kwX05HZFV6MkpzUm9Qc3JNWENwQQ?oc=5",
+    "published": "2026-12-21T20:02:06Z"
+   },
    {
     "headline": "As Bay Area cities court the 49ers, Santa Clara faces a dilemma: How far should it go to keep them?",
     "source": "The Mercury News",
@@ -85,12 +91,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUE1RdDVKTkdpVEN2eHByRXM5VlY0d0lSdjBnYUh2TTc5dG9tRV9YVVU3T25wUTAtcTFQbnJ1QWJ0cHB1VU1rakd2V1Y2S2YtQUZ6SlYxY0UxX1lYQXI0MTRuLWtQZ2xWNUdBMTQtenA1bmxmMm9fYnVsY3M3SWNiVXp2ZWVXWlR2S0RiZjJiSVNrLUE0NnkwdWh2ODc0UGduRDFtdEw2NnnSAbABQVVfeXFMUHRQRDFnRFRHQzh1aFdRUU1oYUJuN2tHT3JyMG5ia2pHb0U2M3lqVjRXQ1RFaWk0eDJIcnFSajRkZjRKUnJsOFlPNHQxNWsyY0NTckhXb3Mxem83V0F6enRRUFpxaWJySE5EYnM3Q0xpbi0wOEEyZmhROUJ0VnJwd3ZwZW5rUkg0Q0dCeDl4Y1oxV0tiRGNOYkRuSmlsYWxQTU00T3NGVEtNM01LeTQ0TFo?oc=5",
     "published": "2026-12-18T08:46:40Z"
-   },
-   {
-    "headline": "Kyle Shanahan reflects on \u2018frustrating' Eddy Pi\u00f1eiro miss in 49ers' Week 15 win",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc2lySElQRWxRZGdreWN3RmZEMWxxWmtod3lxeDFGdFg2VmpaV1JNckI1X2hmcHZEYUZuTjlIbEtfQ2RjVjN5b3ZlOUxpRzlCMXlBcUZQLWtUS1NhUVlMb2UtWjFjOFVKekI1M0M1dG8tMDhQOTZWNG9uUEk3OW5KaDcyWTRjaWJkNlY0dWhxa1ZsNWNUV2M1dkVJRDB4RGJDY0RsZjM0QdIBrwFBVV95cUxNTmRKVkhESUl3MXlFaV9aaWFkNm5WNTU4QU5rVjEybjRYNVNobGZuRUl3Z0puTDRNaGZtakxsNzFFMjFEd0JQWHdNSXlOeDFpMTRBSzRHdEV4aERaUUh6T1BwU2N5ZjlGUFB6QjQ0TWZjaFN2QWtuNS1xRFhDRnk2TzJuQjUwb3dkZFVfd1c0UVRVOHFoUVpEcUJteTl6TjJfTjFIM3l0b2lDTUthRXo4?oc=5",
-    "published": "2026-12-18T05:54:22Z"
    }
   ],
   "warriors": [
@@ -267,6 +267,12 @@
   ],
   "giants": [
    {
+    "headline": "MLB bans \u2018Pride Night\u2019 uniforms following SF Giants controversy",
+    "source": "KRON4",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNTkzOTBFVFpsMTdDOFJoSHY4WHA4bFdGY2FFeWdTT1Y1MzFPUDdpVldydVBrMzVSQXVfc1hHWjhEdWJjOVpCV0xiQUJjRDNWR2pVRmpHM3JVa2RyYmtOYnU2eDh3SExMb0d1LUE1MElXelZjWE9rVTlKblhGYkxYdWE0Z0VqcDN4MjJRSy0tbThMYUNtZERFeXFPcjM2RGhx?oc=5",
+    "published": "2026-12-20T10:43:19Z"
+   },
+   {
     "headline": "MLB commissioner says to clubs including SF Giants special Pride Night uniforms no longer allowed",
     "source": "ABC7 News",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYUFZUUs4UEZzOFhmRllKN0dLUnR4cWw0a3RiV1l6MXl3UkRRZ2ZVMDh5MnBSdTh2RklMdEJXXzZZbUF4S2N5ZHV0UmIwdEhkbzk5Y1JNbzFJYS1ZNVIwZTRGN0lzdnh2TWJscE96akY3RkdyNWhaSlNsTjRpdmQ3NUVPOVZGekthREd4bEVpVXcyRm9YeFlWaEcwaDgwMmxpeG02bVM2RlRTUQ?oc=5",
@@ -279,16 +285,16 @@
     "published": "2026-12-19T03:44:46Z"
    },
    {
-    "headline": "MLB bans \u2018Pride Night\u2019 uniforms following SF Giants controversy",
-    "source": "KRON4",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVEZvcTZhVkxwOXotdS1meWxvdm8wMFJ2OTZVZzB1REYzVXItRG9jdnE4SHl0NmhXRHZMTHlCVlhwY3g3LVJjcGo0VERaSXRZVVhZTmRMLTVqS1ZIMFRsODVXa0tkeWE3ZHh0aEZraktSOTJ5THhaX294Mml1eDdiYTNfRU45b2NzY3VKRGpxMUlMWjNucWdyQkVqUzJUSVXSAaQBQVVfeXFMT3VlTjU5U2ZYd3M0TmJDUFQyWVJVaUJaTHQ0R0NZVHVaamRZTmh3TldWYlUxTkVBRV91OGpINWZHTU1kaUk4dk5lQ29YNE1PdmxvZTJLdlZXQmlfTGRrekNqamJzUUxzLUVZcUd2M1NfcXhOUFJXUTZSZ0hJVUZFU2hBT1FCZ0RCVjV2M1VwdWVaaU5WamxHWDhvMGRtZzJhX1BBOFM?oc=5",
-    "published": "2026-12-19T01:09:09Z"
-   },
-   {
     "headline": "Day before MLB banned Pride Night hats, SF Giants host drag show holiday party",
     "source": "SFGATE",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTnVuMVBKSG42UWxLVnp4OEkxNU5SaHRpT0NsQThMSUZ5Y2JEYnZ5QjAtTXZhWXNOamp5cER3X3NPbHRMbHZ3RkdLSG1ZQjFhelpIeElzWjJPN0J4NEs2QUw4X0lLNHNIOXlpUWdTbVd0bzdRRWh6NDItaVItendpUGVjTjZtTVl1?oc=5",
     "published": "2026-12-19T00:59:12Z"
+   },
+   {
+    "headline": "No baseball in 2027? 12 ways a canceled season would reshape the Giants",
+    "source": "The San Francisco Standard",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd21sVS1qbTBXLWRJUWtfa0gtbUt4Z3lOSzVyd0xhN09GYmNfT05tQ3p5bW9UZVNGSl8xdUtRaVNNUExiQ3RiVjVZTlJ1OFNxNi1Hb29iR1BzOWM0YmhVekc1ZVQwdHMydzBnNGJmQUNia0N5MEZHaDBOZ0ZnQ3I0bEVtVQ?oc=5",
+    "published": "2026-12-15T14:00:00Z"
    }
   ]
  }
