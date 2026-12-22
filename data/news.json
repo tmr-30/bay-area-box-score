@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-22T18:21:37Z",
+ "updated": "2026-12-22T19:19:22Z",
  "teams": {
   "niners": [
-   {
-    "headline": "49ers\u2019 penultimate game moved from prime-time slot",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTWlHd0l4ZHk3N3h5S084RWwteEtoZWdhVXBSTmhpdUp0UlBPSFE5bEU1OVMyei12dUROUC1oWE90dGpXOVg2RTA5VmhBUllpajJlNWRQZ2t0b2JpWXVmSENTeGcwRlpXZFpQREZaM2RwUkpSbEU1UVFQRWtrT1pxT3F6TGlmdFB6ZTVRdmN5VkJoRi02Zzl1Rl9KeEM0ZS03NmI0djF6SQ?oc=5",
-    "published": "2026-12-22T17:20:04Z"
-   },
    {
     "headline": "NFL flexes 49ers' Week 17 Eagles game out of primetime",
     "source": "SFGATE",
@@ -63,6 +57,12 @@
     "published": "2026-12-19T03:25:20Z"
    },
    {
+    "headline": "How 49ers' mistake-filled Week 15 win over Chargers made rare NFL history",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWFfTnVTdEdzWjRNblZjc0xwRzVKOHFJRGo4Xy0wWlU0d1BxdEtmM2E3dGM5VkZIaW53MHVOdkMzclBNdWIxclFyak55TFlldE9YTUpNbVBDMUIyWFFVZmJaLXp2UjhUTHpZMGx1NVd6MVhadUMyYkZzOFRyYUZnbmhTdkd0V3E0RzVBelpBY0Jrd1JXLWJpcnA3TVo5V2NScEpr0gGrAUFVX3lxTE1rcDVBYkx0Nms0aWtIOGgwOGlaVU9MRkNkQXhhdEhfVTJmeFNwTlh6Um9BSl8zWmtHNnJVTnl3TmRXbFRpdlhHb3RpMHRtYWJCM09FWWJzYXVOYmtPcHJqN2Ftc0hSWE5ySVY1UWZNc0pmSnNLamdDVURPNmZtQTZfTF9iakduSkZSZ1pBclBObnZJcTFCNklydi1sOVZaRC0xRngwSGo0dXVITQ?oc=5",
+    "published": "2026-12-19T00:12:26Z"
+   },
+   {
     "headline": "49ers\u2019 Shanahan sanguine over Mike Evans\u2019 new Achilles injury, \u2018didn\u2019t seem as bad as the last one\u2019",
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2NSR2pmWGdQTmRhU055cE5FS0llR0JLQmM4eEwxN2dnQ0JkVVUyR1Q3UllGVDVEUU9rUzRCd05FWkJQQ2VLa2RvQTY3czdEMW1oTS1QUkwyQkhRNmVKU0hVMHFWX285Mm9taVY0aWJiRHg0SjBySkZ3aVp5NlFOM1NsaGtpYkY5R29zZC13THkxdmMtNU4yY3RkZ3Z1X1hRQ2txUmFHV3M2X2s?oc=5",
@@ -81,16 +81,16 @@
     "published": "2026-12-18T17:11:51Z"
    },
    {
-    "headline": "How 49ers' mistake-filled Week 15 win over Chargers made rare NFL history",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWFfTnVTdEdzWjRNblZjc0xwRzVKOHFJRGo4Xy0wWlU0d1BxdEtmM2E3dGM5VkZIaW53MHVOdkMzclBNdWIxclFyak55TFlldE9YTUpNbVBDMUIyWFFVZmJaLXp2UjhUTHpZMGx1NVd6MVhadUMyYkZzOFRyYUZnbmhTdkd0V3E0RzVBelpBY0Jrd1JXLWJpcnA3TVo5V2NScEpr0gGrAUFVX3lxTE1rcDVBYkx0Nms0aWtIOGgwOGlaVU9MRkNkQXhhdEhfVTJmeFNwTlh6Um9BSl8zWmtHNnJVTnl3TmRXbFRpdlhHb3RpMHRtYWJCM09FWWJzYXVOYmtPcHJqN2Ftc0hSWE5ySVY1UWZNc0pmSnNLamdDVURPNmZtQTZfTF9iakduSkZSZ1pBclBObnZJcTFCNklydi1sOVZaRC0xRngwSGo0dXVITQ?oc=5",
-    "published": "2026-12-18T16:12:35Z"
-   },
-   {
     "headline": "Kyle Shanahan opens door to 49ers kicker change amid Eddy Pi\u00f1eiro struggles",
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMl9yclhWNTU3QTVtSUpUcm5zS1gtT1Y0SHJHV2JNR3Q1TWdVUTI2cUFOaFNneWJfT1puZ3czS3B6MWtpWlY0YnlwZG5yV0laS29tMDl4RXlhMDJJRVFKUllPamZrRTF2TUdPV0hjcE56UTZONndQMTloYm1RTUl5YnQ4UzB3cmhrWmcwb01NclRPX2RXeHhGeV9FTFFkcWRTTXgxVzFkV1h4d9IBsgFBVV95cUxPMTFHeXRkOWxGMmJ3eC1ETUMxWEppUWFnalFTUUt5Y0hSTXNmeFg0amJKdUZTOHNSWjk5bzNjdEZtckVCMENZdldGLVZCaDRWempUWnZuZVlwSzBjbDFNZkk2Q0pRbUg4ZTh6cGxpREVjTHdGVjJ1QzdWdE9YX1pSQ1hKa1VYaENvdkhhZ1JfLTRrSzJfUlRBV1pOSUFRLWxyOGVOSjNaaWJINDhLUDFmN25B?oc=5",
     "published": "2026-12-18T15:26:56Z"
+   },
+   {
+    "headline": "49ers' PFF grades highlight tale of two halves from Week 15 win vs. Chargers",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTThUZkxhbXJodFY2TXlIM1phUWx6Q05aR05Yb0VTTnZCb190NWtIZGlTb2EySzlmVkNkVlF4TXZzMFJ2SFNTV3lxVVAyRThQZV9sTnk4cDkxRXNOWUs5ZUNVYkdzSEkzXzFFQVYxbHRJMTgtU0ctQ2I4bnhRMWJvVmtoWmVXTkg0S3RKRmgxNmRnRTBHOHQyek0ydFp0Z9IBpgFBVV95cUxQNVF1eXZwSEtuRU13R29TQXNfZC0wdjFxWmkxR3hudGZxZjU3MEFBRHNvLTQ4V3c5YWxqVlRGbmRZN3pMaXA2ZDJYa0gtZGdhYURxZG5lNjBqX0pQbC1kMVBCeVA3TmVNTUNGNVZ4cXc5T0ZCVHhwT1RlbkhzYjZkV1JtSW1yQmZpWXNaQUpfNjhEQXlzNGlQemlScy12UVdpeHo5cjVB?oc=5",
+    "published": "2026-12-18T14:31:01Z"
    }
   ],
   "warriors": [
@@ -99,12 +99,6 @@
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV0JtUEYwY1g2UmFXTTZVN0xSaVIyUjlSUXVpSkJ4Y1FFa3RuOUlKU0JCUng4OWs3OG56bkFTekhINVJmRVNmbXZ3and0Y3JjRlpraG92aGdSZ0VwTk9FaFdSaTlCRmtFTWhmbllIZkFKcTdoSTFqbW9Hd1F3UXk1UDZLek0wYWlabVNpdnVIOXZKQ21IeUE3MVFJQk90cmtQWl9tSg?oc=5",
     "published": "2026-12-22T02:28:29Z"
-   },
-   {
-    "headline": "Warriors want Lendeborg to \u2018just hoop\u2019 \u2014 and his game in Milwaukee shows why",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDdFTkxBNll0NldaRkRvZzRNTjNKWDlpUERIZWJuSTdzQklFSWFVOXBfbUZ4U1hKb2FHaDRnd1F0VEpjNTdnYjRQRlFLT29uYTV2RFJsSm9EZHZ5TUpldnhoc0VZenFLeXBpX090bnREVktsR05pckhMejFLTlFaREJQSnFzRVBRaTljazRtcnJDVGZ0VzlwS1RzQlNON2RnaWVF?oc=5",
-    "published": "2026-12-21T18:36:35Z"
    },
    {
     "headline": "Warriors Yaxel Lendeborg admits he's physically \u2018cooked' early into NBA career",
@@ -183,6 +177,12 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSUF4V2Y1WXhFcER3V2JJSmtvQzQ2WWhrengtdkFlWi11LXlIekZ2bVlHWnZkM0h6aWRJa2Q1U0YwdlhqWG9ibmNvSjQ0elplcXd0dGRielRaVmNURHAtX0s4N0ZuaXZCcFZXWjFOcTdEalBmZ3lBb3ZCazl5OHRjYkVPeTYzVGdRRFJmX29pb0JYaV9TcnJyc2xnVTVNNEZaeXhMUmVhWWp6Y25UMFAwSmhYd9IBuwFBVV95cUxQN0R6TUZBQm54elhIcHBlTGZIOFA2aUo0ckRTNmZhME1XZnpwdDhLdThGc0xCdjNUdnF1ZzBfVmRlM093TFV1N01LbUQyTlhNRTdiMVBraFFIRlYybmlVSnVIR1hreTJ5R2tLOE14cGdVXzBKM3llYXZLOWMxUDFDQm80Szdrd01feS1xRlIwQ1FLR0s1VWNFU3VsZm9VWUZtaFFrUlFCSGV6SDBvaXhiekVwUTRZaDZhN0Vn?oc=5",
     "published": "2026-12-17T02:40:31Z"
+   },
+   {
+    "headline": "Why Warriors' Jimmy Butler is confident in his undisclosed target return date",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRE1MVFBXZ0F2WGltc25lM2x6QV8xUDIyeWx3SVc1WVJwSjZQbE4yZjhZd2l1TnBtaFJmTzNwZFROdGlkQnltOXMtd2NrTHZnZUJPbVJOaXJaVEpGMjlEMm1NYkVKbkk0TDZiRVdwNmZveE11NnQ2Y1pNU0dKUVk0QS1wdWRtMDVUanFyUEVtR0xfNWJRb3RxMkVHQ3hmR2hSTUhFbHhqaljSAbABQVVfeXFMUHJmRDBHWVYtTVpnWmotSkhOOV9tRUtiWkNoMHRfWkFnNFhaMmwxYTI4WW5FQzdHeUxOWlhuTG90MFEzekVTbVRmZ1JaN1MzN2NkOG1Jd01jdDIwM3k2MkhqSjhGUXVZbUpsZTBveUpTTzlVZV9TSDNRVkJzeWVsUTFEakdWRlFSeDR0MWZCWGZoMDFmcElrbVRlb0VzaDZfRVBuRGJqZmFaZV91b3pjSi0?oc=5",
+    "published": "2026-12-16T13:37:04Z"
    }
   ],
   "sharks": [
@@ -197,12 +197,6 @@
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU0JyN2lTTG9IQjBkUkZuUVo0bUdMSDlxaUdiT1hLbGFMcDAwQmljTXBYelZfODVuM1l4NGRkbU5PTWlEakFTd3lQV245RGRnTWtoSkVoaDlTV1lCQ0NDRUZWOUVVTkhaNzlxbV9QNFZScWFmYThaQ21nYW1TX0VyVmdVWllGT0VTS3lSLVZUUF9XNk0?oc=5",
     "published": "2026-12-21T21:36:36Z"
-   },
-   {
-    "headline": "Former Sharks goalie dies at 43 in home accident",
-    "source": "SFGATE",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeFFob2Fnam1hdXo3UDBOMEZ4RGowenUtbWdDRUVWbTk5ekN3dV8tajA3TjQ4VS1fY0RLcjQwdUdEcnRXT1h5dk1GUGxvTXNHWEFHZ3Z6R2lWRzRKM1BMQnBmTmhNeFhOTlR4N080N3RSUkRYTjJkc1lGQnMtODIxd2FQdFBRNXZxUmt5azRvXzZWTUlqcU5FNmdoaw?oc=5",
-    "published": "2026-12-21T00:47:17Z"
    },
    {
     "headline": "Antti Niemi, longtime San Jose Sharks goalie and Stanley Cup champion, dies at 43",
