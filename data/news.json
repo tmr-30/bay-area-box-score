@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-21T23:36:01Z",
+ "updated": "2026-12-22T00:15:25Z",
  "teams": {
   "niners": [
+   {
+    "headline": "Nick Bosa is finally heating up as the spotlight shines on his 49ers future",
+    "source": "SFGATE",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13TW5sTGFZR2VRbGdkWU9DVzFZREJrdHc5V0RXS1UwUzJsWThCQVNVU0NGVXNBekhQOFYwQjB1SE1wTnkyRFBUUVZCb3JaV3c0TnZ1NkVlMlZ2SnBtX2lqUmdSRWh0VDYxeVh4R0FpeWpaOUFjM0RaMW05Y3o?oc=5",
+    "published": "2026-12-21T22:18:20Z"
+   },
    {
     "headline": "Inside the 49ers\u2019 \u2018Bad Hands Club,\u2019 where busted fingers are a badge of honor",
     "source": "San Francisco Chronicle",
@@ -27,12 +33,6 @@
     "published": "2026-12-19T03:25:20Z"
    },
    {
-    "headline": "How 49ers' mistake-filled Week 15 win over Chargers made rare NFL history",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWFfTnVTdEdzWjRNblZjc0xwRzVKOHFJRGo4Xy0wWlU0d1BxdEtmM2E3dGM5VkZIaW53MHVOdkMzclBNdWIxclFyak55TFlldE9YTUpNbVBDMUIyWFFVZmJaLXp2UjhUTHpZMGx1NVd6MVhadUMyYkZzOFRyYUZnbmhTdkd0V3E0RzVBelpBY0Jrd1JXLWJpcnA3TVo5V2NScEpr0gGrAUFVX3lxTE1rcDVBYkx0Nms0aWtIOGgwOGlaVU9MRkNkQXhhdEhfVTJmeFNwTlh6Um9BSl8zWmtHNnJVTnl3TmRXbFRpdlhHb3RpMHRtYWJCM09FWWJzYXVOYmtPcHJqN2Ftc0hSWE5ySVY1UWZNc0pmSnNLamdDVURPNmZtQTZfTF9iakduSkZSZ1pBclBObnZJcTFCNklydi1sOVZaRC0xRngwSGo0dXVITQ?oc=5",
-    "published": "2026-12-19T00:12:26Z"
-   },
-   {
     "headline": "49ers\u2019 Shanahan sanguine over Mike Evans\u2019 new Achilles injury, \u2018didn\u2019t seem as bad as the last one\u2019",
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2NSR2pmWGdQTmRhU055cE5FS0llR0JLQmM4eEwxN2dnQ0JkVVUyR1Q3UllGVDVEUU9rUzRCd05FWkJQQ2VLa2RvQTY3czdEMW1oTS1QUkwyQkhRNmVKU0hVMHFWX285Mm9taVY0aWJiRHg0SjBySkZ3aVp5NlFOM1NsaGtpYkY5R29zZC13THkxdmMtNU4yY3RkZ3Z1X1hRQ2txUmFHV3M2X2s?oc=5",
@@ -49,6 +49,12 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWN4YW5MS2lMVFBRenJsY3pyaUNOaDUwSFFaR3VrczBFd0R3dVQtVi1XVlkyOWVyUjVkdmY1SWREXy13UXVYTjdyR3g4OEtyN2MxeHlYNDY1OTVUYmFpcXhiSVJjT1ZnN05XckdfOWRRWjh1aE9OZUkwZFBkR0JFUFZDWkU2emZMZWNtRU5kcFV3S0lHZTNfV1NIcEpJQdIBpgFBVV95cUxPalRLY2wyT0dpdVJUT0NYdS1naXVCVk9Bd3M3d0t5djI2SU9DSWIxVlduSUdsRzNQeE1OVUVxRGJjX3VyS2Y0dk9qdHo1M1l3dTlqUXR2WjFST24tOXNhLXlEVVdiOWR1cGRMMjRENXBSWlBDT1MwdVNnQ2planUzUGFkMWNUTEtGWWdISkNLSWVnaXBJUy1qRUlFa2U5ZDRNVFhaMzNn?oc=5",
     "published": "2026-12-18T17:11:51Z"
+   },
+   {
+    "headline": "How 49ers' mistake-filled Week 15 win over Chargers made rare NFL history",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWFfTnVTdEdzWjRNblZjc0xwRzVKOHFJRGo4Xy0wWlU0d1BxdEtmM2E3dGM5VkZIaW53MHVOdkMzclBNdWIxclFyak55TFlldE9YTUpNbVBDMUIyWFFVZmJaLXp2UjhUTHpZMGx1NVd6MVhadUMyYkZzOFRyYUZnbmhTdkd0V3E0RzVBelpBY0Jrd1JXLWJpcnA3TVo5V2NScEpr0gGrAUFVX3lxTE1rcDVBYkx0Nms0aWtIOGgwOGlaVU9MRkNkQXhhdEhfVTJmeFNwTlh6Um9BSl8zWmtHNnJVTnl3TmRXbFRpdlhHb3RpMHRtYWJCM09FWWJzYXVOYmtPcHJqN2Ftc0hSWE5ySVY1UWZNc0pmSnNLamdDVURPNmZtQTZfTF9iakduSkZSZ1pBclBObnZJcTFCNklydi1sOVZaRC0xRngwSGo0dXVITQ?oc=5",
+    "published": "2026-12-18T16:12:35Z"
    },
    {
     "headline": "Kyle Shanahan opens door to 49ers kicker change amid Eddy Pi\u00f1eiro struggles",
@@ -85,12 +91,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFhvNWZsclpXUzhBb2pWdFJvTmhlb0NtWTVUNUxmOG40clN0Q0x1M2FQRGtCbGZUa2hFRU5qRFFYcHhCTTlMaWRlV0NDODY4b09EeUg2eEgzaEZOWFQ4V1ZBRmJoLXNWWlcyOFFrLUNNQTVRZ0J2OFNnV1NmYklLN1Z6V0lyeEQ4T3lLTndTb2drNFpLX1FVSGNB0gGiAUFVX3lxTFB2a0ZXcy1XWjNERk1oUEJvM3hkRV9DbzljMllUUkgyMlRlZDd1aWJ5WUlsbk1lMDNnQ2t2Y19zTWJGaTBOMjNtSTNHbE1NN1JsREl1UUw4QUlISHJkWlhWVkkxQ3dJQjNyMXhZQi1iLUdLNnY2MDBObldCUnlUNU1qZ053Uk9BSkVTZ3JCekJNd2JXeVhnOVdoaEJ4QWZEa2Jxdw?oc=5",
     "published": "2026-12-18T08:46:40Z"
-   },
-   {
-    "headline": "49ers dispatch Chargers, enter mini bye week as chase for No. 1 seed continues",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUE1RdDVKTkdpVEN2eHByRXM5VlY0d0lSdjBnYUh2TTc5dG9tRV9YVVU3T25wUTAtcTFQbnJ1QWJ0cHB1VU1rakd2V1Y2S2YtQUZ6SlYxY0UxX1lYQXI0MTRuLWtQZ2xWNUdBMTQtenA1bmxmMm9fYnVsY3M3SWNiVXp2ZWVXWlR2S0RiZjJiSVNrLUE0NnkwdWh2ODc0UGduRDFtdEw2NnnSAbABQVVfeXFMUHRQRDFnRFRHQzh1aFdRUU1oYUJuN2tHT3JyMG5ia2pHb0U2M3lqVjRXQ1RFaWk0eDJIcnFSajRkZjRKUnJsOFlPNHQxNWsyY0NTckhXb3Mxem83V0F6enRRUFpxaWJySE5EYnM3Q0xpbi0wOEEyZmhROUJ0VnJwd3ZwZW5rUkg0Q0dCeDl4Y1oxV0tiRGNOYkRuSmlsYWxQTU00T3NGVEtNM01LeTQ0TFo?oc=5",
-    "published": "2026-12-18T08:46:40Z"
    }
   ],
   "warriors": [
@@ -99,6 +99,12 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2JPNTdmVlBGQjJ1Y3BlSG9MVUp5RVNoVnlodGZoRGRjR0RabF9oMm91R1h5MlNGbnM2MlMxU1kwLU1JTG5YUDlkeGJlMEJmLW53MF9jNGxaZlh3U0dYMll0QzFWandDbHNHOXZSWFNYZ2Z5TlZMSTN4aDZNcUVFX2ZQNjBkSnFnS2Z0d2t5V3VWZ18yYTlxbVlzY1VxSEwweE52Z0VjZzIzNzBHLUHSAbYBQVVfeXFMTThOM3BjbktPQzl0VVJKb0lpNmhYNmd3czg2b3RCVXBTZ1lWTk16ZEVYMkRUaS1QQVgyaVdJWXNrRC0zTHFHN2owMXVOTmFHYjFaMW9nMG9NYkgtS0o4aExTeExURlJWQzdybTRYWU1DTDB4N2dTd3VJY2J2U2lRaFE5WkF5RXNjN0ZoSTNCWDRhaS01VXowN1dwV0RsVFhELUxIZG1wMmNFLTNHeGdCME9aYURoQ3c?oc=5",
     "published": "2026-12-21T19:57:19Z"
+   },
+   {
+    "headline": "Warriors want Lendeborg to \u2018just hoop\u2019 \u2014 and his game in Milwaukee shows why",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDdFTkxBNll0NldaRkRvZzRNTjNKWDlpUERIZWJuSTdzQklFSWFVOXBfbUZ4U1hKb2FHaDRnd1F0VEpjNTdnYjRQRlFLT29uYTV2RFJsSm9EZHZ5TUpldnhoc0VZenFLeXBpX090bnREVktsR05pckhMejFLTlFaREJQSnFzRVBRaTljazRtcnJDVGZ0VzlwS1RzQlNON2RnaWVF?oc=5",
+    "published": "2026-12-21T18:36:35Z"
    },
    {
     "headline": "Yaxel Lendeborg reasserts himself in 26-point effort as Warriors close out floundering Bucks",
@@ -177,12 +183,6 @@
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUlE0UjhRczZXeWg3bzhwZ1d2VGVORGZ3MUdTaDZiSlM5YnNKcjlVNzJtRmFObnZDbk9mYmhTN3p5a1dLNk5LX3hMNUlET0tnd09zbUJjalZqZzgtNUhYcktmaWtBeklFY3ZTa3M2aTFxZmJqVm9NZGpPdXY2REdUNlJvbk5ZODBwdTM4RnVIUGlTYjgzODZscmtoR2pkZlJqVUJtRURlOG9IVlE?oc=5",
     "published": "2026-12-17T05:30:03Z"
-   },
-   {
-    "headline": "Warriors\u2019 Steph Curry says shooting elbow needed rest: \u2018I want to play every night\u2019",
-    "source": "San Francisco Chronicle",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ21fb1hBQng1bFRfTUVzTi1KSGU4TXhFbjYteW1yR3UyNmdvR3VqSEpDeG9pcV9lTWRGS2RfNXNlUkxOUE0yR3EyeFE1bGp1UVhOOTRpNDEtbmJfYmI4dEFHMmcxaTRHQ3VHa0Q5RnZERVc3M1lDY2xhdFk4YVgycGhRTGxrVFVwTmIyZUxrMjFkZTZ4MjQ2d0phX1ZNcE1DbEJKLUNiYWhCcy02blVBREt4STY?oc=5",
-    "published": "2026-12-17T03:06:00Z"
    }
   ],
   "sharks": [
@@ -289,12 +289,6 @@
     "source": "SFGATE",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTnVuMVBKSG42UWxLVnp4OEkxNU5SaHRpT0NsQThMSUZ5Y2JEYnZ5QjAtTXZhWXNOamp5cER3X3NPbHRMbHZ3RkdLSG1ZQjFhelpIeElzWjJPN0J4NEs2QUw4X0lLNHNIOXlpUWdTbVd0bzdRRWh6NDItaVItendpUGVjTjZtTVl1?oc=5",
     "published": "2026-12-19T00:59:12Z"
-   },
-   {
-    "headline": "No baseball in 2027? 12 ways a canceled season would reshape the Giants",
-    "source": "The San Francisco Standard",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd21sVS1qbTBXLWRJUWtfa0gtbUt4Z3lOSzVyd0xhN09GYmNfT05tQ3p5bW9UZVNGSl8xdUtRaVNNUExiQ3RiVjVZTlJ1OFNxNi1Hb29iR1BzOWM0YmhVekc1ZVQwdHMydzBnNGJmQUNia0N5MEZHaDBOZ0ZnQ3I0bEVtVQ?oc=5",
-    "published": "2026-12-15T14:00:00Z"
    }
   ]
  }
