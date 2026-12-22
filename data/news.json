@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-22T17:43:21Z",
+ "updated": "2026-12-22T18:21:37Z",
  "teams": {
   "niners": [
+   {
+    "headline": "49ers\u2019 penultimate game moved from prime-time slot",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTWlHd0l4ZHk3N3h5S084RWwteEtoZWdhVXBSTmhpdUp0UlBPSFE5bEU1OVMyei12dUROUC1oWE90dGpXOVg2RTA5VmhBUllpajJlNWRQZ2t0b2JpWXVmSENTeGcwRlpXZFpQREZaM2RwUkpSbEU1UVFQRWtrT1pxT3F6TGlmdFB6ZTVRdmN5VkJoRi02Zzl1Rl9KeEM0ZS03NmI0djF6SQ?oc=5",
+    "published": "2026-12-22T17:20:04Z"
+   },
+   {
+    "headline": "NFL flexes 49ers' Week 17 Eagles game out of primetime",
+    "source": "SFGATE",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Hbk90S053ZWMzblVmU21kaF81WXJxQWtSWHFaVS1lV1ZBYUxSMENoWUVuaUZKU01LRGNVVGpSdjdUN1JvZUViZmRsRlVibzhJckRTOGJZOE1KRUdMeWh2QkZsRDJac0JBTTJJSVJDSHJROTJ0bUV6cW5CZ21hVjA?oc=5",
+    "published": "2026-12-22T16:46:18Z"
+   },
    {
     "headline": "49ers\u2019 Fred Warner on visiting Chiefs: \u2018We\u2019re ready for this moment\u2019",
     "source": "The Mercury News",
@@ -79,18 +91,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMl9yclhWNTU3QTVtSUpUcm5zS1gtT1Y0SHJHV2JNR3Q1TWdVUTI2cUFOaFNneWJfT1puZ3czS3B6MWtpWlY0YnlwZG5yV0laS29tMDl4RXlhMDJJRVFKUllPamZrRTF2TUdPV0hjcE56UTZONndQMTloYm1RTUl5YnQ4UzB3cmhrWmcwb01NclRPX2RXeHhGeV9FTFFkcWRTTXgxVzFkV1h4d9IBsgFBVV95cUxPMTFHeXRkOWxGMmJ3eC1ETUMxWEppUWFnalFTUUt5Y0hSTXNmeFg0amJKdUZTOHNSWjk5bzNjdEZtckVCMENZdldGLVZCaDRWempUWnZuZVlwSzBjbDFNZkk2Q0pRbUg4ZTh6cGxpREVjTHdGVjJ1QzdWdE9YX1pSQ1hKa1VYaENvdkhhZ1JfLTRrSzJfUlRBV1pOSUFRLWxyOGVOSjNaaWJINDhLUDFmN25B?oc=5",
     "published": "2026-12-18T15:26:56Z"
-   },
-   {
-    "headline": "49ers' PFF grades highlight tale of two halves from Week 15 win vs. Chargers",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTThUZkxhbXJodFY2TXlIM1phUWx6Q05aR05Yb0VTTnZCb190NWtIZGlTb2EySzlmVkNkVlF4TXZzMFJ2SFNTV3lxVVAyRThQZV9sTnk4cDkxRXNOWUs5ZUNVYkdzSEkzXzFFQVYxbHRJMTgtU0ctQ2I4bnhRMWJvVmtoWmVXTkg0S3RKRmgxNmRnRTBHOHQyek0ydFp0Z9IBpgFBVV95cUxQNVF1eXZwSEtuRU13R29TQXNfZC0wdjFxWmkxR3hudGZxZjU3MEFBRHNvLTQ4V3c5YWxqVlRGbmRZN3pMaXA2ZDJYa0gtZGdhYURxZG5lNjBqX0pQbC1kMVBCeVA3TmVNTUNGNVZ4cXc5T0ZCVHhwT1RlbkhzYjZkV1JtSW1yQmZpWXNaQUpfNjhEQXlzNGlQemlScy12UVdpeHo5cjVB?oc=5",
-    "published": "2026-12-18T14:31:01Z"
-   },
-   {
-    "headline": "49ers\u2019 report card vs. Chargers: Special teams a drag on passing game\u2019s success",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMEltT0p5S2JaZTZCOWtiUXBxQU9sbnlWNkdZdlB4UlZhVFQ2bUpfQlJILTlON1M1ZmV3X3VacUh2bkdDby1MT1FjM1RfWEdDWGtzWFRpazlIejFXbUQyWmNjSkZ6Z3NFM1pocHlOaDZIRVJjY3hHZ1VDZnpnWFluSHQ2R01zV0xJNDMzcXdfMFRIaF8wX3dF?oc=5",
-    "published": "2026-12-18T12:30:36Z"
    }
   ],
   "warriors": [
@@ -105,6 +105,12 @@
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDdFTkxBNll0NldaRkRvZzRNTjNKWDlpUERIZWJuSTdzQklFSWFVOXBfbUZ4U1hKb2FHaDRnd1F0VEpjNTdnYjRQRlFLT29uYTV2RFJsSm9EZHZ5TUpldnhoc0VZenFLeXBpX090bnREVktsR05pckhMejFLTlFaREJQSnFzRVBRaTljazRtcnJDVGZ0VzlwS1RzQlNON2RnaWVF?oc=5",
     "published": "2026-12-21T18:36:35Z"
+   },
+   {
+    "headline": "Warriors Yaxel Lendeborg admits he's physically \u2018cooked' early into NBA career",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSVJCZG0tYlZndE1kRE1wbnMxenZodGRuRV9yWlRQZ09JakxtdEhHQmNDbmI2al9oZkcyUGNEQlJvX0FFOWRJMUhJVFQ2dXh5RHoxdUg4VlQxRzU1bzd3SHdiNUZUMHpSTkNDUHh5dENQWHRHWndOUnZrbzBIQlozZFlTNF83dGpKTVZRcjN3T3ItRGlpQVBWOGtScnNmSGUwSkxWM3FORWExZzTSAbMBQVVfeXFMT2c3cnY0ZW9mdnVoRzgzSlNLUHV2cnhFc1BPTU13dGtiT3BudVcydUtjMDZ1WE56ZnFWMFR5U2RVazlyM0lKQVp0ZHZwbndaRU9ib2UtSHFiR0ItRHR5eVYtT0w4by12YkEzaHhLS3FGckpUdWQ1U1hYQnNJNHU3QmU5dnczQ016b2ZyMnJNc2hPd2ZaME14SzN3djZENW5zS3ZfcjVxMWJqZFdNUEwzRmRyYk0?oc=5",
+    "published": "2026-12-21T17:14:17Z"
    },
    {
     "headline": "Warriors' Yaxel Lendeborg lauds Brandin Podziemski as a \u2018natural-born leader'",
@@ -177,15 +183,15 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSUF4V2Y1WXhFcER3V2JJSmtvQzQ2WWhrengtdkFlWi11LXlIekZ2bVlHWnZkM0h6aWRJa2Q1U0YwdlhqWG9ibmNvSjQ0elplcXd0dGRielRaVmNURHAtX0s4N0ZuaXZCcFZXWjFOcTdEalBmZ3lBb3ZCazl5OHRjYkVPeTYzVGdRRFJmX29pb0JYaV9TcnJyc2xnVTVNNEZaeXhMUmVhWWp6Y25UMFAwSmhYd9IBuwFBVV95cUxQN0R6TUZBQm54elhIcHBlTGZIOFA2aUo0ckRTNmZhME1XZnpwdDhLdThGc0xCdjNUdnF1ZzBfVmRlM093TFV1N01LbUQyTlhNRTdiMVBraFFIRlYybmlVSnVIR1hreTJ5R2tLOE14cGdVXzBKM3llYXZLOWMxUDFDQm80Szdrd01feS1xRlIwQ1FLR0s1VWNFU3VsZm9VWUZtaFFrUlFCSGV6SDBvaXhiekVwUTRZaDZhN0Vn?oc=5",
     "published": "2026-12-17T02:40:31Z"
-   },
-   {
-    "headline": "Why Warriors' Jimmy Butler is confident in his undisclosed target return date",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRE1MVFBXZ0F2WGltc25lM2x6QV8xUDIyeWx3SVc1WVJwSjZQbE4yZjhZd2l1TnBtaFJmTzNwZFROdGlkQnltOXMtd2NrTHZnZUJPbVJOaXJaVEpGMjlEMm1NYkVKbkk0TDZiRVdwNmZveE11NnQ2Y1pNU0dKUVk0QS1wdWRtMDVUanFyUEVtR0xfNWJRb3RxMkVHQ3hmR2hSTUhFbHhqaljSAbABQVVfeXFMUHJmRDBHWVYtTVpnWmotSkhOOV9tRUtiWkNoMHRfWkFnNFhaMmwxYTI4WW5FQzdHeUxOWlhuTG90MFEzekVTbVRmZ1JaN1MzN2NkOG1Jd01jdDIwM3k2MkhqSjhGUXVZbUpsZTBveUpTTzlVZV9TSDNRVkJzeWVsUTFEakdWRlFSeDR0MWZCWGZoMDFmcElrbVRlb0VzaDZfRVBuRGJqZmFaZV91b3pjSi0?oc=5",
-    "published": "2026-12-16T13:37:04Z"
    }
   ],
   "sharks": [
+   {
+    "headline": "Kurtenbach: The Sharks\u2019 \u2018kids\u2019 line is the NHL\u2019s most dangerous \u2014 and a reason to believe",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNT0k3U0hjM0sxdEVIcU9VemFpcUtjQzEwRzFlVHV4QURISkZYN3JTZGxlUHZ5Z1dUNVhjcnpYMndLWHgzZXpmeVRMQ2RySW8tMTg1aFhYajQ1WllYbEstU0hTYTV4WE1vV3VLTVVsU19CNFl1LVZFUWVqNjRXV09VaGpDX3RuV2xaQXBvUElNX2dmdFc0U0NXaTJ6clNXX09BaVFiZ3JkQzdtcm04RVBPa1RJLUYwdE9hdXBBSmRwbllqdzM4QkZLYnF1UlloQlFtYjhqOGVPNjF5UGZHNTl0MGFjYldNVkJiMmdlX0dHNnptWWJnVUZodFRIMWxFS0ZKb0drbjRwOTBpQQ?oc=5",
+    "published": "2026-12-22T15:30:44Z"
+   },
    {
     "headline": "Can the Sharks handle a Yaroslav Askarov injury better than they did last season?",
     "source": "The Mercury News",
@@ -245,6 +251,12 @@
     "source": "SFGATE",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUmwtU2Mxd25FaE9nenNmaHd3bHlOUjNFOW9tTkxhUDRCXy1wR2l1bzRucTFxaWpUUjNrakc3NDJLNTgycVdBUGdnZU1hMmt2aS1za085LTdYdkQzdGQyWDhuNFJsRmJTQlE2QVhBc3RYSVZ4UVZibURDRkpmQVc4dGhR?oc=5",
     "published": "2026-12-17T23:07:37Z"
+   },
+   {
+    "headline": "Sharks finding out that following the \u2018blueprint\u2019 is their hardest task yet",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcVhlYlZYY2tOQXhEWnJYbEVwQUZiNTJDem9FV25wa1dpWl9zU1h4S2F4eHlXTjF3SGs5d1NSVjA0czh4NFRvNmhTdll4bnJSNFZOeVotM1VUQkdTWms4aERaOFJ6T2pwMEZ0N29wdlExLVd4bDlJdzU3ZG40Q3p6ZUdkR0JQUWhOVnhaTlgxZm8?oc=5",
+    "published": "2026-12-15T13:39:15Z"
    },
    {
     "headline": "What we learned as Will Smith scores two goals to fuel Sharks' win vs. Canucks",
