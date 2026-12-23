@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-23T18:24:28Z",
+ "updated": "2026-12-23T19:22:29Z",
  "teams": {
   "niners": [
-   {
-    "headline": "Kurtenbach: Why slaying the Chiefs bogeyman means everything for 49ers \u2014 even if the math says otherwise",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaTVQOGxpUFQ3dlVyTUlqb0hWUU5mVVhHYnFhT3ExMUJac2RRVzBRS0NHWlNmY2NqR25Db1NZQ05uRXdPOTBSSTZtQ09VSjY1VTExRk5ydzJTYVVVT3lIVkVaNmhBUC1hMkh0R2hwNFRfUUpkRDZIZjFSejktQ1QxUlJIdldqbm4zYTIzaW4xb0RHQ0ExSmUweVFXYy1rZmREbEQ1V2lDSmEtT09tUTNQeVJaeDZTNm85a0NRenRoRzZtZFRoQlI2NHd6Sy1FR1k?oc=5",
-    "published": "2026-12-23T15:30:51Z"
-   },
    {
     "headline": "49ers mailbag: Resting Evans, rehabbing Stribling and reserving Pi\u00f1eiro?",
     "source": "The Mercury News",
@@ -87,10 +81,16 @@
     "published": "2026-12-21T23:36:14Z"
    },
    {
-    "headline": "Could Nick Bosa save himself from being cut by the 49ers?",
-    "source": "SFGATE",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13TW5sTGFZR2VRbGdkWU9DVzFZREJrdHc5V0RXS1UwUzJsWThCQVNVU0NGVXNBekhQOFYwQjB1SE1wTnkyRFBUUVZCb3JaV3c0TnZ1NkVlMlZ2SnBtX2lqUmdSRWh0VDYxeVh4R0FpeWpaOUFjM0RaMW05Y3o?oc=5",
-    "published": "2026-12-21T22:18:20Z"
+    "headline": "Inside the 49ers\u2019 \u2018Bad Hands Club,\u2019 where busted fingers are a badge of honor",
+    "source": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYXpjc3dzZWJpcU1vYVMzVTBrOTFhSU9xb25Qa2tXdTdqdEZiUV8xYnp0OFhMVWpIWENZQy1RMHhNRGxyRkctekZkMFFlaGlBeE9Mcm01TV8tUVFYNDd5eEhLRm1iN25oblZFbER5Rm5iaGhWRG9TVE1CdGZqdjlrV3pJS01lWDdkZF9FcXdCc0JnT0kwX05HZFV6MkpzUm9Qc3JNWENwQQ?oc=5",
+    "published": "2026-12-21T20:02:06Z"
+   },
+   {
+    "headline": "Brock Purdy trait Steve Young wishes he could have emulated during his career",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaThha2I1RFd4M2hUdHhkekpQcVk2OXpVUG5SbUNJVW00dHdZdFFzZmItZUpoTnE1Skc1RmV6NjIwZWNEYU5mWThWZ3FRZER2U0QwMkgtd2pJTkduSUlCMnVsdzB3ZnQtUTRaNGlTNEZrRXQ3XzFsdjVfa3dUR0hYZFdybEFNMzhKVFNaSTR1TWxOeWlVYzNnUE9nQkJaQTUyeHdfV2N2WklRZ9IBsgFBVV95cUxQRXp4aEVJZVktOVBPRFBwb2hXTjQ2NjVzZm5WQVVwUmlnb1JiUWVLcG1ZcmhmLWlnR2JzbWMxMUhpc2tZSkU0YmpELXZxVklrV2dseVJaS09Za2dmN0xnUUdob2FSS0k2QVl1VnJLRVVVNDgzWVlFSzM5eGUtX1pkdkd0SUxrODZxU3hPbk9aUS04QW5EN2psT2dSQmdMTHBtM3EyUDk3UXFIRE5JZEk2S0NB?oc=5",
+    "published": "2026-12-21T13:50:32Z"
    }
   ],
   "warriors": [
@@ -257,12 +257,6 @@
     "source": "SFGATE",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUmwtU2Mxd25FaE9nenNmaHd3bHlOUjNFOW9tTkxhUDRCXy1wR2l1bzRucTFxaWpUUjNrakc3NDJLNTgycVdBUGdnZU1hMmt2aS1za085LTdYdkQzdGQyWDhuNFJsRmJTQlE2QVhBc3RYSVZ4UVZibURDRkpmQVc4dGhR?oc=5",
     "published": "2026-12-17T23:07:37Z"
-   },
-   {
-    "headline": "Sharks finding out that following the \u2018blueprint\u2019 is their hardest task yet",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcVhlYlZYY2tOQXhEWnJYbEVwQUZiNTJDem9FV25wa1dpWl9zU1h4S2F4eHlXTjF3SGs5d1NSVjA0czh4NFRvNmhTdll4bnJSNFZOeVotM1VUQkdTWms4aERaOFJ6T2pwMEZ0N29wdlExLVd4bDlJdzU3ZG40Q3p6ZUdkR0JQUWhOVnhaTlgxZm8?oc=5",
-    "published": "2026-12-15T13:39:15Z"
    },
    {
     "headline": "Sharks update: Smith talks Celebrini\u2019s leadership; Chernyshov takes positive step",
