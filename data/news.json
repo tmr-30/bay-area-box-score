@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:12:40Z",
+ "updated": "2026-12-26T17:52:15Z",
  "teams": {
   "niners": [
    {
@@ -25,6 +25,12 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVzc2NW8xZGh2Ny15eDZKZlpqSUxiakQzMlNlTjhOWHpNbHA0MzF2NC1yaEdqTjQ5NlJpY3NpMjNSR1FqQTExcFlsTktPYUFFZW50Sk4yOFJ2Q3Rub3BGTDlydXk2dGVJT1RqN3lYMUNJS1prdEhUYldjQVZsbkdOdW5kOXgwVjJjMDdfX0ZYbFkxTGZsY0xHbUdWSGNZZUXSAacBQVVfeXFMUEMwUi00Z3FZQ29TUFdGMFAwSjkyV2dZWkJPVm5GMUhON0ZVN0hvY3NtcmRSLWtwVzRNNktfUjFiNC0wcDhTaHVTS2VDMmphbHg0TlE3VkNteEsyMlpVY0Q5RzdwZTJMa3JwWGdFYXU1YkpPY3dXU29NZ1FVYlJvU3pJY0V3RzE4aWZ3ajNhQ1VzUXo5TVBXNmw4TVI5Nm1FQ1J6bWdzd2c?oc=5",
     "published": "2026-12-25T19:08:18Z"
+   },
+   {
+    "headline": "49ers award watch: Who\u2019s in line for NFL honors beyond Purdy, Shanahan?",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYzNfdVNsV3cxWHdFQ0FwWkEzNTM1T3d2SGxiTnZEX21VNWRsOElMNTVKOU5mWURWZDFhLUFSMkc0WW4xc1o3TkRvQktndlM2NmlYbVlJVHg5cHNfT0Qza0Nndm9yZjNfOThVMXdScEZoZGJmdHBsTjM2RkVneWQ5TUFMaGJEeEcwUkE?oc=5",
+    "published": "2026-12-25T13:30:18Z"
    },
    {
     "headline": "Klay Kubiak focused on 49ers' matchup with Chiefs, not what future might hold",
@@ -85,12 +91,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3BkOWtPZTB0Y2RIREdjU3hFbTFjQVBqcVNvdS0zZldidnZNYTkxZFNWdjZ0a1cySmhlOGdJLVoxY3NtYllPZlItZW92MkN2aXQxN21NMjNLRHh1aHFJN3lXRVEwNGdNTVpQbjdFRkhaTE1fbGZpcVJUZG5GTXUzZjVwUWJjTXpraV9rT0pzdE9CWTFaSzdobkpKdVJ2ZDViRVHSAaoBQVVfeXFMUERhMzJWdTctWWk1RnBuWHhWakVZZ2dhbFZlZkdDN3ZFRjF0LUhranprMmUteDJxdWFCR3hzb1J1SVlIcnJZZkhqZERmMG45dm9tZFZCNHNUUkZQckdsdUN6WW1hRXg5MUp0NDlFX2o2eFVZUWJTYlQ3WGdVSmJOcnAzdUM3QjZHa3drQXhZWWJESVRQVjlCV2dZQUxGVl82T0Z6cHEtZlowNmc?oc=5",
     "published": "2026-12-23T17:41:35Z"
-   },
-   {
-    "headline": "How Marques Sigle sensed \u2018Super Bowl energy' from 49ers entering this season",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3dDY093X1JsYzJYNVhDYkpWMDg0b0RhblZMbUs0Y2ZHYkc4Y3NTREtwbzRleTlmS3g2Ti1VdGZZS3I5eDlZNTZnbDFFdi11OEstODlkYUZGWFlKbDlsSkNkSlJxREE3UHZOUHd4a3ZQMkxBMnlDU2g1SDllblo1Mm1JR0RlR1V4US1KQU1La2l3RHR6azZHajVvMjZPQdIBpgFBVV95cUxON211SGZGZHhXelhkZmxZbHNVQXFGa0tpOXpOalBHVm1RbHFqdEhkRHAzQnpReEEyWWJrcUxlcy0zUzFvTWRvZzZla2VoeVpNWEVwTlZzTE1DWk9ETVFJWEN0NmJRdjFadDRiWWJPTVZiTkJjdEg4OVR0eUhZWW9OZVpYTXVOaTNXc0V3c3JNSHF2NzFWaHNRdUVfMkUxaXd4ZzR3UkpR?oc=5",
-    "published": "2026-12-23T10:26:19Z"
    }
   ],
   "warriors": [
@@ -241,6 +241,12 @@
     "source": "KRON4",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNTkzOTBFVFpsMTdDOFJoSHY4WHA4bFdGY2FFeWdTT1Y1MzFPUDdpVldydVBrMzVSQXVfc1hHWjhEdWJjOVpCV0xiQUJjRDNWR2pVRmpHM3JVa2RyYmtOYnU2eDh3SExMb0d1LUE1MElXelZjWE9rVTlKblhGYkxYdWE0Z0VqcDN4MjJRSy0tbThMYUNtZERFeXFPcjM2RGhx?oc=5",
     "published": "2026-12-21T06:58:11Z"
+   },
+   {
+    "headline": "MLB Commissioner Rob Manfred sends memo to clubs including San Francisco Giants special Pride Night uniforms no longer allowed",
+    "source": "ABC7 News",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRDZhZUYtZjZlU2JoZUVLRDQ2OUVXYWczOHBUY0pibGxqdnFKYVpqZC1YclRtWURvLUU0TmJDZi0tRzNMbU13UEhSRE93bFpUci0yYUZldUZtMi1sN2pWZnZwR3lJUnlUek1NVWVyaG1aelZLMnY1RG9VTlZvdUhjSjlXWmdxMVNzaC1pUWNKU1QwakN2OFNoSTJUSWwyeWd6UW1qSWg4dzFRY0ZTWFoyc0hmbE1DOE5kUFlOb3NOR3BtNHU5aklWT3cwMGZtLUtFR1ZVbUthVlh4S25aZ0IxaDhBTENzcmZ2NEtVZTNDNm7SAfYBQVVfeXFMT0oya21rWGFuaXpNZEJ4dWEzdmNLWG5USlJINDZrbk0yWHVSbUFiY2o3b3M5c1B5S3JXbVZCcG1jdHNGaVVVd29XakhBUmtHY3M3RUpicnJ2MVozc0FaYjlTQlJ2TWJpNVlwLU53Nk1RdHplcC1TN1EzQjN1dkRacHAzU21oVU1JcUEyS1hnSi1JTV9KcE1nOWFYcUFDX2s1WVR6d0FNTTJWWVFROHlvSG93VGpobmxhN1V0SUJGcUdPc0pCVFcyT3F1UExZRnVHRTkxcjZVTmI4eXo5Z3BxT0FZTVdhOFJ0X2t3RWs0aEtuZkNiVDJn?oc=5",
+    "published": "2026-12-19T21:02:36Z"
    },
    {
     "headline": "Giants issue statement as MLB bans Pride Night hats after \u2018needless' controversy",
