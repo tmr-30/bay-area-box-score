@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:15:26Z",
+ "updated": "2026-12-26T10:55:04Z",
  "teams": {
   "niners": [
    {
@@ -19,6 +19,12 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVzc2NW8xZGh2Ny15eDZKZlpqSUxiakQzMlNlTjhOWHpNbHA0MzF2NC1yaEdqTjQ5NlJpY3NpMjNSR1FqQTExcFlsTktPYUFFZW50Sk4yOFJ2Q3Rub3BGTDlydXk2dGVJT1RqN3lYMUNJS1prdEhUYldjQVZsbkdOdW5kOXgwVjJjMDdfX0ZYbFkxTGZsY0xHbUdWSGNZZUXSAacBQVVfeXFMUEMwUi00Z3FZQ29TUFdGMFAwSjkyV2dZWkJPVm5GMUhON0ZVN0hvY3NtcmRSLWtwVzRNNktfUjFiNC0wcDhTaHVTS2VDMmphbHg0TlE3VkNteEsyMlpVY0Q5RzdwZTJMa3JwWGdFYXU1YkpPY3dXU29NZ1FVYlJvU3pJY0V3RzE4aWZ3ajNhQ1VzUXo5TVBXNmw4TVI5Nm1FQ1J6bWdzd2c?oc=5",
     "published": "2026-12-25T19:08:18Z"
+   },
+   {
+    "headline": "49ers award watch: Who\u2019s in line for NFL honors beyond Purdy, Shanahan?",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYzNfdVNsV3cxWHdFQ0FwWkEzNTM1T3d2SGxiTnZEX21VNWRsOElMNTVKOU5mWURWZDFhLUFSMkc0WW4xc1o3TkRvQktndlM2NmlYbVlJVHg5cHNfT0Qza0Nndm9yZjNfOThVMXdScEZoZGJmdHBsTjM2RkVneWQ5TUFMaGJEeEcwUkE?oc=5",
+    "published": "2026-12-25T13:30:18Z"
    },
    {
     "headline": "Klay Kubiak focused on 49ers' matchup with Chiefs, not what future might hold",
@@ -85,12 +91,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3BkOWtPZTB0Y2RIREdjU3hFbTFjQVBqcVNvdS0zZldidnZNYTkxZFNWdjZ0a1cySmhlOGdJLVoxY3NtYllPZlItZW92MkN2aXQxN21NMjNLRHh1aHFJN3lXRVEwNGdNTVpQbjdFRkhaTE1fbGZpcVJUZG5GTXUzZjVwUWJjTXpraV9rT0pzdE9CWTFaSzdobkpKdVJ2ZDViRVHSAaoBQVVfeXFMUERhMzJWdTctWWk1RnBuWHhWakVZZ2dhbFZlZkdDN3ZFRjF0LUhranprMmUteDJxdWFCR3hzb1J1SVlIcnJZZkhqZERmMG45dm9tZFZCNHNUUkZQckdsdUN6WW1hRXg5MUp0NDlFX2o2eFVZUWJTYlQ3WGdVSmJOcnAzdUM3QjZHa3drQXhZWWJESVRQVjlCV2dZQUxGVl82T0Z6cHEtZlowNmc?oc=5",
     "published": "2026-12-23T17:41:35Z"
-   },
-   {
-    "headline": "How Marques Sigle sensed \u2018Super Bowl energy' from 49ers entering this season",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3dDY093X1JsYzJYNVhDYkpWMDg0b0RhblZMbUs0Y2ZHYkc4Y3NTREtwbzRleTlmS3g2Ti1VdGZZS3I5eDlZNTZnbDFFdi11OEstODlkYUZGWFlKbDlsSkNkSlJxREE3UHZOUHd4a3ZQMkxBMnlDU2g1SDllblo1Mm1JR0RlR1V4US1KQU1La2l3RHR6azZHajVvMjZPQdIBpgFBVV95cUxON211SGZGZHhXelhkZmxZbHNVQXFGa0tpOXpOalBHVm1RbHFqdEhkRHAzQnpReEEyWWJrcUxlcy0zUzFvTWRvZzZla2VoeVpNWEVwTlZzTE1DWk9ETVFJWEN0NmJRdjFadDRiWWJPTVZiTkJjdEg4OVR0eUhZWW9OZVpYTXVOaTNXc0V3c3JNSHF2NzFWaHNRdUVfMkUxaXd4ZzR3UkpR?oc=5",
-    "published": "2026-12-23T10:26:19Z"
    }
   ],
   "warriors": [
@@ -137,6 +137,12 @@
     "published": "2026-12-24T22:57:39Z"
    },
    {
+    "headline": "Warriors\u2019 Steph Curry ditches sleeve, scores 32 amid confounding injury in loss to Clippers",
+    "source": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYl9YQnBQcEFDSFVXSGVzZUdmS2RpTWdLel9rbGNiNGdUWlVuYVhsSGJueXJNSTdKSHdmYWh4TDN3TklTNWVOS0JPQ2pDVmtiSm5XenZWSGQxYl84X2lhR3RXZFhVaXdWTWNoczBWSk1Qdy1xcnF2NGpHV2Z0bnBwTFlKV0Rsc3ZMc3g1dGZSOGRKb1VTcXlmMHgxbTQ0V3NTNHVZUXVfVEU3eHFGOGI5Sw?oc=5",
+    "published": "2026-12-24T19:57:47Z"
+   },
+   {
     "headline": "Are Jimmy Butler and Moses Moody enough to save Warriors? Trade deadline looms large",
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeHJ1YkJTQmlWR0thX19XSjVCVWp6OG1UUWpoaF9qNzlRTDl4YjUtU2d5QktSaWcxaFoza3c0cTFhX2dYTFNGRVM3SDlldHdsLWRuTjRCYVJUQ1VHTzlqaHRLcktBMWNxeDB1eEJjT0Zjc19UTUFnc05WY2pzUWtlNGdVSV83NWdnN2hEOEJhRm5IYkZJbE50cGZOdE52ZFF2MjU0Y2hwVEE3dmZqT1E?oc=5",
@@ -153,12 +159,6 @@
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb0hrLXVSU1RNQ3hfZ1lrY3lNdGNOcWcyZEtfR29RVlhudHRhV2gyZG5WaVpYbldjQlM1aTlxZGVndmhtSHE2d29ueEw0VUN3MW5FVHc3bGdTbWlFS3A1N000XzJVS3V6cmhHTHFEYk9Lb2JpOHNqSl94MWVjQjdqQkI3T1lBMU1rZGxnR1JPQQ?oc=5",
     "published": "2026-12-24T14:05:05Z"
-   },
-   {
-    "headline": "Warriors\u2019 Steph Curry ditches sleeve, scores 32 amid confounding injury in loss to Clippers",
-    "source": "San Francisco Chronicle",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYl9YQnBQcEFDSFVXSGVzZUdmS2RpTWdLel9rbGNiNGdUWlVuYVhsSGJueXJNSTdKSHdmYWh4TDN3TklTNWVOS0JPQ2pDVmtiSm5XenZWSGQxYl84X2lhR3RXZFhVaXdWTWNoczBWSk1Qdy1xcnF2NGpHV2Z0bnBwTFlKV0Rsc3ZMc3g1dGZSOGRKb1VTcXlmMHgxbTQ0V3NTNHVZUXVfVEU3eHFGOGI5Sw?oc=5",
-    "published": "2026-12-24T06:37:54Z"
    },
    {
     "headline": "What we learned as injured Steph Curry starts slow in Warriors' loss to Clippers",
