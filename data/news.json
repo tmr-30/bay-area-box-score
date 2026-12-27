@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T21:54:58Z",
+ "updated": "2026-12-27T22:36:30Z",
  "teams": {
   "niners": [
    {
-    "headline": "Fox Sports' Michael Strahan says 49ers have 'a sincere hate' of Chiefs",
+    "headline": "'The Chiefs own you': Ex-Patriot calls out 49ers ahead of Mahomes rematch",
     "source": "SFGATE",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT2lRS0wzUmp6SFFqaFNhYm1JWnNWNEU0NHdMOHhUY3JLeGpNcDU2T3ZXOVQ5LVdlMVNpdE93Ym5IWTFMeWRpazF0WmY3MG1lWDJ2MG50TFVvS05xbXVPQ2VpcWpTVGgzNmxJTmZ4VDhTSnJ1VVFlOGpQSmJudWR1Mg?oc=5",
-    "published": "2026-12-27T18:27:48Z"
+    "published": "2026-12-27T18:36:20Z"
    },
    {
     "headline": "The 49ers face Kansas City in another big NFL test",
@@ -25,12 +25,6 @@
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR0VrZWM2R2dRWF9mbzctaHpNaU5OWjA3ekV1WWpfVFNocXhVZEZsV0VKV09OaENwY25hNlJUSXJlQ2ZfUkxuekdOVldDOWt5dVJja0c5eXkxWlo0LU8yZzVhQ001VnZCcmxRdm8tckR0MS10b2NSYzhmZkJWRkxxZkpZeHR6MGJqbDlvODN4ZmZQUFkzMTgzSE9NS2ZzTWdIdks2U0hB?oc=5",
     "published": "2026-12-25T22:08:58Z"
-   },
-   {
-    "headline": "49ers award watch: Who\u2019s in line for NFL honors beyond Purdy, Shanahan?",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYzNfdVNsV3cxWHdFQ0FwWkEzNTM1T3d2SGxiTnZEX21VNWRsOElMNTVKOU5mWURWZDFhLUFSMkc0WW4xc1o3TkRvQktndlM2NmlYbVlJVHg5cHNfT0Qza0Nndm9yZjNfOThVMXdScEZoZGJmdHBsTjM2RkVneWQ5TUFMaGJEeEcwUkE?oc=5",
-    "published": "2026-12-25T13:30:18Z"
    },
    {
     "headline": "Five 49ers to watch vs. Patrick Mahomes, Chiefs in Week 16 of 2026 NFL season",
@@ -75,7 +69,7 @@
     "published": "2026-12-24T01:36:02Z"
    },
    {
-    "headline": "49ers WR injury updates: Evans and Samuel miss practice, Stribling out vs. Chiefs",
+    "headline": "49ers injury updates: 2 WRs miss practice, Stribling out vs. Chiefs",
     "source": "SFGATE",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbmYzRWUxTTQ1MjNkQ1FRTHdpdlNTWUJLWTlLQUlOcThBT2gwY3dTSjQ4OC1vcXdKOUJQRWs4M3duS0hRemRPdnZIMjNHWWg0VlljOWlhNElMczRJZFlKdnhOYnVUVldFUjlMZzcwTXRiaDZkY21zSk45QzJuMFFKZ0VLVVY?oc=5",
     "published": "2026-12-23T23:59:23Z"
@@ -91,6 +85,12 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT1FfZnBqcW9DamtJMEFjZTlJREswVzB3dTZQNHkza2xDMDJRQm93ZG5BbDBBMG1SWHphdFB3UU1GMmVvbjM5MHBwVmtWVFlDYWM1Zl9vRDhCdENDNWw3NTNZNDdOLXk4U0xEaGxlX3lPTUJaVUJyT0pXaHJWQjgxSWRBd0NKOGF4MF9oMjFWX3lVTVM0ZzZrZ2Z3SVZEMWNUZ0hNNjBHWExGNG_SAbMBQVVfeXFMT09Cb3VQM1d6bFhuckNFZXZoYl9nSG50dkxTV1NKTU9wbnIzbnNtVE5UQ2F4Ylp2MTYzSEtnQVc4QXFDeWpfZEZqRWRrSk9wem5JRHB4NlZrbXlJazRkLWFJdnY5WGZCNFU2ZC1mcjlvWjFqZHY1aUFFWktLV2ZLN1lGbEwzOWZ1OU5HNXJFWU1Wc2NyaGF1NVJiblB5VFowUnFRdnk1WGlrd0UtZm5wbFhWYW8?oc=5",
     "published": "2026-12-23T21:18:31Z"
+   },
+   {
+    "headline": "Surprise 49ers veteran pops up on injury report, misses practice on Wednesday",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3BkOWtPZTB0Y2RIREdjU3hFbTFjQVBqcVNvdS0zZldidnZNYTkxZFNWdjZ0a1cySmhlOGdJLVoxY3NtYllPZlItZW92MkN2aXQxN21NMjNLRHh1aHFJN3lXRVEwNGdNTVpQbjdFRkhaTE1fbGZpcVJUZG5GTXUzZjVwUWJjTXpraV9rT0pzdE9CWTFaSzdobkpKdVJ2ZDViRVHSAaoBQVVfeXFMUERhMzJWdTctWWk1RnBuWHhWakVZZ2dhbFZlZkdDN3ZFRjF0LUhranprMmUteDJxdWFCR3hzb1J1SVlIcnJZZkhqZERmMG45dm9tZFZCNHNUUkZQckdsdUN6WW1hRXg5MUp0NDlFX2o2eFVZUWJTYlQ3WGdVSmJOcnAzdUM3QjZHa3drQXhZWWJESVRQVjlCV2dZQUxGVl82T0Z6cHEtZlowNmc?oc=5",
+    "published": "2026-12-23T17:41:35Z"
    }
   ],
   "warriors": [
@@ -186,6 +186,12 @@
    }
   ],
   "sharks": [
+   {
+    "headline": "Sharks\u2019 Askarov \u2018week-to-week\u2019, Misa \u2018day-to-day\u2019 as Stenberg returns to lineup for matchup with Vegas",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdWFmY2hfSnhDUXQ4cVhKZEFZa3ByUkJaU2x3NGJoTmc5eHQza1NlSlFEc3RaRGlaSUFfQVpwczJKcVczRUtfQ0FwSU1KMzlfSF8wUUhKZHVPbkdYOE8zUXM0NDNVZWJkMjhlMFFrTDdPNmd1VkpHUE5pTDZwcFR5YVZSRUYyV280TzJuMG1Ba3YtbVdwTHBzZWprNXUzMUgyOU0tdWtseE5EQl9UZHBoSnhHT09BRV9qTXRxTXQzd1N5dllUM092VGpHYmFISHJhVlE?oc=5",
+    "published": "2026-12-27T00:18:05Z"
+   },
    {
     "headline": "Wennberg, Celebrini address Tekashi69 incident, Instagram posts: \u2018It\u2019s a terrible mistake by us\u2019",
     "source": "The Mercury News",
