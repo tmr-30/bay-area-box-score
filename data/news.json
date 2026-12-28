@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:02:21Z",
+ "updated": "2026-12-28T20:40:32Z",
  "teams": {
   "niners": [
    {
@@ -205,6 +205,12 @@
     "published": "2026-12-25T13:15:29Z"
    },
    {
+    "headline": "Stunning Ivar Stenberg stats show Sharks rookie's rapid growth into NHL force",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb2ZDZ1Y1VU9jUzJtdnJkRkdqUjQzYnlacXZ4cWpkWlBsMjQ4d3N1VWxLNTItVXVaOG00c29MMXlHWjRIcDVqc3V0T0dvMmNKa2liVUo2WDZwc1RCRG1Sb3dialdWSnVOcmxDUC1lX0lxQ2hDbnM2VHE5bkE1dGhjeXJiNVpadHBRS19ORjc1NGFXdWxnRnFHQtIBoAFBVV95cUxPcVF4eXBmWmhuU1JwMklrRmV4QjZ0VW1jb01IdjFyVFh6WUdfTXlleEowcmQ4TlNyTWlJb1JpY01wbUFRZTFRSHRNYUVUNkotVXp6V0JOM2xsSXVndmRHN0dDTkYtdi1uX2Z6aTNFRVZLMk03UGtjNzVYUWNWVFpudWZXWXRWaUUxZFFYZWNjbThTUnpCUGY0ZDlDajNUOW5p?oc=5",
+    "published": "2026-12-25T01:25:28Z"
+   },
+   {
     "headline": "Wife of Sharks player criticizes team's 'silence' over Tekashi69 controversy",
     "source": "SFGATE",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFMmxLbzFvdkdGNTJrWnRtODFSRkxjUjV4eE5XalFDaDRNUk1Dd3AyaTkwNWNaSGNvZTY5TEZkUHVzRXJsSURIdkFpRkIybllJMFhJT3NRV0NNMWktM0p2OFVWQk05bEt4aEl6eElaWFgwWTVvaVZtMTloQzE?oc=5",
@@ -257,8 +263,21 @@
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNT0k3U0hjM0sxdEVIcU9VemFpcUtjQzEwRzFlVHV4QURISkZYN3JTZGxlUHZ5Z1dUNVhjcnpYMndLWHgzZXpmeVRMQ2RySW8tMTg1aFhYajQ1WllYbEstU0hTYTV4WE1vV3VLTVVsU19CNFl1LVZFUWVqNjRXV09VaGpDX3RuV2xaQXBvUElNX2dmdFc0U0NXaTJ6clNXX09BaVFiZ3JkQzdtcm04RVBPa1RJLUYwdE9hdXBBSmRwbllqdzM4QkZLYnF1UlloQlFtYjhqOGVPNjF5UGZHNTl0MGFjYldNVkJiMmdlX0dHNnptWWJnVUZodFRIMWxFS0ZKb0drbjRwOTBpQQ?oc=5",
     "published": "2026-12-22T15:30:44Z"
+   },
+   {
+    "headline": "Ex-San Jose Sharks goalie dies suddenly at age 43",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYlVVRDFYMU1wdTR2OHRZeW5va0V6V09NZVFsWDhvSzZmZTYxT2kxS2ZqcUctVVJuTXhKRGRvVnJEcnlPakliZHh1Z1ZwdUxkNENNUEI4MGl1MnlzTWVkVFIxSk85VUtQNXRDQ05jMHB3b1FsaE9zNzZCX2VZYXlXT2JGbVVoQ1RrVVk1cDg5NA?oc=5",
+    "published": "2026-12-20T12:17:16Z"
    }
   ],
-  "giants": []
+  "giants": [
+   {
+    "headline": "MLB\u2019s Pride Night uniform ban bails out Giants. Rebuilding fan trust won\u2019t be as easy",
+    "source": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVS1meEhKdkdLQjhxYkFvbC1rbEhOZWZqS1VCNEVNYTA5aktRYUg3bGFCN083aHR4MFJhaUFETEhZaDZvS1dRRUJvVlpiSnlfaDFaTXFCREZDc1JfV1VMak1yZ0pkcllFNWdHSGxCb2pSNXpjMTlvRFNIc0ljRDRuaWd4MlVQMll3U2ZIMWpuakFxV0FLcW9heFZtYkJ4b1AtNkNYemU3aXk5WFJaNVl3Mg?oc=5",
+    "published": "2026-12-22T02:52:49Z"
+   }
+  ]
  }
 }
