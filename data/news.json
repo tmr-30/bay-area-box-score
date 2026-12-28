@@ -1,12 +1,24 @@
 {
- "updated": "2026-12-28T02:52:43Z",
+ "updated": "2026-12-28T03:57:07Z",
  "teams": {
   "niners": [
+   {
+    "headline": "Chiefs throw brakes on Brock Purdy and 49ers in S.F.\u2019s ugliest loss of season",
+    "source": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcUNHRXVXRDdCd0s3RDZBMjhsdHBUX1kyQ1NYeVNuUmxSREM0dXpDa25KVnJUcmxOdG1ta3NKUG1ndERYSTF1NzJVcWNKWEwtaVhzTWhlMDZ6S3VZNWVyMDJiYUFnMUotVkNfcUFyUXo4WWlXLXppdm9WWHlQMkltV09Xb1d3SmFmVGpXUVFoUzkxZlVrVkFtcURmY1NOanlnQW5STkdyVXdLbzZSUlE?oc=5",
+    "published": "2026-12-28T02:58:57Z"
+   },
    {
     "headline": "49ers and coach Kyle Shanahan leave Kansas City with a familiar result against the Chiefs: defeat",
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2puaE9WMW5hbHdYVjl1bmZHTlBxRXRTRU9VNi1oZ3VzMUdqXzRTc0d5QUhVdWd4OVZPbWwwb1E1dEkwTmVGRTdLcUxySW8tWE04WUVmSDc3LUZ5VjRYU0NoSHpsRXE5RzVpOE9QQVNjVzI5YVlrQlVId0Z6QWkwel84V192eUU2cTJKaW84N2w4bzJVa191N3pEMnJIZ2MwTE9OemZn?oc=5",
     "published": "2026-12-28T02:35:42Z"
+   },
+   {
+    "headline": "49ers coach, players call out \u2018bulls\u2014t\u2019 penalty calls after loss to Chiefs",
+    "source": "SFGATE",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUVlybUtPbXJfVS1oQUxLa0xKclNSaXRLNGhhU0o5MUtxSnE4dmY3WG5rV212VHVfclJlZmVYVGxPQlY1UHJJN0l5dDI3bnRyaW0tM2ZIcnJWYXo4VXRxNDdEdkNxQ0lJbFF2NHdlWEVta3U3X2xCY282amxCRC1JQW5MYw?oc=5",
+    "published": "2026-12-28T02:26:33Z"
    },
    {
     "headline": "JJ Watt rips 49ers coach Kyle Shanahan\u2019s coaching call in Chiefs loss",
@@ -15,10 +27,10 @@
     "published": "2026-12-28T00:43:33Z"
    },
    {
-    "headline": "Chiefs throw brakes on Brock Purdy and 49ers in S.F.\u2019s ugliest loss of season",
-    "source": "San Francisco Chronicle",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcUNHRXVXRDdCd0s3RDZBMjhsdHBUX1kyQ1NYeVNuUmxSREM0dXpDa25KVnJUcmxOdG1ta3NKUG1ndERYSTF1NzJVcWNKWEwtaVhzTWhlMDZ6S3VZNWVyMDJiYUFnMUotVkNfcUFyUXo4WWlXLXppdm9WWHlQMkltV09Xb1d3SmFmVGpXUVFoUzkxZlVrVkFtcURmY1NOanlnQW5STkdyVXdLbzZSUlE?oc=5",
-    "published": "2026-12-28T00:36:37Z"
+    "headline": "What we learned as Brock Purdy, offense struggle in 49ers' rough loss to Chiefs",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZVJKWEJDemNRYmNKaEFBUVBBOXRGZ1ZaNnh5bW5MUURtcTJyZDNKX2tWQjl0eTFPc2o3SlVsSFh3OFNHWmJIdE9KSFRxNk9pU3pYSU1kOHZadk9Ib1Y1QkY2dkR1Sl8tRjRvOTZZeXowQ01kdWNWby1hcUtjQnZqeEI3TFM0OGZjNUxiWmxGQnJnNHF6N0FvX1pFQ20zMTTSAacBQVVfeXFMT1lzQWF1NnprNTNTelBoajY2QVdpakg5dS1ZY1RzVkJhUDdnR2hmbG5Vb3prSThNcHcyYWwxQ1lDS2w5NUJCN1ZlMU41czhtRkdPVlduV1FZTmZWcEpjQnRKTThYRG1IS3ZCWEUxRWRvampXalRHTEg3dXFlY3N0MFoxUE00d0llTThRZndyWExSQ0o2SW5fZFM0X3RscXE1SkNYTklpa0E?oc=5",
+    "published": "2026-12-28T00:22:08Z"
    },
    {
     "headline": "Chiefs' Travis Kelce not flagged despite flipping off 49ers' Nick Bosa",
@@ -79,18 +91,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVzc2NW8xZGh2Ny15eDZKZlpqSUxiakQzMlNlTjhOWHpNbHA0MzF2NC1yaEdqTjQ5NlJpY3NpMjNSR1FqQTExcFlsTktPYUFFZW50Sk4yOFJ2Q3Rub3BGTDlydXk2dGVJT1RqN3lYMUNJS1prdEhUYldjQVZsbkdOdW5kOXgwVjJjMDdfX0ZYbFkxTGZsY0xHbUdWSGNZZUXSAacBQVVfeXFMUEMwUi00Z3FZQ29TUFdGMFAwSjkyV2dZWkJPVm5GMUhON0ZVN0hvY3NtcmRSLWtwVzRNNktfUjFiNC0wcDhTaHVTS2VDMmphbHg0TlE3VkNteEsyMlpVY0Q5RzdwZTJMa3JwWGdFYXU1YkpPY3dXU29NZ1FVYlJvU3pJY0V3RzE4aWZ3ajNhQ1VzUXo5TVBXNmw4TVI5Nm1FQ1J6bWdzd2c?oc=5",
     "published": "2026-12-25T11:08:30Z"
-   },
-   {
-    "headline": "Klay Kubiak focused on 49ers' matchup with Chiefs, not what future might hold",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaXc1OW8tVEp6bDR3NVU5NFVhZjBEWDgxYnVFMVFlVk5HemRsbDJVbWZSY3gwYlROLVVJcmpGNVpwVTI2cDJMQWhtNjlNN3doMWkyMmRFTDhXUHRGaE9mSmpFeXZPWFBtVmo0OHNSWEg4NFhQeWlIYnd3VXU4NU9jdXFoSzQ0SHNaNWZVMmxjVnhmRG5IUHhFRlVyMGhzOEJV0gGoAUFVX3lxTE1UV1c2SUtfVWVDR0gzS2JrSXBvNm1rTnFvRk9tcnc4bkZmc1VDV05BMWQyQ1lNMHFxVlJDcC1BUjdIRGVhSl9ZLVhQd2c0VnV2bjZsa3JiXzA1ZzBBQ0Z6eEVZLW1UVXZjYV92OWtKM015SVRTZGxVX05CanhuQ1d0dGtfWUlsUWpzd2NBRjZMUlhDdXRXMzhzQnV4clBaSTJhckJUUnpQSg?oc=5",
-    "published": "2026-12-24T20:02:44Z"
-   },
-   {
-    "headline": "How John Lynch, 49ers landed Osa Odighizuwa in offseason trade with the Cowboys",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnBKVllsc3I2dHFJWGQwOGYtbkoyenp2czNjUC1rSkFjVXpEWVVRWGFrd0pBTjBDRGppdDJscnZ1RTd4RTNIWjNBeXpsSEJZNUtyazUyeWtpZTNQLWVWTmtfaTMwUE5qSmJMUDhLRFpORmc2cW9tbHpWRThpV0s1YnhtZHNTUGlrMjlWLVVzcEo4RzRSeTZCcjkwMXlVeklibjF3SXFfTHbSAbABQVVfeXFMT3NxRE44MzQ1N1VCLXRxWk9sb2FEbzJYM2N6TksyUkJXbVBub2JKdVN1X0g4YUw4OVpLMlJyUERSMzhxMlc1aWE3ZHJfVThqcVBmWHBMQ0duVnZIbEt2cVpwN3pHeEE5OG52SHgta0xxWWg2SmVVS05EVmlHNlFxN1lEV2JORVRTYS1ZUldLcUxVU3JTUnpPc29KdkJfYjdseFR4NUk4dTBwQkVEa1J1Nm4?oc=5",
-    "published": "2026-12-24T16:25:58Z"
    }
   ],
   "warriors": [
@@ -187,12 +187,6 @@
   ],
   "sharks": [
    {
-    "headline": "Sharks\u2019 Askarov \u2018week-to-week\u2019, Misa \u2018day-to-day\u2019 as Stenberg returns to lineup for matchup with Vegas",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdWFmY2hfSnhDUXQ4cVhKZEFZa3ByUkJaU2x3NGJoTmc5eHQza1NlSlFEc3RaRGlaSUFfQVpwczJKcVczRUtfQ0FwSU1KMzlfSF8wUUhKZHVPbkdYOE8zUXM0NDNVZWJkMjhlMFFrTDdPNmd1VkpHUE5pTDZwcFR5YVZSRUYyV280TzJuMG1Ba3YtbVdwTHBzZWprNXUzMUgyOU0tdWtseE5EQl9UZHBoSnhHT09BRV9qTXRxTXQzd1N5dllUM092VGpHYmFISHJhVlE?oc=5",
-    "published": "2026-12-27T00:18:05Z"
-   },
-   {
     "headline": "Wennberg, Celebrini address Tekashi69 incident, Instagram posts: \u2018It\u2019s a terrible mistake by us\u2019",
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWUJkei16N0xJYXZqYWVpSm5aUHRVc0ZUaTl5QnVnYko0eWQtWkxNTUphSW43Qm5vMDF4TU1BbkNUZFg0b0RKNENMTjhnWmdRdFpGZkxWcjVOT0hMcE1UWWZQV3pNZFFOaUx1QWpMeDRjbldzWHRLc25oajUyQjBqNDJmdkZjcklhcVFjN1owT044RHd5cHJIeVRMenA0Qkk0dFd6eW5ZX1daSHFiYjdMdWJZX1JwcGh5Zkt4aXlJLXp2U3JpUlI1UDBB0gHPAUFVX3lxTE9LMDRJN0p2RldDaGtYX3A1VHRXRHc1TDdtWE5KaHlVZ0UtdExFZkNHd3BtdEpBY0gxLTBFczBBaXlDU3ZKc3kwdlMtVUx0bTBuWEh3YVcteHVYNXlYM1NuNzJUb3dNX2lZRldlb3k2dGpRUDBpZzFQZ28wSDEwS3lpVjBDWEJjRlA3RUJ0QUU0cG02czVKNmVybmNDc3hCUWFPRXlIdVFkRWdMdjNCRXRLTzNqaGRYOGFDREZBcUVtRENtOE1fOFJCc0p3Z1JhMA?oc=5",
@@ -254,6 +248,12 @@
    }
   ],
   "giants": [
+   {
+    "headline": "MLB\u2019s Pride Night uniform ban bails out Giants. Rebuilding fan trust won\u2019t be as easy",
+    "source": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVS1meEhKdkdLQjhxYkFvbC1rbEhOZWZqS1VCNEVNYTA5aktRYUg3bGFCN083aHR4MFJhaUFETEhZaDZvS1dRRUJvVlpiSnlfaDFaTXFCREZDc1JfV1VMak1yZ0pkcllFNWdHSGxCb2pSNXpjMTlvRFNIc0ljRDRuaWd4MlVQMll3U2ZIMWpuakFxV0FLcW9heFZtYkJ4b1AtNkNYemU3aXk5WFJaNVl3Mg?oc=5",
+    "published": "2026-12-22T02:52:49Z"
+   },
    {
     "headline": "MLB bans \u2018Pride Night\u2019 uniforms following SF Giants controversy",
     "source": "KRON4",
