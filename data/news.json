@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:57:07Z",
+ "updated": "2026-12-28T05:06:41Z",
  "teams": {
   "niners": [
    {
@@ -25,6 +25,12 @@
     "source": "SFGATE",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa2x3Nk1mandrRG1QaEVYU3NTcFdWSnNTMkRvMUNYZU4zVWI5RV9DbThHbjk3LTRzWEZPd0t5TjNQZERJcDFxV0NOX1htXzM5c2pnR05qakdnUUtPVk9SOWtVTWRjaDE5VWhvMlZ4c21vUFBDcXVUSHRHWV9IaDlsT1FBRlFXVzNqZmc?oc=5",
     "published": "2026-12-28T00:43:33Z"
+   },
+   {
+    "headline": "Where 49ers sit in NFC playoff picture after being overwhelmed by Chiefs in loss",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSEQ1X3ZhRjEyenQ1VU1rMWs1Y3BLb2N0M29NMVFKcVBXNklDQ21JNUdmalI1ZU5ZRHEwQVJyck5ZNmdWTE03UlJ2OTdLTVMtNVdQZWdXWjdiRm1DclZQU3VSWWNYYXNuSFJaTkotWU9uZzI2VVhNdlhJWk5qSDFpTmpYN2Ytb3lBbV8tOE5mU0lNLS03eW9waWtEbi1NXzd3TmfSAaoBQVVfeXFMTjRTWmFyWDcyamdyWnNiVUxGd284YXJPSVZmZHJkY0x2RWpiRFNvUERHYTNOOWNmaS1SWGhURC1CRHpMSjhqbklvMG9OVnRBZm5jaWl2c2JXVWV0eGJDZFo4aXUwRnZWZDAtcEF2eVBSOHlmNk1vajgtc0Iza3Y1aHpPeWJlZjBJVDNJLXdFX2xKTkgwVllGSVVqQk1IZlJFaVFKb3paMEdrQ1E?oc=5",
+    "published": "2026-12-28T00:37:58Z"
    },
    {
     "headline": "What we learned as Brock Purdy, offense struggle in 49ers' rough loss to Chiefs",
@@ -85,12 +91,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX2s3QlNfR3RKQnNKdjh5X3FySU9LTTdIenZPY2h1NDNFX1c3aEhCX0ZPWDNJclg5Rlk5cWZVUjFVdVN2T0hmeG1FdUpTTFRjSHJOdmJLQy1KVS1VUFp1RXQ5QkJ3dGkyRXdfNGczcDJWQUFYYjN3blhpUS1oMjZfVE9MVHN1cDA5WmFlcE11aWFueEk2YjBoVWxhMkFMY0IwdVFJ0gGrAUFVX3lxTE82d0lPeWlwTUNpbXNNb2pYQTRXdFV5amJyVHdDM1poSUcxOW5TQVFOR0JURFdVSm0wbHlSNVc4TjRuTXZ6LVF3X0pGWG5mbG9OakFVZllMclZlMEFjUkxMNkxZZkJVVmVBLWs4YzF0Z2FNa1BKSVJsMFJSMDBFNFVJUm5ROGM2elVJZHVLbmtuVGtTci05NjNnN1JVTWNkLVdkb1VTQUFlRTNUTQ?oc=5",
     "published": "2026-12-25T11:49:28Z"
-   },
-   {
-    "headline": "49ers' John Lynch reveals key to containing familiar foe Kenneth Walker, Chiefs",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVzc2NW8xZGh2Ny15eDZKZlpqSUxiakQzMlNlTjhOWHpNbHA0MzF2NC1yaEdqTjQ5NlJpY3NpMjNSR1FqQTExcFlsTktPYUFFZW50Sk4yOFJ2Q3Rub3BGTDlydXk2dGVJT1RqN3lYMUNJS1prdEhUYldjQVZsbkdOdW5kOXgwVjJjMDdfX0ZYbFkxTGZsY0xHbUdWSGNZZUXSAacBQVVfeXFMUEMwUi00Z3FZQ29TUFdGMFAwSjkyV2dZWkJPVm5GMUhON0ZVN0hvY3NtcmRSLWtwVzRNNktfUjFiNC0wcDhTaHVTS2VDMmphbHg0TlE3VkNteEsyMlpVY0Q5RzdwZTJMa3JwWGdFYXU1YkpPY3dXU29NZ1FVYlJvU3pJY0V3RzE4aWZ3ajNhQ1VzUXo5TVBXNmw4TVI5Nm1FQ1J6bWdzd2c?oc=5",
-    "published": "2026-12-25T11:08:30Z"
    }
   ],
   "warriors": [
@@ -187,6 +187,12 @@
   ],
   "sharks": [
    {
+    "headline": "Sharks\u2019 Askarov \u2018week-to-week\u2019, Misa \u2018day-to-day\u2019 as Stenberg returns to lineup for matchup with Vegas",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdWFmY2hfSnhDUXQ4cVhKZEFZa3ByUkJaU2x3NGJoTmc5eHQza1NlSlFEc3RaRGlaSUFfQVpwczJKcVczRUtfQ0FwSU1KMzlfSF8wUUhKZHVPbkdYOE8zUXM0NDNVZWJkMjhlMFFrTDdPNmd1VkpHUE5pTDZwcFR5YVZSRUYyV280TzJuMG1Ba3YtbVdwTHBzZWprNXUzMUgyOU0tdWtseE5EQl9UZHBoSnhHT09BRV9qTXRxTXQzd1N5dllUM092VGpHYmFISHJhVlE?oc=5",
+    "published": "2026-12-27T00:18:05Z"
+   },
+   {
     "headline": "Wennberg, Celebrini address Tekashi69 incident, Instagram posts: \u2018It\u2019s a terrible mistake by us\u2019",
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWUJkei16N0xJYXZqYWVpSm5aUHRVc0ZUaTl5QnVnYko0eWQtWkxNTUphSW43Qm5vMDF4TU1BbkNUZFg0b0RKNENMTjhnWmdRdFpGZkxWcjVOT0hMcE1UWWZQV3pNZFFOaUx1QWpMeDRjbldzWHRLc25oajUyQjBqNDJmdkZjcklhcVFjN1owT044RHd5cHJIeVRMenA0Qkk0dFd6eW5ZX1daSHFiYjdMdWJZX1JwcGh5Zkt4aXlJLXp2U3JpUlI1UDBB0gHPAUFVX3lxTE9LMDRJN0p2RldDaGtYX3A1VHRXRHc1TDdtWE5KaHlVZ0UtdExFZkNHd3BtdEpBY0gxLTBFczBBaXlDU3ZKc3kwdlMtVUx0bTBuWEh3YVcteHVYNXlYM1NuNzJUb3dNX2lZRldlb3k2dGpRUDBpZzFQZ28wSDEwS3lpVjBDWEJjRlA3RUJ0QUU0cG02czVKNmVybmNDc3hCUWFPRXlIdVFkRWdMdjNCRXRLTzNqaGRYOGFDREZBcUVtRENtOE1fOFJCc0p3Z1JhMA?oc=5",
@@ -248,12 +254,6 @@
    }
   ],
   "giants": [
-   {
-    "headline": "MLB\u2019s Pride Night uniform ban bails out Giants. Rebuilding fan trust won\u2019t be as easy",
-    "source": "San Francisco Chronicle",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVS1meEhKdkdLQjhxYkFvbC1rbEhOZWZqS1VCNEVNYTA5aktRYUg3bGFCN083aHR4MFJhaUFETEhZaDZvS1dRRUJvVlpiSnlfaDFaTXFCREZDc1JfV1VMak1yZ0pkcllFNWdHSGxCb2pSNXpjMTlvRFNIc0ljRDRuaWd4MlVQMll3U2ZIMWpuakFxV0FLcW9heFZtYkJ4b1AtNkNYemU3aXk5WFJaNVl3Mg?oc=5",
-    "published": "2026-12-22T02:52:49Z"
-   },
    {
     "headline": "MLB bans \u2018Pride Night\u2019 uniforms following SF Giants controversy",
     "source": "KRON4",
