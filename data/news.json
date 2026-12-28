@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:18:46Z",
+ "updated": "2026-12-28T21:58:34Z",
  "teams": {
   "niners": [
    {
@@ -54,7 +54,7 @@
     "headline": "49ers meet their Kryptonite in Kansas City, as emotional defeat exposes vulnerabilities",
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSHBjbkNqX1FZLW01bTJZMXlTZ1E2RkIxVGc2eVRkREhHNzNQR0FnQ2FQWUNiby1jRUI1Y2NWaThpNDVDdFU0YmstZ1JjRG5rWmVPWl9FMzJ5SnR6TE5vNFVxZnBmYlYybEdCeldScE1NZ1JVTi1nTWpTQUVpbkpSV1FQeTFtZlk0Q25FQkhyVHdfYU1Lal9FZUwzVVlKVjF3U3dXWmRaU1BOYVdz?oc=5",
-    "published": "2026-12-28T02:08:43Z"
+    "published": "2026-12-28T02:09:11Z"
    },
    {
     "headline": "Kurtenbach: Kyle Shanahan coached scared against Kansas City \u2014 the 49ers might pay for it in the playoffs",
@@ -271,6 +271,13 @@
     "published": "2026-12-20T12:17:16Z"
    }
   ],
-  "giants": []
+  "giants": [
+   {
+    "headline": "MLB\u2019s Pride Night uniform ban bails out Giants. Rebuilding fan trust won\u2019t be as easy",
+    "source": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVS1meEhKdkdLQjhxYkFvbC1rbEhOZWZqS1VCNEVNYTA5aktRYUg3bGFCN083aHR4MFJhaUFETEhZaDZvS1dRRUJvVlpiSnlfaDFaTXFCREZDc1JfV1VMak1yZ0pkcllFNWdHSGxCb2pSNXpjMTlvRFNIc0ljRDRuaWd4MlVQMll3U2ZIMWpuakFxV0FLcW9heFZtYkJ4b1AtNkNYemU3aXk5WFJaNVl3Mg?oc=5",
+    "published": "2026-12-22T02:52:49Z"
+   }
+  ]
  }
 }
