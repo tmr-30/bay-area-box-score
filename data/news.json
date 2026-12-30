@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:34:46Z",
+ "updated": "2026-12-30T04:37:41Z",
  "teams": {
   "niners": [
    {
@@ -95,6 +95,12 @@
   ],
   "warriors": [
    {
+    "headline": "Warriors' Anthony Davis trade stuns Lakers center Walker Kessler in real time",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamVNQVdyWGFTVHA0WVE4aVVacm9YNFRUdjU0MVhKM0F6UmNOMjBQX01QclMzYnZnQTMzWklETUtXYTI4amxHU3RXeDQ2LTU4TzlaN1Y4ZGpFMmQ1YlNya3ZKWmlMT1p3RjZUQUhQSTlMZFhRQUExRFNhVmVnMWh0SUEyOFlpR0d0ek8zMjlWbHM0OHBvWEhWcGRTbFlsZlRqTnVsUVdPS05nSzJT0gG0AUFVX3lxTE91d05qbWM4TmhaOVZueW9CZW9Ha3NiVzM5bUMtZ0VKX0VCaU1DNEdlQXBsdEZoODB2dVdVRzhKaHpkeHhiQ0ZSZUtFcG9weUpOaU1ET0pTRU16MWJTMEd6RloxdHp6ZGtKVXJSX2doWnhoQTVDZXJLYTlsby02S3h0Vjc4SkE4dlJoRmZ2NUNxSDhwanI5X1hYNTNqU2Q0OHZ6aTF5d21McmwwZTFMVkYxN04yVA?oc=5",
+    "published": "2026-12-30T00:39:19Z"
+   },
+   {
     "headline": "Dubs Talk: Does Warriors' Anthony Davis blockbuster trade go down as \u2018A+' move?",
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHR5dGQ3S3pabFhCY1VtNW1LVWplanpTeTQ5ZWhNM2VDSlFhM095U1lwTGliRGpSNHJBLWJqbDRsbjdVMGNydWZNVWFiNFd5LVBKVGVDeGtfTGpxVlhkRDRXd0ZYTmRkdnJ2ZGI5M2NkblEwbERHNnNid0hpSktxQlR3OVRxZ3UtNmxCLWswNU9COXZETEg3M1BHX0s1cWZK0gGoAUFVX3lxTE9HRTdJRmxOOTA2azNkQWpOY3NEaTMwTVJaQU9zQzZZOVhCTFg4SU9JUWsxbFQ3elFXeEFTTGdKbGNzNHhiOVFDV01Fd3JGVElVdW9TR3BoNTFXSDJyQUFWZjNmRV9KVTdVeFozaWpSajJZamI4QVc2MDBrOGtSWTVhYWo4cjQ3cV9hR3hCT0ZhS3Q0SjNSVGQ0NVVUSXlKSkVrSVZxQThIRQ?oc=5",
@@ -177,12 +183,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUFQ0aVNBemQ1S29LMmNDSkVvSmt6Zl9PTTcxM0NyZHZrZHdDbC1kTi0zWDJKT1BrSUdKVFBUZllsSElwUGpyN3EtT0xkR29iUHVRRzBvTjdOcG1nUTVxRS0wTExxVk1ubHZ0Q1l4OXZLX2lwQ1JiTVN4cVJCUGtzSV9Na3NydEpibTdtcW42dmJwZm1udXlmVjhaN051b2JDT0HSAaoBQVVfeXFMTUcxdDV3YTdadzRwbnF6eDhUQW4zeDZEWWR6bTZyRjdCNmpaallTRTlTNmp2UlhhaENaZHRTSF9SVnRzQ3hTdjJ6MXNBNVVxODN3a21TUU9BV1ZiczV0TTZYeGhtZExYVnBkOEVPbVdzR3JQQi0wZW8zSXhRTDhfam5uMl9EOWpLMTB5Y3oyM1JoRnk0bno4NEZsYnFma0t2cVl4UjM2MHpJaXc?oc=5",
     "published": "2026-12-27T22:14:32Z"
-   },
-   {
-    "headline": "The Draymond Green paradox: How do Steve Kerr, Warriors get most out of a struggling star?",
-    "source": "San Francisco Chronicle",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc3hRQkltOG9icmJHc3VjdkZ1WUFCczNhTXp5NjREd0tRbmFCa0pnNEZfYjVndEl3SVJQOXVqMHJhVmhTYVpFY3ZTX3l4M0RGSFJycVNueWNWXzEzcG9hS1QxRDg3dVdTaW9Xei03eFBaalcwczVub3lidzB6bEwwY0lSakRpZXRSYV9WdlA0d29oX3FNYm5nbjQ3aUsxLWtPN1hYNy1fNHE0VGQz?oc=5",
-    "published": "2026-12-27T02:03:50Z"
    }
   ],
   "sharks": [
@@ -263,14 +263,15 @@
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWGFoNENhTUg2ZEpFWVNFQzF6UG50ZlZEZzZVdk8tclZKSFFHTGpqNm13ZC1QMXQ5T0F0LVhBTXh1T2ZQNk80a3VnQTFrTkI0QU50RjFVV2dLUWdOQzR5Y09uOFNVOGVLWjllaEQ3ZDdGTmNsTklhR3NyMFAyeVBrY1Y1OFYtUXhpMTMwaw?oc=5",
     "published": "2026-12-23T02:55:25Z"
-   },
-   {
-    "headline": "Kurtenbach: The Sharks\u2019 \u2018kids\u2019 line is the NHL\u2019s most dangerous \u2014 and a reason to believe",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNT0k3U0hjM0sxdEVIcU9VemFpcUtjQzEwRzFlVHV4QURISkZYN3JTZGxlUHZ5Z1dUNVhjcnpYMndLWHgzZXpmeVRMQ2RySW8tMTg1aFhYajQ1WllYbEstU0hTYTV4WE1vV3VLTVVsU19CNFl1LVZFUWVqNjRXV09VaGpDX3RuV2xaQXBvUElNX2dmdFc0U0NXaTJ6clNXX09BaVFiZ3JkQzdtcm04RVBPa1RJLUYwdE9hdXBBSmRwbllqdzM4QkZLYnF1UlloQlFtYjhqOGVPNjF5UGZHNTl0MGFjYldNVkJiMmdlX0dHNnptWWJnVUZodFRIMWxFS0ZKb0drbjRwOTBpQQ?oc=5",
-    "published": "2026-12-22T15:30:44Z"
    }
   ],
-  "giants": []
+  "giants": [
+   {
+    "headline": "Giants Talk: Looking back on Farhan Zaidi's up-and-down San Francisco tenure",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUw4d2NBZU1TUENFUlFhSnhleXBsYjlaWGo0cjZlb1NDVlQ3UWlQV3N4bGR6WV9SUjRQSGRlajZWeFA3RnktUTlyTDJ3bnVBUmNJMkdJenlNcURIQmtkMzRmdTYwMEVmcUJZSU8tN3N0NVVxMUI0UUZmMGR0MUxaVFZzcFR2YkxMTHcyOWl6NHRkNDEwUnAycGs2bldGbzY1bVHSAaoBQVVfeXFMT3JaLU1vTmRmX2pOYWxkUGxCUzBFZGN0eldDMjBidE5uQnc5TVNxTFRRTDRQdkhSblY3dm1ZbDJBc0lKOFhMMTkyWmM1UWc2cWZqQzdrY2FrenlzalVac0EwNHp6SkxaQVdPRkk5eUZDY29IVE5YLW9PNENxbTdzcW9PYkZGU1g0U0I1MWZZNm1COE1GcFZkT0RhaV9zLWhTRVBpMktvMHJqdEE?oc=5",
+    "published": "2026-12-30T01:53:18Z"
+   }
+  ]
  }
 }
