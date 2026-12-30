@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:21:39Z",
+ "updated": "2026-12-30T22:58:08Z",
  "teams": {
   "niners": [
    {
@@ -95,6 +95,12 @@
   ],
   "warriors": [
    {
+    "headline": "Steph Curry reportedly did not know about Draymond Green trade ahead of time",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZTBRZkVFdDZRdHVfbUhPdjNoNThjSzFQSm9yZkp4NFFaUXdYTXZPWDQzQXloMXFxQ004YkNyODlqZzlsTktXcGhfSC04Tzk2TUstQzFORVRZam1NaGdCckxGRzlDMmRNV0gyajhKWHp6V0hyMVpGVEsyeTlQM0pWVndsUmUtcXN5ajhJUTVTU0RoYkItTXczOFhDaVF4RnZpOUFFT2hSRmNWazDSAbMBQVVfeXFMTnBESmpWZ1kySXluN3FBcDktNmlpcnkwLVlzWG05MDItSERjVndudVBFVXUzWmRsR3F4UjVYZXdlRTBDbW9melhkTFlIMzNySUxvUHNoZmxjYnVsNWhVeDV0N2V6SjV1WmJBYk5OckxLTnZjcDhnazN5ekVSY296aWtEeF9ULUN2ZTRoWWlKOHhXQXl2ak9Wc0xHYkloMzFvRTJJMkF4bXZYb0ZnZVBQdTVRTTQ?oc=5",
+    "published": "2026-12-30T20:59:29Z"
+   },
+   {
     "headline": "Kevin Durant has mum two-word reaction to Warriors trading Draymond Green",
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGgxbXM3Vjk1YTNDUWNRWTBUUzFFbVo2WWx3c0pPZUtSVTJBYjJ2U0gzSXZZZUdYR3c1NGZMSlY2c05ZQ0pibDhPdHF4dnVXQl8yV2FabWR4YWI1V3RQZ3JXajNpWnhHbk9DNjYyRE5odlNKMXhTRUxPNDBFMldfTHBDQzhtejJWQmtQczNxVjBFclg5eERDZGxHZkRQeTBNM0V2QnVzM0hHNFgxa3Zv0gG3AUFVX3lxTE9Kb0NyNVl6X2EzQU9XYlFhMzc5MERGRVprdmRvanptUDVQSmNFS1V0ZnBPbUw1eE1NcXZ1U0xIc0Vrb0REeFRfQ2NsdmhnX3VTLUo5N1FXQVZSamNfNHd0VEtWVEMwU1dhTklvYmhKMVZSYV8xdEhRTW5zemk3R0xmaTJUUThrbmcxbHYwNDVzMzZzZkl4OXk4aWZ3RURPamlyVmk3RzBWLS0zVzVNTXI0LTUwWThtVQ?oc=5",
@@ -177,12 +183,6 @@
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOazVqSmFKZGFDdFltdkFBNS1kVGRVOE1JeWhxbGxsWWs1bU8ycVplWExPcU9DeXNIUVltWm1WVXl5R254LWVjX3lCUkR4aUlKSDdWRHR5ekpKaFcza2wwM3AxMXBGS1E1MUlkWFFfUVFOTUxpSGZ3anR4bTNaZlh3QVFRMnNiRGxLemlZazk0RUcwbjB0a2tiSnA3SEVUNkExS1BwRkIybFZhUWliNTV1V1BR?oc=5",
     "published": "2026-12-29T07:54:23Z"
-   },
-   {
-    "headline": "With Curry out, Brandon Williams puts on a show in Warriors\u2019 loss to Suns",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRVhJWnNfV1RMeGhrbjRjaWdOTmEwOXNUOVJwc0xkMGpRdnhXeFI5ZlBSX2lTQ25mY2RzSkxrWk9EZkdBVjRSdGhoemFjWXRRek90V1RhUFJ3SkZqU1FIRjgta2RCcWlYNjlaanJ1YmE2VzkyRnBOTEpZV0lXVFpIUTJkOHpmY3dTTjFEdG56a2NmYVNWVFFqQmRrV3ctQnRJeTVwNTF3?oc=5",
-    "published": "2026-12-29T04:40:49Z"
    }
   ],
   "sharks": [
@@ -239,12 +239,6 @@
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU2lNTWJIa0pwd01peXEzSkV5ZjZUTS1fZHlyWkdIMHkySl9CMFhHcHVnWGlxVjY5MTJyUExBSHFEWGRpei00VXkxTUNad2FRUy0xc1RUTTVnelBBTW5RQ2ZWcHNsLW4td19GUHdqUXpJeEh0Zjh6VGJST2ZuWmEtY245MUVaeE91X2QwWdIBkgFBVV95cUxQSWdNNExQZ2UwWGxnb2ljbmxwT2hoNl9tdFVONU5wbXZqSE1jVUZlSXZfVjBUU1ZRYk5nc2cwSjZhWEJGWUFUSi13ek16ZnN1b0F4T2ROZmtCUmZrRFU2aDZGR2Zka2NpbThRNXFxS0xlQ3dDaUs3ckoxcUZaMnJIbnZiRXlkbHlQMHZxbzAtWVhWQQ?oc=5",
     "published": "2026-12-24T17:09:56Z"
-   },
-   {
-    "headline": "Kiefer Sherwood sends warning to rest of NHL after Sharks' fifth straight win",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDM0dXhHZzZOZlgtckJiVGswQ3ZjQXkyNUVLai1QNDFkT0I4Z21xWFpIZDFIN1RyUWxpUV9NZ3RKamRyeE5jS3FDdkpObVY0Y291X0FUY2xtTUVlNnhjc3I0WTlsNEFIZWNqdHJMN0dhdXdZSXZ2c0VkaTlndzVQbGdhMzY5RThUV3lWMjQwZlNRSjBuR3V0TDFWa0RvX1puWGxXaldqMm44Qk3SAbMBQVVfeXFMUDl2bUtzUG8zeXdhYWtMOWg2NmFZU3ZJNXNwcG5VWFNMZHFhZmdsOHFRVVJ1d2tUSXBXaC00SFE5eEV1d0JSYlZBU3BDemNJVjBwYV9KOC1xdjVGT2FuNl82MmI2WlBDZHRqOTRucEZpTDVBX3FzN2xpbnlPOVZBbFBldEJJX282UHdIODZNWGxTMV8yY2lvOFU2X1NrakpyaFFkY1AxZW80T2ZOalVSZjlEMDQ?oc=5",
-    "published": "2026-12-23T07:27:44Z"
    }
   ],
   "giants": []
