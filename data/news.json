@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:15:42Z",
+ "updated": "2026-12-30T01:30:09Z",
  "teams": {
   "niners": [
    {
@@ -9,16 +9,10 @@
     "published": "2026-12-29T18:44:02Z"
    },
    {
-    "headline": "49ers blew their shot to get NFC's No. 1 seed and rest up in Week 18",
-    "source": "SFGATE",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGdCNlJIOEZOZlJ4Nm1SQUNtYzhuMzZBQWVqTVd5aWY3SmM2Ry1OVGZveUc1d0FjWjRWWHhnY0pvV3hjTjhoVTlXVXplb2ZnMTVwOGExSWFOYnkxZEVvY1l1cjJnNWItYjZ6MVhZczd5UHVfaGNJb0M1ZGhWNWJZYWdB?oc=5",
-    "published": "2026-12-29T18:17:05Z"
-   },
-   {
     "headline": "49ers overreactions: Has the team's confidence evaporated after loss to Chiefs?",
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeTNZVFVfNGMwR1pVcnFlQXFWdHE5RWhSV1VZa1RmZjBBODhtTHJ3TV9qU2cxZ3pkZkNRWWUxRTk4QmFBVDFfVWlPVnlxT3M5dmVuM2NCWkpRMkVWc2dTcXVuRUpqSklvR3JsV2c5R2FwSFdyNlY5LVhNX0ktX05nRkY1Ujg4QktILWsxLWFRQXJwQTA4cU9RN3JmM2lOa2dq0gGoAUFVX3lxTE5ac04wNndxQThxUG4yMkZ3ZW8yVTdTUTlPQWIzWWgzSHlLVWR6UDJpVldDZWxTencxSW4tckJPYTlDOWRUNEk1RllFYlZIQXp5bHk2UmVMYXZ3ZGpEUFBTQm9kYy1GbFlYLVgtT0pBYU1OQjI2cU9EYjVnMzRnc3ppVnRQRGNrcHFWbzJrS0Z3SEJ4TUd4d0Q2dS1pcDBYRThrS3p4RlN4Sg?oc=5",
-    "published": "2026-12-29T15:44:10Z"
+    "published": "2026-12-29T15:54:37Z"
    },
    {
     "headline": "Injury-riddled 49ers face another test with three injuries on defense",
@@ -37,6 +31,12 @@
     "source": "East Bay Times",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTd6ejZ5SXhrcDd6enk1UXdfU290SGxFVElsZ2x4LXgtbjBJaV9aS3gxNmM0VjZQNDVKLW8ta3ZwMGtEWEFMZXBNMjBtTGxTQlh3azF6X3RZT29rRE5COC03ZWNHOWl3V2lrVnNRSXVQaE43SmlpSE0wcTdnSUFVVGZJTmRaVTZqYzJmYVhGMHF6bFpqQU83SDhMOXJDbk16?oc=5",
     "published": "2026-12-28T16:15:59Z"
+   },
+   {
+    "headline": "49ers report card: No touchdowns mean no chance against Chiefs",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1FWWjFBOUJZbXZ1TU1LMEk5UHJNcFhZZVRjVVdYR29pMzFEUlh5b2Qyclh6SUd1bWNnLWVEa3d5S0RxV2tYWk9pRnJiY2pIVEpkamRIZkpiTGY5a1JRS2xpYXp1bXc0NEJYUHV5b0tjVjhaOFI2NUJOcVBDMFFHcnNwYTJvNDY1ajRiempxZ2Mza2M2cXJaNTdsTW5BNDhlRERr?oc=5",
+    "published": "2026-12-28T12:30:39Z"
    },
    {
     "headline": "Chiefs throw brakes on Brock Purdy and 49ers in S.F.\u2019s ugliest loss of season",
@@ -107,6 +107,12 @@
     "published": "2026-12-29T19:12:19Z"
    },
    {
+    "headline": "Warriors acquire Anthony Davis, trade Draymond Green to Washington in stunning deal",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMDNrRDVqN214T09OelJpYVJsMnpTRlMwazV6NllVd2tRd1M0a3ZLMG5tbEo0eFV4TjJtWDVhYmkyeDhHbzFFOVJpeEpmWTNnbldQT0ZjQnVfblRXal9SMlBKaXhOemR2bkRGSzJCdE1rcDFQNFJrQ1ZiYTlnc0RRc243SEtoczlpNGdxN000Sk5OT2s2Qnc?oc=5",
+    "published": "2026-12-29T18:43:48Z"
+   },
+   {
     "headline": "Warriors reportedly land Anthony Davis for Draymond, more in trade with Wizards",
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUDlMb2JOdTZlQ1NEUUpxTGVrcm1pMkU0YTBPYlgtMUgwejJPbVdEd0g2cjBtOWVrRWYzX1dfem5XNTRza241NjAxTG1GQ3NDLWo5ZjM5YVQ3TXZ6azVQYVZvakVLRE8tTnNJMFdYb2d0bWZodWszdFNuWkhqYTN3XzNsVXlOaHRZQzZzUWZNVzVKSDFuQ0FFRFV0T3kyOFBKNDlHcXdXZ9IBrwFBVV95cUxNdVdQWkxITEw2cGJZY1d2bURlRG8zaVczbFRxQnJlcWxOekNNY3lmOTZEOHRnb2RvbmRFNmFKMTRLVWNEdUVNaG1rN2ttMVJrUVB0ZmVsbWRTSDI3YWR6N09VYWNtT3V3aHBuWkl1eUtOQ20tYkJ1bW04dlVjREJnemtJTDZraFJrZHk1NWQ5amtsandFUmNWaHlVeVhuZDFtbUJreUZZc3QyWjV5ZnBZ?oc=5",
@@ -123,12 +129,6 @@
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRVhJWnNfV1RMeGhrbjRjaWdOTmEwOXNUOVJwc0xkMGpRdnhXeFI5ZlBSX2lTQ25mY2RzSkxrWk9EZkdBVjRSdGhoemFjWXRRek90V1RhUFJ3SkZqU1FIRjgta2RCcWlYNjlaanJ1YmE2VzkyRnBOTEpZV0lXVFpIUTJkOHpmY3dTTjFEdG56a2NmYVNWVFFqQmRrV3ctQnRJeTVwNTF3?oc=5",
     "published": "2026-12-29T04:40:49Z"
-   },
-   {
-    "headline": "Warriors\u2019 Kerr says US attack on Cuba \u2018doesn\u2019t seem right\u2019",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSUFiZThLcG9UTlE5bVhveHZ5Q3B6aDFVeFZWdUgwUHVHQlU3UjlyWTM4MmhFZFJYUVhrVzdpX2E3OUtoX3d1cW5KU3RfQ2pEMXBTVmVBWmNvSDNkOEZMR0ZMbkx0ZHEyVmZXWTdTNl9OWEFEQUtFbGdLUTdxOWVnc1ZtNVBzOG5S?oc=5",
-    "published": "2026-12-29T03:18:04Z"
    },
    {
     "headline": "Brandon Williams' career night, Warriors' effort can't mask bigger-picture flaws",
@@ -173,16 +173,16 @@
     "published": "2026-12-27T22:14:32Z"
    },
    {
+    "headline": "What we learned as Yaxel Lendeborg plays hero in Warriors' wild win over Wolves",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeF91Z2lucUdoZVdEdGljXy1RU3l1THdla21PbnBSSllsNTI4bWZCcS1ib0hDSGxVeVdrMXZ0YVNselkwXzJHSnFFRWdQS0ZBeEpPcldGV2MzazduZmN6c21rT0ZEeUZ1X3kxdnJtZWlQWEJwU2VMVkdTZXprRUI3V056OWt4RjJXS0pSd2pIb2hlOTE4OHNmTkhHV0pzX2hpYk1ySWV3TWl0VG1SY1HSAbYBQVVfeXFMTzI3Ny1mN1QtSEYzb1FGc3U4RGVlUmhFeGZxajFTbWh4VDktdzlkMXZGVGFldFV6ODRJbTFqWEtyUjRLTjlTUVJ3TV9IY1REbWhzdGdwS05oQTNxdVF6RUJLcGN6QlFJNUxjMWF6YXc0c2REdGwyZkpGM3pQWUVYMGpaSHk5dzlzQUdjX0RHUEZIdTVTUEk5SUJlNXVNYUZ1T2dxcU5HSl9jM2RlZm1CbkVjZHNnc3c?oc=5",
+    "published": "2026-12-27T20:42:49Z"
+   },
+   {
     "headline": "The Draymond Green paradox: How do Steve Kerr, Warriors get most out of a struggling star?",
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc3hRQkltOG9icmJHc3VjdkZ1WUFCczNhTXp5NjREd0tRbmFCa0pnNEZfYjVndEl3SVJQOXVqMHJhVmhTYVpFY3ZTX3l4M0RGSFJycVNueWNWXzEzcG9hS1QxRDg3dVdTaW9Xei03eFBaalcwczVub3lidzB6bEwwY0lSakRpZXRSYV9WdlA0d29oX3FNYm5nbjQ3aUsxLWtPN1hYNy1fNHE0VGQz?oc=5",
     "published": "2026-12-27T02:03:50Z"
-   },
-   {
-    "headline": "Subtle pleas show Steph Curry, Warriors' leaders are aching for a roster boost before trade deadline",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1kzWUhabGRDYm03TWFKMHpRa1pPOVZtaDNrb3A0S1RDakJaZF9jZXdiR3BNZmQyeEp0Ymh5ZHNKM1FZVWZYN2poZ2hqS1paUmRYZ3d5ZzczTU1PRS11NzBBMVFSRG1kMWpoWDBmYUd2VUJWZlZROHJXUklFazhWRy1KUDluTlNUR3FSdl9NdEgxR1VPSV9YdnUtcVNDQ0Jwd3dhNjZmTG9GeXk3eWVIeVdMSQ?oc=5",
-    "published": "2026-12-26T23:45:50Z"
    }
   ],
   "sharks": [
@@ -247,22 +247,10 @@
     "published": "2026-12-23T07:27:44Z"
    },
    {
-    "headline": "Sharks overcome injuries, beat Kraken to extend longest winning streak in years",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTWlzYmg3WFhpRW9Kd0puQnh3V2RMYWNTUkZKWldBNUcxYjFBdUV1bU1yUGVCMm9wUDdIRWdpUW1tV0pSN3FJYlc1YmVTX2piYV9ucWFQSWJ5YjE1MF81ejAtZ1V3MEQyOVFhdUFVSVUxY0EwbkMzMkh2Uk5BdW1wTmo3eXN6OEotXzQ5WTNuU3dlQQ?oc=5",
-    "published": "2026-12-23T05:23:13Z"
-   },
-   {
     "headline": "Ivar Stenberg misses Sharks\u2019 game vs. Kraken with injury",
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWGFoNENhTUg2ZEpFWVNFQzF6UG50ZlZEZzZVdk8tclZKSFFHTGpqNm13ZC1QMXQ5T0F0LVhBTXh1T2ZQNk80a3VnQTFrTkI0QU50RjFVV2dLUWdOQzR5Y09uOFNVOGVLWjllaEQ3ZDdGTmNsTklhR3NyMFAyeVBrY1Y1OFYtUXhpMTMwaw?oc=5",
     "published": "2026-12-23T02:55:25Z"
-   },
-   {
-    "headline": "Young Sharks lead way in early voting for new-look NHL All-Star Game",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMUFGanM1WFpzY2lxTXg3US1lTGxBejRDUEZCTWJhdUxWZ2RHRFlIRkVKN19OU1JhRHctRF83OFFXMW5oUmI3eW9DOVVNQzNjSVZMZUVPZjNuZ2pza3F4eUU2M2UyQ05CbHQzd3RoYnVNNG9wODhlRk5qZWdCVEdpLXFuZUszcXpaVl80SUJydjN3U2YzNXREMkNxQmRCVXltM3c0ZVZjWUFlc1BFZHF1UnNKN0VEN00?oc=5",
-    "published": "2026-12-22T17:05:15Z"
    },
    {
     "headline": "Kurtenbach: The Sharks\u2019 \u2018kids\u2019 line is the NHL\u2019s most dangerous \u2014 and a reason to believe",
