@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:11:37Z",
+ "updated": "2026-12-31T19:59:48Z",
  "teams": {
   "niners": [
    {
@@ -95,6 +95,12 @@
   ],
   "warriors": [
    {
+    "headline": "Getting Anthony Davis also cost Warriors Moses Moody, once a piece of their future",
+    "source": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNazlLSF90cEZGRUgxMm11SExoRVEwTE1YTjQ0dHFWYmY3QnBpRG9pSmgwQXRQR0hLaVRaNjMyb0tYNklrSzhkUmlsN2tmRnNmdFZaTkVpYkVqRVhRbUVua2swWkJHZjZFRUxiaHZibFFzdkp6cUtXekc2Q1AzRzdZMFdEYVNHUWU5dV9heFNpbEYyTnNDNW1BTDM5bGRVS1dka2dxeEJPeTZoQ0pwZWlFMU5YMA?oc=5",
+    "published": "2026-12-31T08:03:01Z"
+   },
+   {
     "headline": "What we learned as short-handed Warriors begin new era with big win vs. Rockets",
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaTlaQU5YSkMwV3BWcWM0LV9wS0JreTVlbFZkTW91R2kydkFibUV5azRBbmRwTTNkWk9nLW8zMlQzUE5HUmJLeGNSQXR0RmFXU2VZcnEwekVVZHZFYlNYLVRudjU2SklVZC1EMUQtWlhrUl8zejJ1cHdVMlFNM3ljcmJyMWd3cjRMbU9ZR0drWm1RMEtoWGZtTXdEMW1ic1g5enM2NUE5dzlJUy1HR09JamwzRDhYQ052NFHSAcIBQVVfeXFMT1BDenU0aVkwMmZjVjVJTm9DSnlSbHRzZkJ0Rnd1T3d2NVNTejUwam9maVRTWVgwRVpkVW9xc0NYZkdIbDZHYVc0cDRic0Zod3dOY1BseTlhOEhCRDdUalhXVGVXcDBSOTR1QmpmNWVQVWNaSEhLaDNpY3dva2ZYMW1uQ2I0WE1CRFlvNThzVjhaWUptSmxEZVY5dlRQaVl3cFdQd0VyTEFVSEx1QWkwa2V4UmVJV1dlbmExU0pObC1aenc?oc=5",
@@ -177,21 +183,9 @@
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVE2QTlsUjZfd0VqMTh3NC1LdGZSVEg0MW1GYTczdHVPZEZmZFlHWlhWNjlhcXJCclhkOXJhYkt0cHdMaTdtOG1wcmpMUmxKckFwTVBGSm5JVThPODRIaTVTT2xxa01nUnMzRWZvTjczWG5lWF9NM2tONF9rQU81NWV5bGRyNVREaG9OTmtObS1URFNrUjAtb0hVZHh2eHo2dFN4WW9EWktZeFlQRVc4?oc=5",
     "published": "2026-12-29T20:15:04Z"
-   },
-   {
-    "headline": "Rich Paul reveals Draymond Green's reaction after Warriors traded him to Wizards",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcXE4RUs1SWhzN3p1WmpmMWdxbTFwdy12ZUJwYlcxcEo2MDh3VDl4a0Q4TEJKUTNMUjZGN2JDb1g4N19mU2NLejRDTi1icGxyTGpSelhSQ2FNTzFkU3ZkMk1YVkxDVGZ5UjdPRnVueWZFRlZmUmdOejgwODFHcEhoTEhrelJodE0zVmdxMjRtM3gzUXl3QjlNQjdvcTVFUTU1dllubkhsNi0yVHhfVGpmY2Z1Wld0NEsyT2kwU0VPMV9sX2FmSTJNT1g1bWNRZVZQNWhzeGRUTWVRX0JsVXBEStIB6AFBVV95cUxNNkhhQWQ3N3BMNWdSSVJLTHdpeEFzel8zamNYQ3BrS1BtT0VrQ0J4Z0tLb1R6LUV0Z1I1OEFEZzVjbU9LaFNSRHFobHM0cEZ5WFBaVFdFTnhHQklBWUlmcWs1MWRSRlFDOFBLQ3FTRnBoRWpzMmRNMGp2T3Y5WTZKOHZiU0ZWZk5wZjZTRkFQTmgwSjEybTB2NlgtZmJDcWwyV2JvNzRaeWRwZURlRzVSXzk2VnhvUFR2cXliS2p5UVU4SzV0Wk9MS0Z3NmdjMzdqeDludENQdzlMU2xVYlh3XzdUMy1yd01f?oc=5",
-    "published": "2026-12-29T19:33:03Z"
    }
   ],
   "sharks": [
-   {
-    "headline": "Sharks forward receives match penalty as win streak ends with a thud",
-    "source": "The Mercury News",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkNncnQtNzVwVlhvVTYwc1pJQWVyTEtyU3hHLUtYX3dMM25LQkhTbVR1dXRVb3EwNC1iV0lmTXhSOUlOR1NoYWQxVkhPWWFPWlVZbzNqaXhvdjlPenAxN3hJRV9HRFN0d0lfOFFDdWxXb2tZQ256WnFBRllLbkZ3bGwta0VIeF9UMXN4eUVfOE01UU01Tlo1bFVJVHVYdlFFNGhVVC1xanl2YWwy?oc=5",
-    "published": "2026-12-30T03:46:04Z"
-   },
    {
     "headline": "San Jose Sharks give clearer timeline for Yaroslav Askarov\u2019s return",
     "source": "The Mercury News",
