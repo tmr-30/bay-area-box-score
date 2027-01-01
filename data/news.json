@@ -1,13 +1,7 @@
 {
- "updated": "2027-01-01T00:58:34Z",
+ "updated": "2027-01-01T02:03:37Z",
  "teams": {
   "niners": [
-   {
-    "headline": "Report: 49ers\u2019 Christian McCaffrey expected to miss Eagles game for kidney issue",
-    "source": "San Francisco Chronicle",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcll4UXZCclA0NkRSU040Y1BadEl2M3BtVmRVakVPUDV1blQtbThqWUNqLXdxS2hyU2VrajMxMlFuYXdiM0FIZktBRkpHZ0xoT2RmdzNCZXRjVENpSnZjOW54MVR3aENCclR6bWpoMEZjYURoVFkxQUgySmQtVGJxUkluRnlzYWNjaXNvcFJ6SmVFZ05RaEJCRVQ4VERiVHNjQWR5X1o5UjBkQQ?oc=5",
-    "published": "2026-12-31T23:47:52Z"
-   },
    {
     "headline": "Report: Kidney issue keeps 49ers' McCaffrey out of New Year's Eve practice; Sunday status in doubt",
     "source": "The Mercury News",
@@ -91,6 +85,12 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeTNZVFVfNGMwR1pVcnFlQXFWdHE5RWhSV1VZa1RmZjBBODhtTHJ3TV9qU2cxZ3pkZkNRWWUxRTk4QmFBVDFfVWlPVnlxT3M5dmVuM2NCWkpRMkVWc2dTcXVuRUpqSklvR3JsV2c5R2FwSFdyNlY5LVhNX0ktX05nRkY1Ujg4QktILWsxLWFRQXJwQTA4cU9RN3JmM2lOa2dq0gGoAUFVX3lxTE5ac04wNndxQThxUG4yMkZ3ZW8yVTdTUTlPQWIzWWgzSHlLVWR6UDJpVldDZWxTencxSW4tckJPYTlDOWRUNEk1RllFYlZIQXp5bHk2UmVMYXZ3ZGpEUFBTQm9kYy1GbFlYLVgtT0pBYU1OQjI2cU9EYjVnMzRnc3ppVnRQRGNrcHFWbzJrS0Z3SEJ4TUd4d0Q2dS1pcDBYRThrS3p4RlN4Sg?oc=5",
     "published": "2026-12-29T15:54:37Z"
+   },
+   {
+    "headline": "Chiefs' Travis Kelce set to be fined for 'obscene gesture' at 49ers star",
+    "source": "SFGATE",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcTQxOHg3NjZaQzdFY1lyb2FTR3hBVklucjFNU09aNjRheDNVT1hiX2NwQlNRRkg0NkloeFNtTlV6ODBab3FPVjdrZ1B5YXNDd21EVUlnazlDUGpZMUVzM2ZFRmpnR1o3eHNHYlhPNjhmbXVremp1TDM3a0s2SzJoX0V3?oc=5",
+    "published": "2026-12-28T17:37:37Z"
    }
   ],
   "warriors": [
@@ -137,6 +137,12 @@
     "published": "2026-12-30T13:48:17Z"
    },
    {
+    "headline": "Photos: Golden State Warriors forward Draymond Green through the years",
+    "source": "The Mercury News",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbDlFY0Fmb2xvLVpKQTlCWHJVNGJqQkp1aWlOQS0xMl9RRkRYNUtNaFFqaUk2NThSOTJtUWJMSmxIdUpMdEdhcDY5NEx6bWtkUjFrZHZTR21GTmpUUFZKZGRjY05saHRPS1VPanNjQXY3OUhEeFFWSFVCZ3pKQmFkaFIxaV9WaU1xSmhqNWRZTkV1MUYyY01yTjllVE5MSThRRE5j?oc=5",
+    "published": "2026-12-30T13:30:48Z"
+   },
+   {
     "headline": "Draymond Green\u2019s most triumphant \u2014 and most boneheaded \u2014 Warriors moments",
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUzJzbkFQMjhadWUwMGRJQlA3aDgwaWp2VjZRNG9ubnlsU18zYUJrZkNGLXZwMVBXcnMxSC1kVlNpTm1pS0hSNWV0ZTZwMndIcldJTlZnbVA4ZGpHdXdhNWJmOURPOVFnMlFERThTTTl4VzJWT3JQODRmU084cW5ZZV9DMy1NLWFmVFo1OUVfdksxX3QwUFJEXzd3MHZPNWRoUlVOaEVmYw?oc=5",
@@ -177,12 +183,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHR5dGQ3S3pabFhCY1VtNW1LVWplanpTeTQ5ZWhNM2VDSlFhM095U1lwTGliRGpSNHJBLWJqbDRsbjdVMGNydWZNVWFiNFd5LVBKVGVDeGtfTGpxVlhkRDRXd0ZYTmRkdnJ2ZGI5M2NkblEwbERHNnNid0hpSktxQlR3OVRxZ3UtNmxCLWswNU9COXZETEg3M1BHX0s1cWZK0gGoAUFVX3lxTE9HRTdJRmxOOTA2azNkQWpOY3NEaTMwTVJaQU9zQzZZOVhCTFg4SU9JUWsxbFQ3elFXeEFTTGdKbGNzNHhiOVFDV01Fd3JGVElVdW9TR3BoNTFXSDJyQUFWZjNmRV9KVTdVeFozaWpSajJZamI4QVc2MDBrOGtSWTVhYWo4cjQ3cV9hR3hCT0ZhS3Q0SjNSVGQ0NVVUSXlKSkVrSVZxQThIRQ?oc=5",
     "published": "2026-12-29T21:46:34Z"
-   },
-   {
-    "headline": "Yaxel Lendeborg heartbroken by Warriors trading franchise icon Draymond Green",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOemdJWVl4X21PZUtYM3dGX3dZbFptdkJONjBaZWx2RzduLTJWbTh1bEVzSldNZUszYUc5NktuOWJ3UnlOY3JONHBSempTRk5Ka3pvSktfdGZtbEZRN0VzMHlacnpvbXp6dmVQWUdEclF3dGtlbVNjVTNJSmVEVVVfZTFJQVgxTFZzYjFINlhrX21IeFNQeHBVbkJGRFhmREJfZnkwVkRPT2JVelpmQXhfdmllVdIBuwFBVV95cUxQZHJfb2poNG5QOEZJbTRCemppY3BDWHNlQ1h6Z3JlTm5WdTBkcE85Y3QtNldXWnhxcXd1NDdfWVExNHM3RHJPZE1LVXBsZV9PTkNhM1o1WlVCV3VHR3BfNVNnTnIyZGxhTEpRc3IyY1RxU0hlUnRnUDV5Z3ZtYVU3RlgzQUhib2M1N0xEaHFEWDI0QVVtSjNjd3lsT2J1c0pIWEFKbUl2WnFzTkZpNHpsTTd4ZTlfSl94N0hN?oc=5",
-    "published": "2026-12-29T21:30:16Z"
    }
   ],
   "sharks": [
