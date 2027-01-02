@@ -1,7 +1,13 @@
 {
- "updated": "2027-01-02T06:00:13Z",
+ "updated": "2027-01-02T06:51:19Z",
  "teams": {
   "niners": [
+   {
+    "headline": "49ers-Eagles roundtable: With NFC\u2019s top seed at stake, what are the Niners\u2019 biggest issues?",
+    "source": "San Francisco Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdk9HVDFuQmY4M1JOQlNUMWcwdkFpeXl6cmlJOEZBZy1VMUFVNGEwVkN1VnhfM1ZVSHN2TjM0dWZzUE44OVVxVGhWSUxYVWM4dVJZWlpybUM2OGZlTU84ZndTSUdHQlR5V1JxVk1EYlVXODJ2ZFoxNTQ1Z19tWHZFbFRhWEFkQjJudUF6dlFWRWVncHRfVmZIRnExY0FaUVZyQThxcHR3SVo?oc=5",
+    "published": "2027-01-01T22:37:18Z"
+   },
    {
     "headline": "Christian McCaffrey among four 49ers offensive starters ruled out vs. Eagles",
     "source": "NBC Sports Bay Area",
@@ -85,15 +91,15 @@
     "source": "San Francisco Chronicle",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGltdDRoVFlMU0Y0eFF2Z1k2RGJuRF90b2lCbm5tRm53ZGFxWXFQMEM4bG90ckhlUy15NS1feEpPaDlCZDV2RExZNDdaME9TbjREdk5NZnI3VHhnbDlwZlpyVFV4YXpIeWhDUmlGNHJ6VTY4MHBELTdOa2MycTdxMWtoV01nNXBjSjdKWHJ3OXh0a19iRVF0N2d2WDVraU5jUnVDQmJvT2hUT24zVmoxRg?oc=5",
     "published": "2026-12-30T21:45:15Z"
-   },
-   {
-    "headline": "Brock Purdy among 10 49ers voted to 2027 Pro Bowl for largest group since 2012",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEpLZVNqcG1RcE5KaHJNa2tLQWdXbFVpUGFyUHIyVmRaYlZjM0hVZkp6MjB4aDdBZng1c1pVMjNLblVpM29VZk5NSEpZajgtZ3Z1c3BxeWJiVnN5anp3WEJKMTZSY0w4Mm5GREVhWGV6Y0lVZ1B3anRIdjlWYWNhQWVnVmJlOGVaeDJoU0lnSnNMNnpXTXF3U1diNG9fTThVbDNGS9IBrAFBVV95cUxNNU1waExDd0NZdjFOZ2lCRTEtQmhXSnc2bmdCTUxqZ2Q1dzB3Nk9oblZfVmY2TkxFU201VUhVc2F4OTRHelhaTXdZUHBqeThlcWRvRE4tS2VsVHFNN0Rtc1hYajZJSlFzakVrcnJPRk55bEROdFpBQzc0Wi1haUJsaTdPU3FlbGZSVlF1MkotTFl4VU1raGVHSkFEYmFIYzJCSHRLaW5yUGwyYjNz?oc=5",
-    "published": "2026-12-30T19:02:45Z"
    }
   ],
   "warriors": [
+   {
+    "headline": "Why often-criticized Warriors GM Mike Dunleavy deserves props for trade efforts",
+    "source": "NBC Sports Bay Area",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRWZtNi1Eb1FKRUZSZlpLOHloZGUtMUl3YXhEYk9vcmxGeHFyNUEyQzBBbVpLRnJ3aGFpSTBHaHBxVkFUUVNTZFU3dF9tOVZ2RkFmNlJ5LUxQNEMzVkJSd1hsTTd2djVGSHNnUjdnWnlGRjdIeGJuc1NCNDlocmF2RVA5TXZaenRsZ3NhRUV5R19qU3BjT3REdkdQdFhzZ2pWbExaemJR0gGuAUFVX3lxTFAwRU5keEJLUFk1d09XVE1ZSFpWT3RqUk1ES3NGMWZ2ckdVM0IteEdfcDBCbXRpR0o0QkptX3VuM0RoM29kNExxRHZfNWR4Yk9SQlk4c3RwTTRObGdmbmxVVDd1WW9CallLUHhPMEcyNVhLNW5pV1NVclJLUnJobm1Cb2xsbzNyVVZHdGhzNWU2ZG5sdVJIVy02WDJOUW4yUlBrbUJfZEhtYTZfNTJCUQ?oc=5",
+    "published": "2027-01-02T00:25:44Z"
+   },
    {
     "headline": "Warriors GM Mike Dunleavy says Kristaps Porzingis \u2018left us high and dry\u2019 \u2026 and Porzingis responds",
     "source": "San Francisco Chronicle",
@@ -177,12 +183,6 @@
     "source": "NBC Sports Bay Area",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUhyR2FfcWdFOHlmMWV6MHZnaWZKOUdBOHNQZDc0REZiWS16U0gzdERXS1h6a1BDM0FIeVBPLW0wcVViN01lU3ZjQlduOWZCWkZ0MmJQc0xTUms3NVpVamJWT0h1dU9QYVRnVXVoZVplSElsT1QySUJsSFk5c0VNLXdMcDRTYWNQcS1zVWUzb0dON1NZZ1dMTGRlbWNMNHhRNzVLa3RFLVh4bVXSAbMBQVVfeXFMTTF6V0NDWE9RZVoySFBDeXl1b0ctZXpMWGtwdTZSZnNpZzd5UFlrb2s0Mzk5YnVwUU9GaHV1RWs5TFVNaEQxN2hxelhyUHliSS1WbGhvSmVQWUpZSk1OMUtTZjlRLXJwT2ZoZkxqZnZRcGNNWm9uczJGa0RrNEF3U2dZUjFURGtKdWlkYUczN1BxR1VSYTZKLWh4aWZFRG9HYUtBOGJKWnR2cTlyMjFNVGlublU?oc=5",
     "published": "2026-12-31T12:51:08Z"
-   },
-   {
-    "headline": "Moses Moody's mom shares heartfelt message to Warriors, Bay Area after trade",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV0lld0t6YWdfZFFOWG53ODJtbTNZTTl4SjRONmxhaU9RSW1vcFhIT2JsMUlUaEt6b203eVc5aU9lWlUyT1pfeEREeFotdmVxWFNjN2FiUXpoSUxyTDRjd1I3Zm0xNEVKTE1aSG8xOWd5bGhZRWxLSzlkZEFNS1V6YXpCVHJQWnVWLTZzU29sTmI3QmpOakF6OEs5alEtaE3SAacBQVVfeXFMT2hvZHItbmIyMjJsQlFqeUw4YjB4Q1A4ZzFreERKRERITTZOd080OGZGcl80VDJyZGFjVVNqWDQwcGhMbllrZVRRbHJoTTQtRXZKdWJOcng3c2FXdS1qMV9tT0RrX3I1ZGhRdHB1SUZYWGR3di1VSE9yTnZDYUxlWUZ2Wkw5WURGV01nMUtrbjV5NzJRYUNSY29URkp6S1VZdWdrSVN0WTQ?oc=5",
-    "published": "2026-12-31T12:50:22Z"
    }
   ],
   "sharks": [
@@ -227,12 +227,6 @@
     "source": "The Mercury News",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWUJkei16N0xJYXZqYWVpSm5aUHRVc0ZUaTl5QnVnYko0eWQtWkxNTUphSW43Qm5vMDF4TU1BbkNUZFg0b0RKNENMTjhnWmdRdFpGZkxWcjVOT0hMcE1UWWZQV3pNZFFOaUx1QWpMeDRjbldzWHRLc25oajUyQjBqNDJmdkZjcklhcVFjN1owT044RHd5cHJIeVRMenA0Qkk0dFd6eW5ZX1daSHFiYjdMdWJZX1JwcGh5Zkt4aXlJLXp2U3JpUlI1UDBB0gHPAUFVX3lxTE9LMDRJN0p2RldDaGtYX3A1VHRXRHc1TDdtWE5KaHlVZ0UtdExFZkNHd3BtdEpBY0gxLTBFczBBaXlDU3ZKc3kwdlMtVUx0bTBuWEh3YVcteHVYNXlYM1NuNzJUb3dNX2lZRldlb3k2dGpRUDBpZzFQZ28wSDEwS3lpVjBDWEJjRlA3RUJ0QUU0cG02czVKNmVybmNDc3hCUWFPRXlIdVFkRWdMdjNCRXRLTzNqaGRYOGFDREZBcUVtRENtOE1fOFJCc0p3Z1JhMA?oc=5",
     "published": "2026-12-26T21:04:45Z"
-   },
-   {
-    "headline": "Stunning Ivar Stenberg stats show Sharks rookie's rapid growth into NHL force",
-    "source": "NBC Sports Bay Area",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb2ZDZ1Y1VU9jUzJtdnJkRkdqUjQzYnlacXZ4cWpkWlBsMjQ4d3N1VWxLNTItVXVaOG00c29MMXlHWjRIcDVqc3V0T0dvMmNKa2liVUo2WDZwc1RCRG1Sb3dialdWSnVOcmxDUC1lX0lxQ2hDbnM2VHE5bkE1dGhjeXJiNVpadHBRS19ORjc1NGFXdWxnRnFHQtIBoAFBVV95cUxPcVF4eXBmWmhuU1JwMklrRmV4QjZ0VW1jb01IdjFyVFh6WUdfTXlleEowcmQ4TlNyTWlJb1JpY01wbUFRZTFRSHRNYUVUNkotVXp6V0JOM2xsSXVndmRHN0dDTkYtdi1uX2Z6aTNFRVZLMk03UGtjNzVYUWNWVFpudWZXWXRWaUUxZFFYZWNjbThTUnpCUGY0ZDlDajNUOW5p?oc=5",
-    "published": "2026-12-25T01:25:28Z"
    }
   ],
   "giants": []
